@@ -56,9 +56,8 @@ button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 :root[data-theme=dark] .lobby .big{mix-blend-mode:normal;opacity:.35}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lobby .big{mix-blend-mode:normal;opacity:.35}}
 .lobby .big span{display:block}.lobby .big span:nth-child(2){color:transparent;-webkit-text-stroke:2px var(--teal)}
-.lobby .char{z-index:0;pointer-events:none;position:absolute;right:0;bottom:0;height:auto;width:min(64%,calc((100svh - 70px)*1.2));max-width:none;cursor:pointer;filter:drop-shadow(0 18px 30px rgba(0,0,0,.18));animation:breathe 5s ease-in-out infinite;transform-origin:50% 100%}
+.lobby .char{z-index:0;pointer-events:none;position:absolute;top:12px;right:3%;bottom:auto;left:auto;width:min(46%, 620px);height:calc(100svh - 90px);object-fit:contain;object-position:center top;max-width:none;cursor:pointer;filter:drop-shadow(0 18px 30px rgba(0,0,0,.18));transform-origin:50% 100%}
 
-@keyframes breathe{50%{transform:translateY(-6px) scale(1.006)}}
 .char.bump{animation:bump .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes bump{30%{transform:translateY(-14px) rotate(-1deg)}}
 .lmenu{position:relative;z-index:5;align-self:end;display:flex;flex-direction:column;gap:10px;padding:0 0 clamp(26px,6vh,60px) clamp(20px,8vw,120px);width:min(100%,380px)}
@@ -73,14 +72,14 @@ button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 @media(max-width:899px){
   .lmenu{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 12px 14px;width:100%}
   .mbtn.main{grid-column:1/-1}.mbtn{min-height:54px;padding:10px 12px;font-size:17px}.mbtn small{display:none}.mbtn .ic{width:32px;height:32px}
-  .lobby .char{width:min(100%,540px);right:auto;left:calc(50% - min(50%,270px));bottom:118px}
-  .lbub{left:14px;right:14px;top:clamp(200px,30vh,260px);bottom:auto;max-width:none}}
+  .lobby .char{position:absolute;top:clamp(120px, 18svh, 170px);left:0;right:0;bottom:auto;width:100%;height:calc(100svh - 56px - clamp(120px, 18svh, 170px) - 20px);object-fit:contain;object-position:center top;margin:0 auto}
+  .lbub{top:clamp(64px, 10svh, 100px);left:14px;right:14px;bottom:auto;max-width:none}}
 .bub{background:var(--paper);border:1.6px solid var(--teal);border-radius:16px;padding:10px 14px;font-size:15.5px;line-height:1.5;box-shadow:0 8px 22px rgba(0,0,0,.12);position:relative;min-height:46px}
 .bub b{display:block;color:var(--teal);font-size:12px;letter-spacing:.2px}
 .bub.pop{animation:pop .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes pop{from{transform:scale(.9) translateY(6px);opacity:0}}
-.poke{position:absolute;z-index:1;border:0;background:transparent;right:12%;top:18%;width:min(34%,300px);height:40%}
-@media(max-width:899px){.poke{left:30%;right:auto;width:44%;top:38%;height:26%}}
+.poke{position:absolute;z-index:1;border:0;background:transparent;top:10%;right:12%;width:min(30%,360px);height:45%}
+@media(max-width:899px){.poke{top:22%;left:25%;right:auto;width:50%;height:35%}}
 .lday{position:absolute;z-index:2;left:clamp(62px,16vw,170px);top:clamp(150px,30vh,300px);font-size:13px;color:var(--mute);font-weight:700}
 </style>
 <div class="shell" id="shell">
@@ -88,7 +87,7 @@ button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 <section class="lobby" id="v-lobby">
   <div class="band"></div>
   <div class="big" aria-hidden="true"><span>STUDY</span><span>WITH</span><span>MIYABI</span></div>
-  <img class="char" id="lchar" src="miyabi.webp" alt="음료를 든 여우귀 캐릭터 미야비"><button class="poke" id="poke" aria-label="미야비 말 걸기"></button>
+  <img class="char" id="lchar" src="miyabi-full.webp" alt="음료를 든 여우귀 캐릭터 미야비"><button class="poke" id="poke" aria-label="미야비 말 걸기"></button>
   <div class="lbub"><div class="bub" id="lbub"><b>미야비</b><span id="ltext">…</span></div></div>
   <nav class="lmenu">
     <button class="mbtn main" id="goPractice"><span class="ic">✎</span><span>연습하기<small>학습지를 골라 외우기</small></span></button>
@@ -266,17 +265,17 @@ textarea:focus{outline:3px solid color-mix(in srgb,var(--teal) 35%,transparent)}
 <style>
 .side{display:none}
 @media(min-width:900px){.shell.ws .side{display:block;position:sticky;top:56px;height:calc(100svh - 56px);overflow:hidden}
-  .side .sc{position:absolute;bottom:0;left:0;right:0;width:100%;height:auto;max-width:none;cursor:pointer;filter:drop-shadow(0 14px 24px rgba(0,0,0,.15))}
+  .side .sc{position:absolute;top:90px;left:0;right:0;bottom:auto;width:100%;height:calc(100svh - 56px - 100px);object-fit:contain;object-position:center top;max-width:none;animation:none;cursor:pointer;filter:drop-shadow(0 14px 24px rgba(0,0,0,.15))}
   .side .bub{position:absolute;z-index:1;left:6px;right:10px;top:14px}}
 .dock{position:fixed;z-index:40;left:0;right:0;bottom:0;display:flex;align-items:flex-end;gap:8px;padding:0 10px 10px;pointer-events:none}
 .dock .face{pointer-events:auto;flex:none;width:86px;height:96px;border-radius:14px 14px 0 0;overflow:hidden;position:relative;cursor:pointer}
-.dock .face img{position:absolute;width:300px;left:-122px;top:-10px;max-width:none}
+.dock .face img{position:absolute;width:260px;left:-97px;top:-14px;max-width:none}
 .dock .bub{pointer-events:auto;flex:1;margin-bottom:6px;font-size:14.5px}
 @media(min-width:900px){.dock{display:none}}
 </style>
-<aside class="side" id="side"><div class="bub" id="sbub"><b>미야비</b><span id="stext"></span></div><img class="sc char" id="schar" src="miyabi.webp" alt="미야비"></aside>
+<aside class="side" id="side"><div class="bub" id="sbub"><b>미야비</b><span id="stext"></span></div><img class="sc char" id="schar" src="miyabi-full.webp" alt="미야비"></aside>
 </div>
-<div class="dock" id="dock" hidden><div class="face char" id="dface"><img src="miyabi.webp" alt="미야비"></div><div class="bub" id="dbub"><b>미야비</b><span id="dtext"></span></div></div>
+<div class="dock" id="dock" hidden><div class="face char" id="dface"><img src="miyabi-full.webp" alt="미야비"></div><div class="bub" id="dbub"><b>미야비</b><span id="dtext"></span></div></div>
 
 <script>
 {
