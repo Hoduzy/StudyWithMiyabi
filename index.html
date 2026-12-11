@@ -383,10 +383,8 @@ textarea:focus{outline:3px solid color-mix(in srgb,var(--teal) 35%,transparent)}
 .tgm.past::after{opacity:.55}
 .tgm.t-k::after,.notes .chip.t-k{color:#3d3200}
 .tgm.up2::after{bottom:calc(var(--fs) * .98 + 15px)}
-.lko{margin-top:6px}
-.lko summary{cursor:pointer;color:var(--teal);font-weight:700;font-size:14px;min-height:36px;display:inline-flex;align-items:center;list-style:none}
-.lko summary::-webkit-details-marker{display:none}
-.lko summary::before{content:'▸';margin-right:6px;transition:transform .2s}.lko[open] summary::before{transform:rotate(90deg)}
+.lko{margin-top:8px}
+.lko>b{display:block;font-size:12px;font-weight:900;color:var(--green);letter-spacing:.3px;margin-bottom:3px}
 .lko div{padding:8px 12px;border-left:4px solid var(--green);background:var(--soft);border-radius:0 8px 8px 0;font-size:15.5px;line-height:1.6}
 .notes{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .notes li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;font-size:14.5px;line-height:1.55;padding:6px 8px;border-radius:8px;color:var(--mute)}
@@ -1378,7 +1376,10 @@ function sentView(sn, upto, extra=''){
   const notes = upto>=0 ? `<ol class="notes">${sn.steps.slice(0,upto+1).map((st,j)=>`<li class="${j===upto?'now':''}"><span class="chip t-${(TAGC[st.tag]||['k'])[0]}">${esc(st.tag)}</span><span>${esc(st.say)}</span></li>`).join('')}</ol>` : '';
   return `<div class="lsn">${sn.s+1}번 문장 · ${LS.L.sentences.indexOf(sn)+1} / ${n}</div>
     <div class="lsen" lang="en">${hlSentence(sn, upto)}</div>
-    <details class="lko"><summary>해석 보기</summary><div>${esc(d.s[sn.s][1])}</div></details>${extra}${notes}`;
+    ${koBox(sn)}${extra}${notes}`;
+}
+/* 해석: 문장 설명·퀴즈 화면 모두 접지 않고 항상 보이게 */
+function koBox(sn){ return `<div class="lko"><b>해석</b><div>${esc(DATA[LS.p].s[sn.s][1])}</div></div>`;
 }
 function goFrame(i){
   if (!LS) return;
@@ -1408,7 +1409,7 @@ function goFrame(i){
     const sn=L.sentences[F.si], q=sn.check[F.j], qk=F.si+'-'+F.j;
     const ord = LS.ans[qk]?.ord || shuffleArr(q.options.map((_,k)=>k));
     const parts=q.q.split('___');
-    st.innerHTML=`<div class="lsn">${sn.s+1}번 문장 · ${L.sentences.indexOf(sn)+1} / ${L.sentences.length}</div><div id="lQsen"><p class="lhide">문장을 떠올리며 풀어 보세요</p></div><div class="quiz" id="lQuiz"><div class="lk" style="font-size:12px;font-weight:900;color:var(--teal)">확인 문제 ${F.j+1}/${sn.check.length}</div>
+    st.innerHTML=`<div class="lsn">${sn.s+1}번 문장 · ${L.sentences.indexOf(sn)+1} / ${L.sentences.length}</div><div id="lQsen"><p class="lhide">문장을 떠올리며 풀어 보세요</p></div>${koBox(sn)}<div class="quiz" id="lQuiz"><div class="lk" style="font-size:12px;font-weight:900;color:var(--teal)">확인 문제 ${F.j+1}/${sn.check.length}</div>
       <div class="qq" lang="en">${esc(parts[0])}<u>${LS.ans[qk]?esc(q.options[q.answer]):'?'}</u>${esc(parts[1]||'')}</div>
       <div class="qopts">${ord.map(k=>`<button type="button" data-k="${k}" lang="en">${esc(q.options[k])}</button>`).join('')}</div><div class="qwhy" id="lWhy" aria-live="polite"></div></div>`;
     LS.ans[qk] = LS.ans[qk] || {ord};
@@ -1443,8 +1444,7 @@ function markQuiz(q, pick, fresh){
   $('lWhy').className='qwhy '+(ok?'ok':'no');
   $('lWhy').innerHTML = `<b>${ok?'정답!':'정답은 '+esc(q.options[q.answer])}</b>${esc(q.why)}`;
   const [a,b]=q.q.split('___'), sn=LS.L.sentences[LS.F[LS.i].si];
-  $('lQsen').innerHTML = `<div class="lsen" lang="en">${esc(a)}<span class="hl t-k f now">${esc(q.options[q.answer])}</span>${esc(b||'')}</div>
-    <details class="lko"><summary>해석 보기</summary><div>${esc(DATA[LS.p].s[sn.s][1])}</div></details>`;
+  $('lQsen').innerHTML = `<div class="lsen" lang="en">${esc(a)}<span class="hl t-k f now">${esc(q.options[q.answer])}</span>${esc(b||'')}</div>`;
   return ok;
 }
 function answerQuiz(F, pick){
