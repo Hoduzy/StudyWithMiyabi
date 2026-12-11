@@ -407,18 +407,15 @@ textarea:focus{outline:3px solid color-mix(in srgb,var(--teal) 35%,transparent)}
 .lafter{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .lafter button{min-height:48px;border-radius:10px;padding:0 16px;font-weight:700;border:1.4px solid var(--teal);background:var(--paper);color:var(--teal);flex:1 1 220px}
 .lafter button.main{background:var(--teal);color:#fff}
-.lctl{position:sticky;bottom:12px;z-index:5;margin-top:14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;padding:10px;border-radius:14px;background:var(--paper);border:1.4px solid var(--chipb);box-shadow:0 8px 22px rgba(0,0,0,.1)}
-.lctl .row{display:flex;gap:6px;flex-wrap:wrap;grid-column:1/-1;align-items:center}
+.lctl{position:sticky;bottom:12px;z-index:5;margin-top:14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;padding:10px;border-radius:14px;background:var(--paper);border:1.4px solid var(--chipb);box-shadow:0 8px 22px rgba(0,0,0,.1)}
 .lctl button{min-height:44px;border-radius:10px;border:1.4px solid var(--chipb);background:var(--paper);font-weight:700;padding:0 12px;white-space:nowrap}
 .lctl .lnext{background:var(--teal);border-color:var(--teal);color:#fff;font-size:18px;min-height:52px}
-.lctl .lprev{min-height:52px}
+.lctl .lprev,.lctl .tgl{min-height:52px}
+@media(max-width:420px){.lctl{gap:6px;padding:8px}.lctl button{padding:0 10px}}
 .lctl .tgl[aria-pressed=true]{background:var(--soft);border-color:var(--teal);color:var(--teal)}
-.lctl .spd{display:inline-flex;border:1.4px solid var(--chipb);border-radius:10px;overflow:hidden;margin-left:auto}
-.lctl .spd button{border:0;border-radius:0;min-height:42px;padding:0 10px;font-size:14px}
-.lctl .spd button+button{border-left:1.4px solid var(--chipb)}
-.lctl .spd button.on{background:var(--teal);color:#fff}
 @media(max-width:899px){.lctl{bottom:calc(var(--dockh,110px) + 6px)}}
-@media(max-width:420px){.lctl .row button{padding:0 9px;font-size:14px}.lctl .spd button{padding:0 8px}}
+.lhide{margin:2px 0 0;padding:10px 12px;border:1.4px dashed var(--chipb);border-radius:10px;color:var(--mute);font-size:14px;font-weight:700;text-align:center}
+.bub strong{color:var(--ink);font-weight:900}
 .lres{display:grid;gap:8px;text-align:center}
 .lres .big{font-size:clamp(44px,9vw,64px);font-weight:900;color:var(--gold);line-height:1.1}
 .pc .ls{font-size:12.5px;font-weight:700;color:var(--mute)}.pc .ls.ok{color:var(--green)}
@@ -435,11 +432,7 @@ textarea:focus{outline:3px solid color-mix(in srgb,var(--teal) 35%,transparent)}
     <div class="lctl" id="lCtl">
       <button class="lprev" id="lPrev" type="button">◀ 이전</button>
       <button class="lnext" id="lNext" type="button">다음 ▶</button>
-      <div class="row">
-        <button class="tgl" id="lAuto" type="button" aria-pressed="false">자동 재생</button>
-        <button class="tgl" id="lMute" type="button" aria-pressed="false">소리 끄기</button>
-        <span class="spd" id="lSpd" role="group" aria-label="말하기 속도"><button type="button" data-r="0.8">0.8x</button><button type="button" data-r="1">1x</button><button type="button" data-r="1.2">1.2x</button></span>
-      </div>
+      <button class="tgl" id="lAuto" type="button" aria-pressed="false">자동 재생</button>
     </div>
   </div>
 </section>
@@ -511,7 +504,7 @@ const norm = w => w.toLowerCase().replace(/[’‘]/g,"'");
 
 /* ---------- 저장 ---------- */
 const BLANK = () => ({v:1,xp:0,aff:0,day:'',days:0,met:false,done:{},order:{},test:{},stats:{ok:0,tests:0,hints:0,best:0},daily:{date:'',solve:0,nohint:0,test:0,modes:[],run:0,lesson:0},claimed:{},ach:{},updated:0,
-  wrong:{}, crown:{}, seenEv:{}, scoreSeen:null, lesson:{}, lessonDone:{}, lessonOpt:{mute:false,auto:false,rate:1}});
+  wrong:{}, crown:{}, seenEv:{}, scoreSeen:null, lesson:{}, lessonDone:{}, lessonOpt:{auto:false}});
 let S = BLANK();
 try { const l = JSON.parse(localStorage.getItem('miyabi-study')||'null'); if (l && l.v===1) S = Object.assign(BLANK(), l); } catch(e) {}
 let db=null, docRef=null, dbReady=false, saveT=0;
@@ -536,8 +529,8 @@ function save(){
   }catch(e){}
 })();
 const tts = ('speechSynthesis' in window) ? window.speechSynthesis : null;
-let enVoice = null, koVoice = null;
-function pickVoice(){ try{ const v = tts.getVoices(); koVoice = v.find(x=>/^ko/i.test(x.lang)) || null; enVoice = v.find(x=>/^en-US/i.test(x.lang) && /Samantha|Google|Natural|Aria|Jenny/i.test(x.name)) || v.find(x=>/^en-US/i.test(x.lang)) || v.find(x=>/^en/i.test(x.lang)) || null; }catch(e){} }
+let enVoice = null;
+function pickVoice(){ try{ const v = tts.getVoices(); enVoice = v.find(x=>/^en-US/i.test(x.lang) && /Samantha|Google|Natural|Aria|Jenny/i.test(x.name)) || v.find(x=>/^en-US/i.test(x.lang)) || v.find(x=>/^en/i.test(x.lang)) || null; }catch(e){} }
 if (tts){ pickVoice(); tts.onvoiceschanged = pickVoice; }
 function speak(text){ if (!tts) return; try{ tts.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=0.9; if (enVoice) u.voice=enVoice; tts.speak(u); }catch(e){} }
 
@@ -665,14 +658,16 @@ function say(cat, vars, force){
   if (!force && Date.now()<sayLock && cat!=='levelup' && cat!=='quest' && cat!=='affinity') return;
   talk(text);
 }
-function talk(text){
+function talk(text, pre){
   sayLock = Date.now()+900;
+  const full = pre ? pre+' — '+text : text, P0 = pre ? pre.length : 0;
+  const paint = n => { const v=full.slice(0,n); return P0 ? '<strong lang="en">'+esc(v.slice(0,P0))+'</strong>'+esc(v.slice(P0)) : esc(v); };
   const targets = [['lbub','ltext'],['sbub','stext'],['dbub','dtext']];
   clearInterval(typeT);
   targets.forEach(([b])=>{ const el=$(b); el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); });
   document.querySelectorAll('.char').forEach(c=>{ c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump'); });
-  if (RM.matches){ targets.forEach(([,t])=>$(t).textContent=text); return; }
-  let n=0; typeT = setInterval(()=>{ n+=2; const s=text.slice(0,n); targets.forEach(([,t])=>$(t).textContent=s); if (n>=text.length) clearInterval(typeT); }, 28);
+  if (RM.matches){ targets.forEach(([,t])=>$(t).innerHTML=paint(full.length)); return; }
+  let n=0; typeT = setInterval(()=>{ n+=2; const h=paint(n); targets.forEach(([,t])=>$(t).innerHTML=h); if (n>=full.length) clearInterval(typeT); }, 28);
 }
 function greet(){
   const h = new Date().getHours();
@@ -728,14 +723,13 @@ function show(v){
   view=v; if (v!=='play') clearInterval(taT);
   $('spanel').hidden = true;
   for (const id of ['lobby','list','modes','play','result','quest','custom','lesson']) $('v-'+id).hidden = id!==v;
-  if (v!=='lesson') stopLessonAudio();
-  if (v==='play') $('playBack').textContent = LR ? '← 수업으로 돌아가기' : '← 방법 고르기';
+  if (v!=='lesson') stopAuto();
   const lob = v==='lobby';
   $('shell').classList.toggle('ws', !lob); $('dock').hidden = lob; $('homeBtn').hidden = lob;
   window.scrollTo(0,0);
 }
 $('homeBtn').onclick = ()=>{ goLobby(); };
-function goLobby(){ stopIdle(); WN=null; FW=null; LR=null; show('lobby'); drawTop(); say('back',{},true); }
+function goLobby(){ stopIdle(); WN=null; FW=null; show('lobby'); drawTop(); say('back',{},true); }
 $('goPractice').onclick = ()=>{ listFor='practice'; renderList(); show('list'); say('list',{},true); };
 $('goTest').onclick = ()=>{ listFor='test'; renderList(); show('list'); say('test_start',{},true); };
 $('goLesson').onclick = ()=>{ listFor='lesson'; renderList(); show('list'); say('lesson_start',{p:'오늘'},true); };
@@ -792,9 +786,7 @@ $('modeList').addEventListener('click', e=>{ const b=e.target.closest('.md'); if
   if (b.dataset.lv){ say('locked',{lv:+b.dataset.lv},true); return; }
   if (m==='l') openLesson(P,'modes'); else if (m==='t') startTest(); else if (m==='ta') startTest(true); else startMode(m); });
 $('modesBack').onclick = ()=>{ listFor='practice'; renderList(); show('list'); };
-$('playBack').onclick = ()=>{ stopIdle(); clearInterval(taT);
-  if (LR){ backToLesson(); return; }
-  FW=null;
+$('playBack').onclick = ()=>{ stopIdle(); clearInterval(taT); FW=null;
   if (WN){ WN=null; listFor='practice'; renderList(); show('list'); return; }
   if (TEST){ TEST=null; renderList(); show('list'); return; } renderModes(); show('modes'); };
 
@@ -819,10 +811,9 @@ function drawDots(){
   $('dots').innerHTML = d.s.map((_,j)=>`<button data-s="${j}" class="${j===IDX?'cur':''} ${S.done[P+'-'+j+'-'+MODE]?'ok':''}">${j+1}</button>`).join('');
   $('pProg').textContent = `${d.s.filter((_,j)=>S.done[P+'-'+j+'-'+MODE]).length} / ${d.s.length} 완료`;
 }
-$('dots').addEventListener('click', e=>{ const b=e.target.closest('button[data-s]'); if (b && !TEST && !WN && !FW && !LR){ IDX=+b.dataset.s; loadQ({type:MODE,s:IDX}); } });
+$('dots').addEventListener('click', e=>{ const b=e.target.closest('button[data-s]'); if (b && !TEST && !WN && !FW){ IDX=+b.dataset.s; loadQ({type:MODE,s:IDX}); } });
 function setGraded(v){ graded=v; $('chk').textContent = v ? (TEST ? (TEST.i<TEST.q.length-1?'다음 문제 →':'결과 보기 →') : nextLabel()) : '채점하기'; }
 function nextLabel(){
-  if (LR) return '수업으로 돌아가기 →';
   if (WN) return WN.i<WN.list.length-1 ? '다음 문장 →' : '오답 노트 마치기 →';
   if (FW) return IDX<DATA[P].s.length-1 ? '다음 문장 →' : '결과 보기 →';
   return MODE==='o' ? '방법 고르기 →' : '다음 문장 →'; }
@@ -842,7 +833,6 @@ function loadQ(q){
   const sb=$('sayBtn'); if (sb){ sb.hidden = !tts; sb.onclick = ()=>{ speak(en); say('mode_listen'); }; }
 }
 function nextQ(){
-  if (LR) return backToLesson();
   if (TEST) return testNext();
   if (WN) return wnNext();
   if (FW){ if (IDX < DATA[P].s.length-1){ IDX++; loadQ({type:'w', s:IDX}); } else finishFull(); return; }
@@ -1283,10 +1273,10 @@ window.addEventListener('hashchange', setupDebug); setupDebug();
 document.addEventListener('keydown', e=>{ if (view==='play' && e.key==='Enter' && e.target.tagName!=='TEXTAREA' && $('ev').hidden) $('chk').click(); });
 
 /* ---------- 미야비 수업 ---------- */
-let LR=null, LS=null;
+let LS=null;
 const LCACHE = {};
 const TAGC = {S:['s','f'],V:['v','f'],O:['o','f'],IO:['o','f'],DO:['o','f'],C:['c','f'],OC:['c','f'],'수식':['m','u'],'구문':['k','f'],'핵심':['k','f'],'어휘':['w','u']};
-const LO = () => S.lessonOpt || (S.lessonOpt={mute:false,auto:false,rate:1});
+const LO = () => S.lessonOpt || (S.lessonOpt={auto:false});
 async function loadLesson(key){
   if (LCACHE[key]) return LCACHE[key];
   const r = await fetch(`lessons/${key}.json`, {cache:'no-cache'}); if (!r.ok) throw new Error(r.status);
@@ -1311,7 +1301,6 @@ function buildFrames(L){
   L.sentences.forEach((sn,si)=>{
     sn.steps.forEach((_,j)=>F.push({k:'step',si,j}));
     (sn.check||[]).forEach((_,j)=>F.push({k:'quiz',si,j}));
-    F.push({k:'after',si});
   });
   L.outro.forEach((t,i)=>F.push({k:'outro',i}));
   F.push({k:'end'});
@@ -1330,7 +1319,7 @@ async function openLesson(p, from){
   goFrame(0);
 }
 function resumeAsk(i){
-  stopLessonAudio(); LS.ask=true;
+  stopAuto(); LS.ask=true;
   $('lProg').textContent = `${i+1} / ${LS.F.length}`; $('lBar').style.width = (i+1)/LS.F.length*100+'%';
   $('lStage').innerHTML = `<div class="lcard"><div class="lk">RESUME</div><h2>지난번에 ${i+1}번째 단계까지 들었어</h2><p>${esc(where(LS.F[i]))}</p>
     <div class="lafter"><button class="main" type="button" id="lRes">이어서 듣기</button><button type="button" id="lRe0">처음부터</button></div></div>`;
@@ -1339,12 +1328,9 @@ function resumeAsk(i){
   $('lRe0').onclick=()=>{ LS.ask=false; $('lCtl').hidden=false; goFrame(0); };
   say('lesson_resume',{p:pName(LS.p)},true);
 }
-function where(f){ return f.k==='step'||f.k==='quiz'||f.k==='after' ? `${f.si+1}번 문장 ${f.k==='quiz'?'확인 문제':'설명'}부터` : f.k==='outro' ? '마무리 정리부터' : '도입부터'; }
+function where(f){ return f.k==='step'||f.k==='quiz' ? `${f.si+1}번 문장 ${f.k==='quiz'?'확인 문제':'설명'}부터` : f.k==='outro' ? '마무리 정리부터' : '도입부터'; }
 function syncCtl(){
-  const o=LO();
-  $('lAuto').setAttribute('aria-pressed', o.auto); $('lMute').setAttribute('aria-pressed', o.mute);
-  $('lMute').textContent = o.mute ? '소리 켜기' : '소리 끄기';
-  document.querySelectorAll('#lSpd button').forEach(b=>b.classList.toggle('on', +b.dataset.r===o.rate));
+  $('lAuto').setAttribute('aria-pressed', !!LO().auto);
 }
 /* 형광펜: hl 구절을 문장에서 찾아 범위로 바꾸고, 겹치면 나중 단계가 위에 */
 function findRange(en, ph, from=0){
@@ -1396,13 +1382,13 @@ function sentView(sn, upto, extra=''){
 }
 function goFrame(i){
   if (!LS) return;
-  i=Math.max(0,Math.min(LS.F.length-1,i)); LS.i=i; stopLessonAudio();
+  i=Math.max(0,Math.min(LS.F.length-1,i)); LS.i=i; stopAuto();
   const F=LS.F[i], L=LS.L, N=LS.F.length, st=$('lStage');
   $('lProg').textContent = `${i+1} / ${N}`; $('lBar').style.width=(i+1)/N*100+'%';
   $('lBar').parentElement.setAttribute('aria-valuenow', i+1); $('lBar').parentElement.setAttribute('aria-valuemax', N);
   $('lPrev').disabled = i===0; $('lNext').textContent = F.k==='end' ? '수업 끝 ✓' : '다음 ▶'; $('lNext').disabled = F.k==='end';
   if (F.k!=='end'){ S.lesson[LS.key]={i,n:N}; save(); }
-  let ko='', en='';
+  let ko='', pre='';
   if (F.k==='start'){
     const nS=L.sentences.length, nQ=L.sentences.reduce((a,s)=>a+(s.check||[]).length,0);
     st.innerHTML=`<div class="lcard"><div class="lk">TODAY'S LESSON · ${esc(pName(LS.p))}</div><h2>${esc(L.title)}</h2><div class="lmeta"><span>${nS}문장</span><span>확인 문제 ${nQ}개</span><span>${N}단계</span></div></div>`;
@@ -1417,25 +1403,18 @@ function goFrame(i){
   } else if (F.k==='step'){
     const sn=L.sentences[F.si], stp=sn.steps[F.j];
     st.innerHTML=sentView(sn, F.j);
-    ko=stp.say; en=stp.read||(F.j===0?sn.en:'');
+    ko=stp.say; pre=stp.read||'';
   } else if (F.k==='quiz'){
     const sn=L.sentences[F.si], q=sn.check[F.j], qk=F.si+'-'+F.j;
     const ord = LS.ans[qk]?.ord || shuffleArr(q.options.map((_,k)=>k));
     const parts=q.q.split('___');
-    st.innerHTML=sentView(sn, sn.steps.length-1, `<div class="quiz" id="lQuiz"><div class="lk" style="font-size:12px;font-weight:900;color:var(--teal)">확인 문제 ${F.j+1}/${sn.check.length}</div>
+    st.innerHTML=`<div class="lsn">${sn.s+1}번 문장 · ${L.sentences.indexOf(sn)+1} / ${L.sentences.length}</div><div id="lQsen"><p class="lhide">문장을 떠올리며 풀어 보세요</p></div><div class="quiz" id="lQuiz"><div class="lk" style="font-size:12px;font-weight:900;color:var(--teal)">확인 문제 ${F.j+1}/${sn.check.length}</div>
       <div class="qq" lang="en">${esc(parts[0])}<u>${LS.ans[qk]?esc(q.options[q.answer]):'?'}</u>${esc(parts[1]||'')}</div>
-      <div class="qopts">${ord.map(k=>`<button type="button" data-k="${k}" lang="en">${esc(q.options[k])}</button>`).join('')}</div><div class="qwhy" id="lWhy" aria-live="polite"></div></div>`);
-    st.querySelector('.lko').remove(); st.querySelector('.notes')?.remove();
+      <div class="qopts">${ord.map(k=>`<button type="button" data-k="${k}" lang="en">${esc(q.options[k])}</button>`).join('')}</div><div class="qwhy" id="lWhy" aria-live="polite"></div></div>`;
     LS.ans[qk] = LS.ans[qk] || {ord};
     if (LS.ans[qk].pick!=null) markQuiz(q, LS.ans[qk].pick, false);
     st.querySelectorAll('.qopts button').forEach(b=>b.onclick=()=>answerQuiz(F, +b.dataset.k));
     ko=line('lesson_quiz');
-  } else if (F.k==='after'){
-    const sn=L.sentences[F.si], last=F.si===L.sentences.length-1;
-    st.innerHTML=sentView(sn, sn.steps.length-1, `<div class="lafter"><button type="button" id="lArr">이 문장 단어 배열로 연습하기</button><button type="button" class="main" id="lCont">${last?'마무리 정리 듣기':'계속 수업 듣기'}</button></div>`);
-    st.querySelector('.notes')?.remove();
-    $('lArr').onclick=()=>lessonArrange(sn.s); $('lCont').onclick=()=>goFrame(LS.i+1);
-    ko=line('lesson_next');
   } else if (F.k==='end'){
     ko=finishLesson();
     const dn=S.lessonDone[LS.key];
@@ -1445,10 +1424,17 @@ function goFrame(i){
     $('lToList').onclick=()=>{ listFor='lesson'; renderList(); show('list'); };
     $('lAgain').onclick=()=>{ LS.gained=false; LS.ans={}; goFrame(0); };
   }
-  if (F.k==='step'||F.k==='quiz'||F.k==='after') requestAnimationFrame(fixLabels);
-  if (ko) talk(ko);
-  speakChain(en, ko, F.k!=='quiz' && F.k!=='end' && F.k!=='after');
-  if (view==='lesson' && i>0) { const r=st.getBoundingClientRect(); if (r.top<60 || r.top>innerHeight*.5) st.scrollIntoView({block:'start',behavior:RM.matches?'auto':'smooth'}); }
+  if (F.k==='step') requestAnimationFrame(fixLabels);
+  if (ko) talk(ko, pre);
+  if (F.k!=='quiz' && F.k!=='end') autoNext((pre ? pre+' — ' : '')+ko);
+  if (F.k==='quiz') { requestAnimationFrame(()=>keepVisible($('lQuiz'))); }
+  else if (view==='lesson' && i>0) { const r=st.getBoundingClientRect(); if (r.top<60 || r.top>innerHeight*.5) st.scrollIntoView({block:'start',behavior:RM.matches?'auto':'smooth'}); }
+}
+function keepVisible(el){
+  if (!el || view!=='lesson') return;
+  const r=el.getBoundingClientRect(), c=$('lCtl').getBoundingClientRect(), top=60;
+  let dy=0; if (r.bottom>c.top-8) dy=Math.min(r.bottom-(c.top-8), r.top-top); else if (r.top<top) dy=r.top-top;
+  if (dy) window.scrollBy({top:dy, behavior:RM.matches?'auto':'smooth'});
 }
 function markQuiz(q, pick, fresh){
   const ok = pick===q.answer;
@@ -1456,6 +1442,9 @@ function markQuiz(q, pick, fresh){
   $('lQuiz').querySelector('u').textContent = q.options[q.answer];
   $('lWhy').className='qwhy '+(ok?'ok':'no');
   $('lWhy').innerHTML = `<b>${ok?'정답!':'정답은 '+esc(q.options[q.answer])}</b>${esc(q.why)}`;
+  const [a,b]=q.q.split('___'), sn=LS.L.sentences[LS.F[LS.i].si];
+  $('lQsen').innerHTML = `<div class="lsen" lang="en">${esc(a)}<span class="hl t-k f now">${esc(q.options[q.answer])}</span>${esc(b||'')}</div>
+    <details class="lko"><summary>해석 보기</summary><div>${esc(DATA[LS.p].s[sn.s][1])}</div></details>`;
   return ok;
 }
 function answerQuiz(F, pick){
@@ -1463,8 +1452,8 @@ function answerQuiz(F, pick){
   LS.ans[qk].pick=pick; const ok=markQuiz(q,pick,true);
   const wk = LS.p+'-'+LS.L.sentences[F.si].s+'-lesson';
   if (ok){ gain(5,0,$('lWhy')); } else { S.wrong[wk]=(S.wrong[wk]||0)+1; save(); }
-  stopLessonAudio(); say(ok?'correct':'wrong',{},true);
-  speakChain('', q.why, true);
+  say(ok?'correct':'wrong',{},true);
+  requestAnimationFrame(()=>{ const t=$('lQsen').getBoundingClientRect().top-60; if (Math.abs(t)>4) window.scrollBy({top:t, behavior:RM.matches?'auto':'smooth'}); });
 }
 function finishLesson(){
   if (LS.gained) return line('lesson_end');
@@ -1475,41 +1464,19 @@ function finishLesson(){
   save(); checkQuests();
   return line('lesson_end');
 }
-/* 음성: read(영어) → say(한국어). 목소리가 없거나 소리 끔이면 글자만 */
-let LA={tok:0, t:0};
-function stopLessonAudio(){ LA.tok++; clearTimeout(LA.t); if (LA.on){ LA.on=false; try{ tts && tts.cancel(); }catch(e){} } }
-function speakChain(en, ko, autoNext){
-  const tok=++LA.tok, o=LO(); clearTimeout(LA.t);
-  const done=()=>{ if (tok!==LA.tok || !autoNext || !LO().auto || !LS || view!=='lesson') return; LA.t=setTimeout(()=>{ if (tok===LA.tok && view==='lesson') goFrame(LS.i+1); },1200); };
-  const est = t => Math.max(1200, t.length*(/[가-힣]/.test(t)?110:65)/o.rate);
-  const q=[]; if (en) q.push([en,'en-US',enVoice,.9]); if (ko) q.push([ko,'ko-KR',koVoice,1]);
-  const audible = tts && !o.mute;
-  const step=k=>{
-    if (tok!==LA.tok) return;
-    if (k>=q.length) return done();
-    const [t,lang,v,r]=q[k];
-    if (!audible || !v){ LA.t=setTimeout(()=>step(k+1), audible?0:est(t)); return; }
-    let ended=false; const next=()=>{ if (ended) return; ended=true; clearTimeout(fb); step(k+1); };
-    const fb=setTimeout(next, est(t)*2.2+2500);
-    try{ const u=new SpeechSynthesisUtterance(t); u.lang=lang; u.voice=v; u.rate=r*o.rate; u.onend=next; u.onerror=next; tts.speak(u); }catch(e){ next(); }
-  };
-  try{ if (tts) tts.cancel(); }catch(e){}
-  LA.on=true; step(0);
+/* 자동 재생: 말풍선 글자 수로 기다린 뒤 다음 단계 (1.5초 + 글자당 0.06초) */
+let autoT=0;
+function stopAuto(){ clearTimeout(autoT); }
+function autoNext(text){
+  stopAuto(); if (!LO().auto || !LS || view!=='lesson') return;
+  const F=LS.F[LS.i]; if (F.k==='quiz' || F.k==='end') return;
+  autoT=setTimeout(()=>{ if (view==='lesson' && LS && LO().auto) goFrame(LS.i+1); }, 1500 + text.length*60);
 }
-function lessonArrange(s){
-  stopLessonAudio(); LR={i:LS.i};
-  MODE='a'; TEST=null; WN=null; FW=null; IDX=s; $('tmw').hidden=true;
-  const d=DATA[P]; $('pTn').textContent=d.n+'번'; $('pTe').textContent=d.exam;
-  $('tbar').hidden=true; $('hint').hidden=false; $('show').hidden=false; $('reset').hidden=false;
-  show('play'); say('mode_arrange',{},true); loadQ({type:'a', s});
-}
-function backToLesson(){ stopIdle(); const i=LR?LR.i:0; LR=null; show('lesson'); goFrame(i+1); }
+function curText(){ return $("ltext").textContent; }
 $('lPrev').onclick=()=>goFrame(LS.i-1);
 $('lNext').onclick=()=>goFrame(LS.i+1);
-$('lAuto').onclick=()=>{ const o=LO(); o.auto=!o.auto; save(); syncCtl(); if (o.auto) speakChain('', '', true); else clearTimeout(LA.t); };
-$('lMute').onclick=()=>{ const o=LO(); o.mute=!o.mute; save(); syncCtl(); if (o.mute){ try{ tts&&tts.cancel(); }catch(e){} } };
-$('lSpd').onclick=e=>{ const b=e.target.closest('button[data-r]'); if (!b) return; LO().rate=+b.dataset.r; save(); syncCtl(); };
-$('lessonBack').onclick=()=>{ stopLessonAudio(); if (LS && LS.from==='modes'){ renderModes(); show('modes'); } else { listFor='lesson'; renderList(); show('list'); } };
+$('lAuto').onclick=()=>{ const o=LO(); o.auto=!o.auto; save(); syncCtl(); if (o.auto) autoNext(curText()); else stopAuto(); };
+$('lessonBack').onclick=()=>{ stopAuto(); if (LS && LS.from==='modes'){ renderModes(); show('modes'); } else { listFor='lesson'; renderList(); show('list'); } };
 document.addEventListener('keydown', e=>{ if (view!=='lesson' || !LS || LS.ask || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || !$('ev').hidden) return;
   if (e.key==='ArrowRight' && LS.i<LS.F.length-1){ e.preventDefault(); goFrame(LS.i+1); } else if (e.key==='ArrowLeft' && LS.i>0){ e.preventDefault(); goFrame(LS.i-1); } });
 addEventListener('resize', ()=>{ if (view==='lesson') requestAnimationFrame(fixLabels); });
