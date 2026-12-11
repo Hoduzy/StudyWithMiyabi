@@ -1,0 +1,576 @@
+{
+ "key": "9-33",
+ "title": "상실을 애도하는 일이 우리를 바꾸고 움직이게 하는 방식",
+ "intro": [
+  "이번 지문은 애도, 그러니까 잃은 것을 슬퍼하는 일에 관한 이야기야. 슬퍼하는 게 그냥 끝이 아니라 다시 움직일 힘이 된대.",
+  "빈칸 추론 3점 문제였어. 슬픔과 행동 동기, 두 가지가 같이 나온다는 걸 잡으면 풀려."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "심리학 이론들은 상실을 애도하는 게 중요하다는 데 동의해. 애도는 의식에 꼭 필요한 감정 과정이야."
+  },
+  {
+   "part": "전개①",
+   "range": "3~4",
+   "say": "애도는 연약함과 죽음을 마주하게 하고, 삶의 에너지를 회복시켜. 상실을 존중하면서 변화의 바탕도 만들어."
+  },
+  {
+   "part": "전개②",
+   "range": "5~7",
+   "say": "애도는 사랑에 뿌리를 둔 헌신이고, 남은 것에 대한 사랑을 키워. 그러다 피해를 복구하고 싶은 마음이 생겨."
+  },
+  {
+   "part": "결말",
+   "range": "8",
+   "say": "그래서 애도는 우리를 아주 슬프게도, 행동하도록 강하게 움직이게도 해."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective.",
+   "steps": [
+    {
+     "hl": [
+      "Psychological theories"
+     ],
+     "tag": "S",
+     "say": "주어는 Psychological theories, 복수야. across the field가 꾸며 줘."
+    },
+    {
+     "hl": [
+      "agree on"
+     ],
+     "tag": "V",
+     "say": "동사는 agree on, '~에 대해 동의하다'. 주어가 복수라서 agree."
+    },
+    {
+     "hl": [
+      "the importance of grieving our losses"
+     ],
+     "tag": "O",
+     "say": "of 뒤라서 동명사 grieving. 여기 grieve는 '~을 몹시 슬퍼하다'라는 타동사야."
+    },
+    {
+     "hl": [
+      "from the highly personal through to the broadly collective"
+     ],
+     "tag": "구문",
+     "say": "from A through to B는 'A부터 쭉 B까지'. the+형용사가 '~한 것'이라 형용사 앞에는 부사 highly, broadly가 와.",
+     "read": "from the highly personal through to the broadly collective"
+    }
+   ],
+   "check": [
+    {
+     "q": "Psychological theories across the field ___ on the importance of grieving our losses, from the highly personal through to the broadly collective.",
+     "options": [
+      "agree",
+      "agrees"
+     ],
+     "answer": 0,
+     "why": "주어 theories가 복수니까 agree."
+    },
+    {
+     "q": "Psychological theories across the field agree on the importance of ___ our losses, from the highly personal through to the broadly collective.",
+     "options": [
+      "grieving",
+      "grieve"
+     ],
+     "answer": 0,
+     "why": "전치사 of 뒤니까 동명사 grieving."
+    },
+    {
+     "q": "Psychological theories across the field agree on the importance of grieving our losses, from the highly ___ through to the broadly collective.",
+     "options": [
+      "personal",
+      "personally"
+     ],
+     "answer": 0,
+     "why": "the+형용사로 '~한 것'이 되니까 형용사 personal. highly가 그걸 꾸며."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "Grief is a dynamic emotional process essential to consciousness.",
+   "steps": [
+    {
+     "hl": [
+      "Grief"
+     ],
+     "tag": "S",
+     "say": "주어는 Grief, 애도."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "a dynamic emotional process"
+     ],
+     "tag": "C",
+     "say": "보어는 a dynamic emotional process, 역동적인 감정 과정."
+    },
+    {
+     "hl": [
+      "essential to consciousness"
+     ],
+     "tag": "수식",
+     "say": "형용사구 essential to가 process를 뒤에서 꾸며. '의식에 필수적인'. 명사를 꾸미니까 부사 essentially는 안 돼."
+    }
+   ],
+   "check": [
+    {
+     "q": "Grief is a dynamic emotional process ___ to consciousness.",
+     "options": [
+      "essential",
+      "essentially"
+     ],
+     "answer": 0,
+     "why": "명사 process를 꾸미니까 형용사 essential."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "At a psychological level, it supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss.",
+   "steps": [
+    {
+     "hl": [
+      "At a psychological level"
+     ],
+     "tag": "수식",
+     "say": "At a psychological level, '심리적 수준에서'."
+    },
+    {
+     "hl": [
+      "it"
+     ],
+     "tag": "S",
+     "say": "주어 it은 앞의 Grief야."
+    },
+    {
+     "hl": [
+      "supports"
+     ],
+     "tag": "V",
+     "say": "동사는 supports."
+    },
+    {
+     "hl": [
+      "us"
+     ],
+     "tag": "O",
+     "say": "목적어는 us. support 목적어 to부정사는 '~가 …하도록 돕다'."
+    },
+    {
+     "hl": [
+      "to both face into",
+      "to repair life energy after significant loss"
+     ],
+     "tag": "OC",
+     "say": "both A and B 구조야. to face into와 to repair가 나란히 목적격보어로 와."
+    },
+    {
+     "hl": [
+      "our own and others' vulnerability, transience and mortality"
+     ],
+     "tag": "핵심",
+     "say": "우리와 타인의 연약함, 덧없음, 죽음을 마주한다는 슬픔 쪽, 에너지 회복이라는 행동 쪽. 빈칸 추론의 근거가 되는 문장이야.",
+     "read": "vulnerability, transience and mortality"
+    }
+   ],
+   "check": [
+    {
+     "q": "At a psychological level, ___ supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss.",
+     "options": [
+      "it",
+      "which"
+     ],
+     "answer": 0,
+     "why": "새 문장의 주어니까 대명사 it. which를 쓰면 주절이 없어져."
+    },
+    {
+     "q": "At a psychological level, it supports us to ___ face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss.",
+     "options": [
+      "both",
+      "either"
+     ],
+     "answer": 0,
+     "why": "뒤에 and가 있으니까 both. either는 or와 짝이야."
+    },
+    {
+     "q": "At a psychological level, it supports us to both face into our own and others' vulnerability, transience and mortality, and ___ life energy after significant loss.",
+     "options": [
+      "to repair",
+      "repairing"
+     ],
+     "answer": 0,
+     "why": "to face와 나란히 이어지니까 to repair."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life.",
+   "steps": [
+    {
+     "hl": [
+      "Grief work"
+     ],
+     "tag": "S",
+     "say": "주어는 Grief work, 애도 작업."
+    },
+    {
+     "hl": [
+      "honours"
+     ],
+     "tag": "V",
+     "say": "동사는 honours, '존중하다'. 영국식 철자라 u가 들어가."
+    },
+    {
+     "hl": [
+      "the loss, the sadness and the experience of diminishment or absence"
+     ],
+     "tag": "O",
+     "say": "목적어 세 개가 나란히. 상실, 슬픔, 줄어듦이나 부재의 경험."
+    },
+    {
+     "hl": [
+      "while also setting up the ground"
+     ],
+     "tag": "구문",
+     "say": "while 뒤에 현재분사 setting. 애도 작업이 기반을 '마련하는' 거라 능동이야. 접속사를 남겨서 대조를 분명히 했어."
+    },
+    {
+     "hl": [
+      "self-transformation and the continuation of life"
+     ],
+     "tag": "어휘",
+     "say": "self-transformation은 자기 변화, continuation of life는 삶의 지속."
+    }
+   ],
+   "check": [
+    {
+     "q": "Grief work ___ the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life.",
+     "options": [
+      "honours",
+      "honouring"
+     ],
+     "answer": 0,
+     "why": "문장에 동사가 없으면 안 되니까 honours."
+    },
+    {
+     "q": "Grief work honours the loss, the sadness and the experience of diminishment or absence, while also ___ up the ground for self-transformation and the continuation of life.",
+     "options": [
+      "setting",
+      "set"
+     ],
+     "answer": 0,
+     "why": "while 뒤 분사구문이고 주어가 '마련하는' 쪽이니까 setting."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "Psychotherapist Fran Weller describes grief work as \"an act of devotion, rooted in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\"",
+   "steps": [
+    {
+     "hl": [
+      "Psychotherapist Fran Weller"
+     ],
+     "tag": "S",
+     "say": "주어는 심리치료사 Fran Weller. 직업이 이름 앞에 오면 관사를 빼기도 해."
+    },
+    {
+     "hl": [
+      "describes"
+     ],
+     "tag": "V",
+     "say": "동사는 describes."
+    },
+    {
+     "hl": [
+      "grief work"
+     ],
+     "tag": "O",
+     "say": "목적어는 grief work. describe A as B, 'A를 B라고 묘사하다'."
+    },
+    {
+     "hl": [
+      "rooted in love and compassion"
+     ],
+     "tag": "수식",
+     "say": "rooted in은 '~에 뿌리를 둔'. 행위가 뿌리 두어'진' 거라 과거분사야."
+    },
+    {
+     "hl": [
+      "that requires"
+     ],
+     "tag": "수식",
+     "say": "that절이 an act of devotion을 꾸며. 단수 명사라서 requires."
+    },
+    {
+     "hl": [
+      "deepening, attending and listening"
+     ],
+     "tag": "어휘",
+     "say": "of 뒤에 동명사 세 개. 깊어지기, 주의 기울이기, 귀 기울이기. 귀 쫑긋, 나도 잘 들을게.",
+     "read": "deepening, attending and listening"
+    }
+   ],
+   "check": [
+    {
+     "q": "Psychotherapist Fran Weller describes grief work ___ \"an act of devotion, rooted in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\"",
+     "options": [
+      "as",
+      "is"
+     ],
+     "answer": 0,
+     "why": "describe A as B 구조야. 동사 describes가 이미 있어."
+    },
+    {
+     "q": "Psychotherapist Fran Weller describes grief work as \"an act of devotion, ___ in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\"",
+     "options": [
+      "rooted",
+      "is rooted"
+     ],
+     "answer": 0,
+     "why": "명사를 덧붙여 꾸미는 과거분사구야. 동사 is를 넣으면 문장이 깨져."
+    },
+    {
+     "q": "Psychotherapist Fran Weller describes grief work as \"an act of devotion, rooted in love and compassion\" ___ \"an ongoing practice of deepening, attending and listening.\"",
+     "options": [
+      "that requires",
+      "requires"
+     ],
+     "answer": 0,
+     "why": "앞 명사를 꾸미려면 관계대명사 that이 필요해."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains.",
+   "steps": [
+    {
+     "hl": [
+      "When we grieve for what is lost"
+     ],
+     "tag": "수식",
+     "say": "When절이야. grieve for는 '~에 대해 슬퍼하다'. what is lost는 '잃어버린 것'."
+    },
+    {
+     "hl": [
+      "it"
+     ],
+     "tag": "S",
+     "say": "주절의 주어 it은 앞의 상황 전체, 애도하는 일을 가리켜."
+    },
+    {
+     "hl": [
+      "clears the way"
+     ],
+     "tag": "V",
+     "say": "clear the way는 '길을 열어 주다'."
+    },
+    {
+     "hl": [
+      "towards a strengthening of love and commitment"
+     ],
+     "tag": "구문",
+     "say": "strengthening은 '강화'라는 명사로 쓰였어. 관사 a와 of가 붙어."
+    },
+    {
+     "hl": [
+      "for what remains"
+     ],
+     "tag": "어휘",
+     "say": "what remains는 '남아 있는 것'. remain은 자동사라 수동태가 안 돼."
+    }
+   ],
+   "check": [
+    {
+     "q": "When we grieve for ___ is lost, it clears the way towards a strengthening of love and commitment for what remains.",
+     "options": [
+      "what",
+      "that"
+     ],
+     "answer": 0,
+     "why": "선행사 없이 '~것'을 뜻하니까 what."
+    },
+    {
+     "q": "When we grieve for what is lost, it clears the way towards a strengthening ___ love and commitment for what remains.",
+     "options": [
+      "of",
+      "for"
+     ],
+     "answer": 0,
+     "why": "명사로 쓰인 strengthening 뒤에는 of로 대상을 이어."
+    },
+    {
+     "q": "When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what ___.",
+     "options": [
+      "remains",
+      "is remained"
+     ],
+     "answer": 0,
+     "why": "remain은 자동사라 수동태로 못 써."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them.",
+   "steps": [
+    {
+     "hl": [
+      "In time"
+     ],
+     "tag": "수식",
+     "say": "In time은 '시간이 지나면'."
+    },
+    {
+     "hl": [
+      "this"
+     ],
+     "tag": "S",
+     "say": "주어 this는 앞 문장, 사랑과 헌신이 강해지는 걸 가리켜."
+    },
+    {
+     "hl": [
+      "may build"
+     ],
+     "tag": "V",
+     "say": "동사는 may build."
+    },
+    {
+     "hl": [
+      "a desire to make good from the loss"
+     ],
+     "tag": "O",
+     "say": "목적어는 a desire. to make good이 '~을 만들어 내려는 욕구'로 꾸며. 상실에서 좋은 걸 만들려는 마음이야."
+    },
+    {
+     "hl": [
+      "by repairing as many damages as we can and/or compensating for them"
+     ],
+     "tag": "핵심",
+     "say": "by 뒤에 동명사 repairing과 compensating이 나란히. as many 명사 as we can은 '할 수 있는 한 많은'. 빈칸 추론의 근거, 행동 동기 쪽이야.",
+     "read": "as many damages as we can"
+    }
+   ],
+   "check": [
+    {
+     "q": "In time this may build a desire ___ good from the loss by repairing as many damages as we can and/or compensating for them.",
+     "options": [
+      "to make",
+      "make"
+     ],
+     "answer": 0,
+     "why": "명사 desire를 꾸미는 to부정사."
+    },
+    {
+     "q": "In time this may build a desire to make good from the loss by repairing as ___ damages as we can and/or compensating for them.",
+     "options": [
+      "many",
+      "more"
+     ],
+     "answer": 0,
+     "why": "as ~ as 사이에는 원급 many."
+    },
+    {
+     "q": "In time this may build a desire to make good from the loss by repairing as many damages as we can and/or ___ for them.",
+     "options": [
+      "compensating",
+      "compensate"
+     ],
+     "answer": 0,
+     "why": "by 뒤 repairing과 나란히 이어지니까 동명사 compensating."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "Grief can make us both very sad and very motivated to act.",
+   "steps": [
+    {
+     "hl": [
+      "Grief"
+     ],
+     "tag": "S",
+     "say": "주어는 Grief."
+    },
+    {
+     "hl": [
+      "can make"
+     ],
+     "tag": "V",
+     "say": "동사는 can make. make 목적어 형용사는 '~을 …하게 만들다'."
+    },
+    {
+     "hl": [
+      "us"
+     ],
+     "tag": "O",
+     "say": "목적어는 us."
+    },
+    {
+     "hl": [
+      "both very sad and very motivated to act"
+     ],
+     "tag": "OC",
+     "say": "both A and B로 보어 두 개. 형용사 sad, 그리고 동기를 부여'받은' motivated."
+    },
+    {
+     "hl": [
+      "motivated to act"
+     ],
+     "tag": "핵심",
+     "say": "주제문이자 빈칸 정답이었어. 슬픔과 행동, 두 쪽을 다 담은 게 포인트야.",
+     "read": "Grief can make us both very sad and very motivated to act."
+    }
+   ],
+   "check": [
+    {
+     "q": "Grief can make us ___ very sad and very motivated to act.",
+     "options": [
+      "both",
+      "either"
+     ],
+     "answer": 0,
+     "why": "and와 짝이니까 both."
+    },
+    {
+     "q": "Grief can make us both very ___ and very motivated to act.",
+     "options": [
+      "sad",
+      "sadly"
+     ],
+     "answer": 0,
+     "why": "make의 목적격보어 자리라서 형용사 sad."
+    },
+    {
+     "q": "Grief can make us both very sad and very ___ to act.",
+     "options": [
+      "motivated",
+      "motivating"
+     ],
+     "answer": 0,
+     "why": "우리가 동기를 '부여받는' 거니까 motivated."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 애도는 연약함과 상실을 마주하는 슬픔이면서, 남은 것을 사랑하고 피해를 고치려는 힘이기도 해.",
+  "정답은 1번, make us both very sad and very motivated to act. 3번과 4번, 7번 문장이 슬픔과 행동을 함께 말해 준 게 근거야.",
+  "헷갈렸던 오답은 2번, 상실의 중요성을 저평가하게 한다야. 복구하려는 마음을 '잊는 것'으로 오해하기 쉬운데, 애도는 오히려 상실을 존중해."
+ ]
+}

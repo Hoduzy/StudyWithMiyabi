@@ -1,0 +1,439 @@
+{
+ "key": "10-33",
+ "title": "평생에 걸친 인간 발달과 가소성",
+ "intro": [
+  "이번 지문은 사람이 평생 동안 계속 변하고 자랄 수 있다는 이야기야. 그 열쇠가 '가소성'이라는 개념이래.",
+  "빈칸 추론 문제였어. 글 전체가 '변화와 적응'을 반복해서 말하니까 그 흐름을 따라가자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "인간 발달은 정해진 단계가 아니라 계속 변하는 유연한 과정이야. 그 중심에 가소성이 있어."
+  },
+  {
+   "part": "전개",
+   "range": "3~4",
+   "say": "가소성은 경험에 맞춰 바뀌고 적응하는 능력이야. 사람은 평생 성장하는 능동적인 주체래."
+  },
+  {
+   "part": "마무리",
+   "range": "5~7",
+   "say": "예전엔 발달이 어린 시절에만 일어난다고 봤지만, 가소성은 발달이 평생 계속된다고 말해. 어느 단계든 변할 여지가 있어."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Human development is now increasingly understood as an ongoing, flexible, and evolving process rather than a fixed sequence of stages.",
+   "steps": [
+    {
+     "hl": [
+      "Human development"
+     ],
+     "tag": "S",
+     "say": "주어는 Human development, 인간 발달."
+    },
+    {
+     "hl": [
+      "is now increasingly understood as"
+     ],
+     "tag": "V",
+     "say": "발달이 이해'되는' 거라 수동태. understand A as B, 'A를 B로 이해하다'."
+    },
+    {
+     "hl": [
+      "an ongoing, flexible, and evolving process"
+     ],
+     "tag": "C",
+     "say": "형용사 세 개가 나란히. 계속되고, 유연하고, 진화하는 과정."
+    },
+    {
+     "hl": [
+      "rather than a fixed sequence of stages"
+     ],
+     "tag": "핵심",
+     "say": "A rather than B, 'B보다는 A'. 정해진 단계가 아니라는 거야. fixed는 '고정된'. 빈칸 추론의 근거 문장이야.",
+     "read": "an ongoing, flexible, and evolving process rather than a fixed sequence of stages"
+    }
+   ],
+   "check": [
+    {
+     "q": "Human development is now increasingly ___ as an ongoing, flexible, and evolving process rather than a fixed sequence of stages.",
+     "options": [
+      "understood",
+      "understanding"
+     ],
+     "answer": 0,
+     "why": "발달이 이해'되는' 거니까 수동태."
+    },
+    {
+     "q": "Human development is now increasingly understood as an ongoing, ___, and evolving process rather than a fixed sequence of stages.",
+     "options": [
+      "flexible",
+      "flexibly"
+     ],
+     "answer": 0,
+     "why": "명사 process를 꾸미는 형용사들이 나란히 있어."
+    },
+    {
+     "q": "Human development is now increasingly understood as an ongoing, flexible, and evolving process rather than a ___ sequence of stages.",
+     "options": [
+      "fixed",
+      "fixing"
+     ],
+     "answer": 0,
+     "why": "순서가 고정'된' 거라 fixed."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "At the core of this perspective lies the concept of plasticity.",
+   "steps": [
+    {
+     "hl": [
+      "At the core of this perspective"
+     ],
+     "tag": "수식",
+     "say": "장소를 나타내는 부사구가 맨 앞에 나왔어. '이 관점의 중심에는'."
+    },
+    {
+     "hl": [
+      "lies"
+     ],
+     "tag": "V",
+     "say": "그래서 동사 lies가 주어보다 먼저 왔어. lie는 '있다'라는 자동사야. lay는 '놓다'라 다른 말이야."
+    },
+    {
+     "hl": [
+      "the concept of plasticity"
+     ],
+     "tag": "S",
+     "say": "진짜 주어는 the concept of plasticity. 가소성은 변할 수 있는 성질이야.",
+     "read": "lies the concept of plasticity"
+    }
+   ],
+   "check": [
+    {
+     "q": "At the core of this perspective ___ the concept of plasticity.",
+     "options": [
+      "lies",
+      "lays"
+     ],
+     "answer": 0,
+     "why": "'있다'는 자동사 lie. lay는 목적어가 필요한 '놓다'야."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "Plasticity refers to the human capacity to change, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes.",
+   "steps": [
+    {
+     "hl": [
+      "Plasticity"
+     ],
+     "tag": "S",
+     "say": "주어는 Plasticity."
+    },
+    {
+     "hl": [
+      "refers to"
+     ],
+     "tag": "V",
+     "say": "refer to, '~을 가리키다'. to가 꼭 있어야 해."
+    },
+    {
+     "hl": [
+      "the human capacity"
+     ],
+     "tag": "O",
+     "say": "가리키는 건 인간의 능력."
+    },
+    {
+     "hl": [
+      "to change, adapt, and reorganize"
+     ],
+     "tag": "수식",
+     "say": "to 뒤에 동사원형 세 개가 나란히. 바꾸고, 적응하고, 다시 짜는 능력."
+    },
+    {
+     "hl": [
+      "in response to life experiences, environmental demands, and biological changes"
+     ],
+     "tag": "핵심",
+     "say": "in response to는 '~에 반응하여'. 빈칸 추론 근거 문장이야. 변화와 적응, 핵심 단어를 기억해."
+    }
+   ],
+   "check": [
+    {
+     "q": "Plasticity ___ the human capacity to change, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes.",
+     "options": [
+      "refers to",
+      "refers"
+     ],
+     "answer": 0,
+     "why": "'~을 가리키다'는 refer to."
+    },
+    {
+     "q": "Plasticity refers to the human capacity ___, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes.",
+     "options": [
+      "to change",
+      "change"
+     ],
+     "answer": 0,
+     "why": "capacity를 꾸미는 to부정사."
+    },
+    {
+     "q": "Plasticity refers to the human capacity to change, adapt, and ___ cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes.",
+     "options": [
+      "reorganize",
+      "reorganizing"
+     ],
+     "answer": 0,
+     "why": "to 뒤 change, adapt와 나란히 동사원형."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "It highlights that individuals are not merely passive recipients of development but active agents capable of growth throughout their lives.",
+   "steps": [
+    {
+     "hl": [
+      "It"
+     ],
+     "tag": "S",
+     "say": "It은 Plasticity를 받아."
+    },
+    {
+     "hl": [
+      "highlights"
+     ],
+     "tag": "V",
+     "say": "동사는 highlights, '강조하다'."
+    },
+    {
+     "hl": [
+      "that individuals are not merely passive recipients of development"
+     ],
+     "tag": "O",
+     "say": "that절이 목적어. not merely A but B, 'A뿐만이 아니라 B'. 수동적으로 받기만 하는 존재가 아니래."
+    },
+    {
+     "hl": [
+      "active agents capable of growth throughout their lives"
+     ],
+     "tag": "구문",
+     "say": "but 뒤에 B. 평생 성장할 수 있는 능동적인 주체야. capable of가 agents를 꾸며."
+    }
+   ],
+   "check": [
+    {
+     "q": "It highlights ___ individuals are not merely passive recipients of development but active agents capable of growth throughout their lives.",
+     "options": [
+      "that",
+      "of"
+     ],
+     "answer": 0,
+     "why": "뒤에 완전한 절이 오니까 접속사 that."
+    },
+    {
+     "q": "It highlights that individuals are not merely passive recipients of development but active agents ___ of growth throughout their lives.",
+     "options": [
+      "capable",
+      "capably"
+     ],
+     "answer": 0,
+     "why": "명사 agents를 꾸미는 형용사."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "In earlier views, development was believed to occur mainly during childhood, with adulthood seen as a period of stability and old age as a phase of decline.",
+   "steps": [
+    {
+     "hl": [
+      "In earlier views"
+     ],
+     "tag": "수식",
+     "say": "In earlier views, '예전 관점에서는'. 이제 옛날 생각이 나와."
+    },
+    {
+     "hl": [
+      "development"
+     ],
+     "tag": "S",
+     "say": "주어는 development."
+    },
+    {
+     "hl": [
+      "was believed to occur mainly during childhood"
+     ],
+     "tag": "V",
+     "say": "be believed to do, '~한다고 믿어지다'. 발달은 주로 어린 시절에 일어난다고 믿었대."
+    },
+    {
+     "hl": [
+      "with adulthood seen as a period of stability"
+     ],
+     "tag": "구문",
+     "say": "with 명사 분사, '~가 …한 채로'. 성인기가 '여겨지는' 거라 과거분사 seen."
+    },
+    {
+     "hl": [
+      "old age as a phase of decline"
+     ],
+     "tag": "핵심",
+     "say": "노년기는 쇠퇴의 단계로. 반복되는 seen이 생략됐어. 서술형과 문장 삽입 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "In earlier views, development ___ to occur mainly during childhood, with adulthood seen as a period of stability and old age as a phase of decline.",
+     "options": [
+      "was believed",
+      "believed"
+     ],
+     "answer": 0,
+     "why": "발달이 그렇게 믿어'진' 거라 수동태."
+    },
+    {
+     "q": "In earlier views, development was believed to occur mainly during childhood, ___ adulthood seen as a period of stability and old age as a phase of decline.",
+     "options": [
+      "with",
+      "as"
+     ],
+     "answer": 0,
+     "why": "명사와 분사가 이어지니까 with 분사구문. as는 동사가 있는 절을 받아."
+    },
+    {
+     "q": "In earlier views, development was believed to occur mainly during childhood, with adulthood ___ as a period of stability and old age as a phase of decline.",
+     "options": [
+      "seen",
+      "seeing"
+     ],
+     "answer": 0,
+     "why": "성인기가 그렇게 여겨'지는' 거라 seen."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "The concept of plasticity challenges this rigid outlook by emphasizing that development continues across the entire lifespan.",
+   "steps": [
+    {
+     "hl": [
+      "The concept of plasticity"
+     ],
+     "tag": "S",
+     "say": "주어는 The concept of plasticity."
+    },
+    {
+     "hl": [
+      "challenges"
+     ],
+     "tag": "V",
+     "say": "challenge는 여기서 '이의를 제기하다'."
+    },
+    {
+     "hl": [
+      "this rigid outlook"
+     ],
+     "tag": "O",
+     "say": "this rigid outlook은 앞 문장의 딱딱한 옛날 관점."
+    },
+    {
+     "hl": [
+      "by emphasizing that development continues across the entire lifespan"
+     ],
+     "tag": "핵심",
+     "say": "by 뒤에 동명사 emphasizing. 발달은 평생 계속된다고 강조해. 문장 삽입에서 this rigid outlook이 단서였어.",
+     "read": "development continues across the entire lifespan"
+    }
+   ],
+   "check": [
+    {
+     "q": "The concept of plasticity ___ this rigid outlook by emphasizing that development continues across the entire lifespan.",
+     "options": [
+      "challenges",
+      "challenging"
+     ],
+     "answer": 0,
+     "why": "문장의 동사 자리야."
+    },
+    {
+     "q": "The concept of plasticity challenges this rigid outlook by ___ that development continues across the entire lifespan.",
+     "options": [
+      "emphasizing",
+      "emphasize"
+     ],
+     "answer": 0,
+     "why": "전치사 by 뒤에는 동명사."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "Although the extent of change may vary at different stages, every phase of life allows room for adaptation and transformation.",
+   "steps": [
+    {
+     "hl": [
+      "Although the extent of change may vary at different stages"
+     ],
+     "tag": "수식",
+     "say": "Although 뒤에 절이 왔어. despite는 명사만 받아. 변화의 정도는 단계마다 다를 수 있지만."
+    },
+    {
+     "hl": [
+      "every phase of life"
+     ],
+     "tag": "S",
+     "say": "주어는 every phase. every 뒤는 단수야."
+    },
+    {
+     "hl": [
+      "allows"
+     ],
+     "tag": "V",
+     "say": "그래서 동사도 단수 allows."
+    },
+    {
+     "hl": [
+      "room for adaptation and transformation"
+     ],
+     "tag": "핵심",
+     "say": "room for는 '~의 여지'. 적응과 변화의 여지를 준대. 이게 빈칸 정답이었어.",
+     "read": "every phase of life allows room for adaptation and transformation"
+    }
+   ],
+   "check": [
+    {
+     "q": "___ the extent of change may vary at different stages, every phase of life allows room for adaptation and transformation.",
+     "options": [
+      "Although",
+      "Despite"
+     ],
+     "answer": 0,
+     "why": "뒤에 주어와 동사가 있는 절이니까 접속사 Although."
+    },
+    {
+     "q": "Although the extent of change may vary at different stages, every phase of life ___ room for adaptation and transformation.",
+     "options": [
+      "allows",
+      "allow"
+     ],
+     "answer": 0,
+     "why": "every phase는 단수라서 allows."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 인간 발달은 정해진 단계가 아니라 평생 이어지는 유연한 과정이야. 가소성 덕분에 사람은 어느 나이에서든 적응하고 변할 수 있어.",
+  "정답은 2번, allows room for adaptation and transformation. 1번과 3번 문장의 change, adapt가 그대로 이어져.",
+  "헷갈렸던 오답은 4번, 의미 있는 성장에 안정이 필요하다야. 성인기를 안정기로 본 건 예전의 '딱딱한 관점'이라 글쓴이가 반박한 내용이야."
+ ]
+}

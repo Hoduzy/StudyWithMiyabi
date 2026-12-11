@@ -1,0 +1,493 @@
+{
+ "key": "9-29",
+ "title": "자본주의, 비용 상승, 그리고 미개척 영역의 수탈",
+ "intro": [
+  "이번 지문은 조금 어려운 경제 이야기야. 자본주의는 값싼 노동과 자연을 계속 찾아다녀야 하는데, 시간이 지나면 모든 게 비싸진대.",
+  "어법 문제였어. 관계부사 where와 관계대명사 which를 구분하는 게 정답 포인트야. 오늘은 그 차이를 확실히 잡자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "자본주의는 값싼 자연의 바다 속에 현금 거래의 섬들이 떠 있는 구조야. 그 안에서 사는 비용은 점점 비싸져."
+  },
+  {
+   "part": "전개",
+   "range": "3~6",
+   "say": "불평등이 시위를 부르고, 노동자는 존엄을 요구하고, 에너지는 바닥나고, 기후가 변해서 작물도 비싸져."
+  },
+  {
+   "part": "마무리",
+   "range": "7",
+   "say": "그래서 새로운 값싼 것을 빼앗을 수 있는 미개척 영역이 자본주의에 중요해져."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap—or potentially cheap—natures.",
+   "steps": [
+    {
+     "hl": [
+      "Capitalism"
+     ],
+     "tag": "S",
+     "say": "주어는 Capitalism."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "not a system",
+      "but rather one"
+     ],
+     "tag": "구문",
+     "say": "not A but rather B, 'A가 아니라 오히려 B'. 보어 두 개가 대비돼. one은 반복을 피하려고 a system 대신 쓴 말이야."
+    },
+    {
+     "hl": [
+      "where cash is everywhere"
+     ],
+     "tag": "수식",
+     "say": "where 뒤에 cash is everywhere라는 완전한 절이 와. 그래서 관계부사 where야. everywhere 앞엔 전치사를 붙이지 않아."
+    },
+    {
+     "hl": [
+      "in which islands of cash exchange exist"
+     ],
+     "tag": "수식",
+     "say": "in which도 뒤에 완전한 절이 와. 주어 islands가 복수니까 동사는 exist야.",
+     "read": "in which islands of cash exchange exist"
+    },
+    {
+     "hl": [
+      "cheap—or potentially cheap—natures"
+     ],
+     "tag": "어휘",
+     "say": "cheap은 명사 natures를 꾸미는 형용사라서 cheaply가 아니야. 여기서 natures는 '자연물들'이라는 셀 수 있는 명사로 쓰였어. 서술형에 잘 나오는 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Capitalism is not a system ___ cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap—or potentially cheap—natures.",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤에 cash is everywhere라는 완전한 절이 와. 빠진 게 없으니까 관계부사 where."
+    },
+    {
+     "q": "Capitalism is not a system where cash is everywhere but rather one ___ islands of cash exchange exist within oceans of cheap—or potentially cheap—natures.",
+     "options": [
+      "in which",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤 절이 완전하니까 which만으로는 안 돼. 전치사를 붙인 in which가 맞아."
+    },
+    {
+     "q": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange ___ within oceans of cheap—or potentially cheap—natures.",
+     "options": [
+      "exist",
+      "exists"
+     ],
+     "answer": 0,
+     "why": "주어는 복수 islands야. cash exchange에 속지 말자."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "Reproducing life within the cash nexus is expensive, and it grows more expensive over time.",
+   "steps": [
+    {
+     "hl": [
+      "Reproducing life within the cash nexus"
+     ],
+     "tag": "S",
+     "say": "주어는 동명사구 Reproducing life within the cash nexus. '현금 거래 관계 안에서 삶을 재생산하는 것'."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동명사 주어는 단수 취급이라서 is."
+    },
+    {
+     "hl": [
+      "expensive"
+     ],
+     "tag": "C",
+     "say": "보어는 expensive."
+    },
+    {
+     "hl": [
+      "it grows more expensive"
+     ],
+     "tag": "구문",
+     "say": "and 뒤에 새 절. grow 뒤에 형용사가 오면 '더 ~해지다'. 그래서 부사 expensively가 아니라 형용사 expensive야.",
+     "read": "it grows more expensive over time"
+    }
+   ],
+   "check": [
+    {
+     "q": "___ life within the cash nexus is expensive, and it grows more expensive over time.",
+     "options": [
+      "Reproducing",
+      "Reproduce"
+     ],
+     "answer": 0,
+     "why": "문장의 주어 자리야. 동사원형은 주어가 될 수 없으니까 동명사 Reproducing."
+    },
+    {
+     "q": "Reproducing life within the cash nexus is expensive, and ___ grows more expensive over time.",
+     "options": [
+      "it",
+      "which"
+     ],
+     "answer": 0,
+     "why": "and가 이미 두 절을 이어 줘. 또 접속하는 which는 안 되고 대명사 it이 맞아."
+    },
+    {
+     "q": "Reproducing life within the cash nexus is expensive, and it grows more ___ over time.",
+     "options": [
+      "expensive",
+      "expensively"
+     ],
+     "answer": 0,
+     "why": "grow가 '~해지다'로 쓰이면 보어로 형용사가 와."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "Workers' wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we've recently seen bring about populist protests in the United States and the United Kingdom.",
+   "steps": [
+    {
+     "hl": [
+      "Workers' wages"
+     ],
+     "tag": "S",
+     "say": "주어는 Workers' wages, 노동자의 임금."
+    },
+    {
+     "hl": [
+      "can be frozen, even rolled back"
+     ],
+     "tag": "V",
+     "say": "동사는 can be frozen. 임금이 '동결되는' 거라서 수동태고, rolled back도 같은 수동의 의미로 붙었어."
+    },
+    {
+     "hl": [
+      "inequality"
+     ],
+     "tag": "S",
+     "say": "but 뒤 두 번째 절의 주어는 inequality."
+    },
+    {
+     "hl": [
+      "leads to"
+     ],
+     "tag": "V",
+     "say": "동사는 leads to, '~으로 이어지다'.",
+     "read": "inequality leads to crises"
+    },
+    {
+     "hl": [
+      "the kind we've recently seen bring about"
+     ],
+     "tag": "구문",
+     "say": "kind 뒤에 목적격 관계대명사가 생략됐어. see 목적어 동사원형 구조라서 seen 뒤에 bring이 왔어. 이 문장은 서술형 대비야."
+    },
+    {
+     "hl": [
+      "crises"
+     ],
+     "tag": "어휘",
+     "say": "crises는 crisis의 복수형, '위기들'이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Workers' wages can be frozen, even ___ back, but in the end inequality leads to crises of the kind we've recently seen bring about populist protests in the United States and the United Kingdom.",
+     "options": [
+      "rolled",
+      "rolling"
+     ],
+     "answer": 0,
+     "why": "임금이 '되돌려지는' 거니까 frozen처럼 수동의 과거분사 rolled."
+    },
+    {
+     "q": "Workers' wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we've recently seen ___ about populist protests in the United States and the United Kingdom.",
+     "options": [
+      "bring",
+      "to bring"
+     ],
+     "answer": 0,
+     "why": "지각동사 see는 목적격보어로 동사원형을 써. to부정사는 안 와."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Workers demand dignity, and their labor becomes expensive.",
+   "steps": [
+    {
+     "hl": [
+      "Workers"
+     ],
+     "tag": "S",
+     "say": "주어는 Workers."
+    },
+    {
+     "hl": [
+      "demand"
+     ],
+     "tag": "V",
+     "say": "동사는 demand, '요구하다'."
+    },
+    {
+     "hl": [
+      "dignity"
+     ],
+     "tag": "O",
+     "say": "목적어는 dignity, 존엄성."
+    },
+    {
+     "hl": [
+      "their labor becomes expensive"
+     ],
+     "tag": "구문",
+     "say": "and 뒤 절. their는 workers를 받아서 복수 소유격이야. become 뒤엔 형용사 보어 expensive."
+    }
+   ],
+   "check": [
+    {
+     "q": "Workers demand dignity, and ___ labor becomes expensive.",
+     "options": [
+      "their",
+      "its"
+     ],
+     "answer": 0,
+     "why": "가리키는 대상이 복수 workers니까 their."
+    },
+    {
+     "q": "Workers demand dignity, and their labor becomes ___.",
+     "options": [
+      "expensive",
+      "expensively"
+     ],
+     "answer": 0,
+     "why": "become 뒤에는 보어가 와야 해. 그래서 형용사 expensive."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "Production processes burn through an island, and energy is no longer cheap.",
+   "steps": [
+    {
+     "hl": [
+      "Production processes"
+     ],
+     "tag": "S",
+     "say": "주어는 Production processes."
+    },
+    {
+     "hl": [
+      "burn through"
+     ],
+     "tag": "V",
+     "say": "동사는 burn through, '~을 다 써 버리다'. 여기서 through는 전치사라서 목적어가 반드시 뒤에 와."
+    },
+    {
+     "hl": [
+      "an island"
+     ],
+     "tag": "O",
+     "say": "목적어는 an island. 1번 문장의 '현금 거래의 섬'을 말해."
+    },
+    {
+     "hl": [
+      "no longer cheap"
+     ],
+     "tag": "어휘",
+     "say": "no longer는 '더는 ~ 아닌'. not ~ any longer랑 같은 뜻이야. no more랑 헷갈리지 마.",
+     "read": "energy is no longer cheap"
+    }
+   ],
+   "check": [
+    {
+     "q": "Production processes burn ___, and energy is no longer cheap.",
+     "options": [
+      "through an island",
+      "an island through"
+     ],
+     "answer": 0,
+     "why": "through는 전치사라서 목적어가 바로 뒤에 와."
+    },
+    {
+     "q": "Production processes burn through an island, and energy is no ___ cheap.",
+     "options": [
+      "longer",
+      "more"
+     ],
+     "answer": 0,
+     "why": "'더는 ~ 아닌'이라는 뜻은 no longer로 써."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "The climate changes, and crops can no longer grow as abundantly as they once did.",
+   "steps": [
+    {
+     "hl": [
+      "The climate changes"
+     ],
+     "tag": "구문",
+     "say": "첫 절은 The climate changes. 주어와 동사만 있는 짧은 절이야."
+    },
+    {
+     "hl": [
+      "crops"
+     ],
+     "tag": "S",
+     "say": "두 번째 절의 주어는 crops, 작물."
+    },
+    {
+     "hl": [
+      "can no longer grow"
+     ],
+     "tag": "V",
+     "say": "동사는 can grow. no longer가 조동사와 동사 사이에 들어갔어."
+    },
+    {
+     "hl": [
+      "as abundantly as"
+     ],
+     "tag": "수식",
+     "say": "as 원급 as, '~만큼'. 동사 grow를 꾸미니까 부사 abundantly야.",
+     "read": "as abundantly as they once did"
+    },
+    {
+     "hl": [
+      "did"
+     ],
+     "tag": "핵심",
+     "say": "did는 앞의 grew를 대신하는 대동사야. 일반동사를 받으니까 were가 아니라 did."
+    }
+   ],
+   "check": [
+    {
+     "q": "The climate changes, and crops can no longer grow as ___ as they once did.",
+     "options": [
+      "abundantly",
+      "abundant"
+     ],
+     "answer": 0,
+     "why": "동사 grow를 꾸미니까 부사 abundantly."
+    },
+    {
+     "q": "The climate changes, and crops can no longer grow as abundantly as they once ___.",
+     "options": [
+      "did",
+      "were"
+     ],
+     "answer": 0,
+     "why": "앞의 일반동사 grow를 대신하니까 did. be동사 were는 못 받아."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "Frontiers are so important in these processes because they offer places where the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+   "steps": [
+    {
+     "hl": [
+      "Frontiers"
+     ],
+     "tag": "S",
+     "say": "주어는 Frontiers, 미개척 영역들."
+    },
+    {
+     "hl": [
+      "are"
+     ],
+     "tag": "V",
+     "say": "동사는 are."
+    },
+    {
+     "hl": [
+      "so important"
+     ],
+     "tag": "C",
+     "say": "보어는 important. so 뒤엔 형용사, such 뒤엔 명사가 와."
+    },
+    {
+     "hl": [
+      "because they offer places"
+     ],
+     "tag": "수식",
+     "say": "because 뒤엔 주어와 동사가 있는 절이 와. 명사만 올 땐 because of를 써."
+    },
+    {
+     "hl": [
+      "where the new cheap things can be seized"
+     ],
+     "tag": "핵심",
+     "say": "여기가 바로 정답 자리! 뒤에 완전한 절이 오니까 which가 아니라 관계부사 where야. 빈칸에도 잘 나오는 문장이야.",
+     "read": "places where the new cheap things can be seized"
+    },
+    {
+     "hl": [
+      "can be forcefully taken"
+     ],
+     "tag": "구문",
+     "say": "대시 뒤 절도 수동태야. 노동이 강제로 '빼앗기는' 거니까 be taken. other 뒤에는 복수 natures가 왔어."
+    }
+   ],
+   "check": [
+    {
+     "q": "Frontiers are so important in these processes because they offer places ___ the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤에 빠진 성분이 없는 완전한 절이야. 그래서 관계부사 where. 실제 시험 정답 포인트였어."
+    },
+    {
+     "q": "Frontiers are so important in these processes ___ they offer places where the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+     "options": [
+      "because",
+      "because of"
+     ],
+     "answer": 0,
+     "why": "뒤에 they offer라는 절이 와. 절 앞에는 접속사 because."
+    },
+    {
+     "q": "Frontiers are so important in these processes because they offer places where the new cheap things can be ___— and the cheap work of humans and other natures can be forcefully taken.",
+     "options": [
+      "seized",
+      "seizing"
+     ],
+     "answer": 0,
+     "why": "값싼 것들이 '빼앗기는' 거니까 수동태 be seized."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 자본주의 안에서는 노동, 에너지, 작물이 시간이 갈수록 비싸져. 그래서 값싼 걸 새로 빼앗을 수 있는 미개척 영역이 중요해.",
+  "정답은 5번, which를 where로 고치는 거였어. 관계사 뒤에 완전한 절이 오면 관계부사, 빠진 성분이 있으면 관계대명사. 이게 핵심이야.",
+  "많이 고른 오답은 3번 bring이야. see 목적어 동사원형 구조에서 관계대명사가 생략된 거라서 bring은 맞는 표현이야."
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "key": "9-30",
+ "title": "도덕적 허용, 환경 죄책감, 그리고 도덕적 균형의 추구",
+ "intro": [
+  "이번 지문은 마음의 저울 이야기야. 착한 일을 하면 나쁜 일을 해도 된다고 느끼고, 나쁜 일을 하면 죄책감을 덜려고 착한 일을 찾는대.",
+  "어휘 문제였어. 문맥상 맞지 않는 단어 하나를 찾는 문제니까, 흐름을 따라가며 단어 뜻을 확인하자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "친환경 제품을 사면 '착한 일 했다'고 느껴서 오히려 부정행위를 하기 쉬워. 이걸 도덕적 허용이라고 해."
+  },
+  {
+   "part": "전개",
+   "range": "3~5",
+   "say": "환경에 해로운 일을 떠올리면 환경 죄책감이 생겨. 그걸 빨리 털어내려고 쉬운 해결책을 믿으려 해."
+  },
+  {
+   "part": "마무리",
+   "range": "6~7",
+   "say": "사람들은 행동에 대한 평가도 바꿔. 환경 피해 증거를 보면 환경 청원서에 서명할 가능성이 더 높아져."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Some people are more likely to cheat and steal after purchasing \"eco-friendly\" products, probably because they feel licensed to do so since they morally account the \"eco-friendly\" choice as a \"good\" deed.",
+   "steps": [
+    {
+     "hl": [
+      "Some people"
+     ],
+     "tag": "S",
+     "say": "주어는 Some people."
+    },
+    {
+     "hl": [
+      "are"
+     ],
+     "tag": "V",
+     "say": "동사는 are."
+    },
+    {
+     "hl": [
+      "more likely to cheat and steal"
+     ],
+     "tag": "C",
+     "say": "보어는 more likely. be likely to do는 '~할 가능성이 있다'. cheat와 steal이 to 뒤에 나란히 동사원형이야.",
+     "read": "more likely to cheat and steal"
+    },
+    {
+     "hl": [
+      "after purchasing"
+     ],
+     "tag": "수식",
+     "say": "after는 전치사라서 뒤에 동명사 purchasing이 와. '구매한 후에'."
+    },
+    {
+     "hl": [
+      "because they feel licensed to do so"
+     ],
+     "tag": "구문",
+     "say": "because 뒤에 절이 와. feel licensed to do는 '~해도 된다고 허락받은 느낌'. 허락을 받는 쪽이라 과거분사 licensed야."
+    },
+    {
+     "hl": [
+      "account the \"eco-friendly\" choice as a \"good\" deed"
+     ],
+     "tag": "어휘",
+     "say": "account A as B는 'A를 B로 여기다'. consider A B랑 비슷한 뜻이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Some people are more likely ___ and steal after purchasing \"eco-friendly\" products, probably because they feel licensed to do so since they morally account the \"eco-friendly\" choice as a \"good\" deed.",
+     "options": [
+      "to cheat",
+      "cheat"
+     ],
+     "answer": 0,
+     "why": "be likely 뒤에는 to부정사가 와."
+    },
+    {
+     "q": "Some people are more likely to cheat and steal after ___ \"eco-friendly\" products, probably because they feel licensed to do so since they morally account the \"eco-friendly\" choice as a \"good\" deed.",
+     "options": [
+      "purchasing",
+      "purchase"
+     ],
+     "answer": 0,
+     "why": "after가 전치사로 쓰였으니까 동명사 purchasing."
+    },
+    {
+     "q": "Some people are more likely to cheat and steal after purchasing \"eco-friendly\" products, probably because they feel ___ to do so since they morally account the \"eco-friendly\" choice as a \"good\" deed.",
+     "options": [
+      "licensed",
+      "licensing"
+     ],
+     "answer": 0,
+     "why": "사람들이 허락을 '받은' 느낌이니까 수동의 licensed."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "Moral licensing has also been observed in the context of cooperation for the good of the environment.",
+   "steps": [
+    {
+     "hl": [
+      "Moral licensing"
+     ],
+     "tag": "S",
+     "say": "주어는 Moral licensing, 도덕적 허용."
+    },
+    {
+     "hl": [
+      "has also been observed"
+     ],
+     "tag": "V",
+     "say": "동사는 has been observed, 현재완료 수동태야. 지금까지 '관찰되어 왔다'.",
+     "read": "has also been observed"
+    },
+    {
+     "hl": [
+      "in the context of cooperation"
+     ],
+     "tag": "수식",
+     "say": "in the context of는 '~의 맥락에서'. 환경을 위한 협력 상황에서도 이런 일이 보인다는 거야."
+    },
+    {
+     "hl": [
+      "for the good of the environment"
+     ],
+     "tag": "어휘",
+     "say": "for the good of는 '~의 이익을 위해'. 여기 good은 '이익'이라는 명사야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Moral licensing has also ___ in the context of cooperation for the good of the environment.",
+     "options": [
+      "been observed",
+      "observed"
+     ],
+     "answer": 0,
+     "why": "도덕적 허용이 무언가를 관찰하는 게 아니라 '관찰되는' 거야. 수동태 been observed."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "When people are reminded of deeds they have done that they know were harmful to the environment, they might be left with a feeling of \"eco-guilt.\"",
+   "steps": [
+    {
+     "hl": [
+      "When people are reminded of deeds"
+     ],
+     "tag": "수식",
+     "say": "When절부터 보자. remind A of B의 수동태라서 are reminded of, '~을 떠올리게 되다'."
+    },
+    {
+     "hl": [
+      "they have done"
+     ],
+     "tag": "수식",
+     "say": "deeds 뒤에 목적격 관계대명사가 생략됐어. '그들이 해 온 행동들'."
+    },
+    {
+     "hl": [
+      "that they know were harmful"
+     ],
+     "tag": "구문",
+     "say": "that 뒤 they know는 끼워 넣은 말이야. 빼고 보면 that were harmful. 선행사 deeds가 복수라서 were.",
+     "read": "that they know were harmful to the environment"
+    },
+    {
+     "hl": [
+      "might be left with"
+     ],
+     "tag": "V",
+     "say": "쉼표 뒤가 주절이야. 주어는 they, 동사는 might be left. leave A with B의 수동태라서 '~이 남겨지다'."
+    },
+    {
+     "hl": [
+      "a feeling of \"eco-guilt.\""
+     ],
+     "tag": "핵심",
+     "say": "남는 감정이 바로 eco-guilt, 환경 죄책감이야. 이 문장은 서술형 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "When people ___ of deeds they have done that they know were harmful to the environment, they might be left with a feeling of \"eco-guilt.\"",
+     "options": [
+      "are reminded",
+      "remind"
+     ],
+     "answer": 0,
+     "why": "사람들이 떠올리게 '되는' 거야. remind A of B의 수동태라서 are reminded of."
+    },
+    {
+     "q": "When people are reminded of deeds they have done that they know ___ harmful to the environment, they might be left with a feeling of \"eco-guilt.\"",
+     "options": [
+      "were",
+      "was"
+     ],
+     "answer": 0,
+     "why": "they know는 끼워 넣은 말이야. that의 선행사는 복수 deeds라서 were."
+    },
+    {
+     "q": "When people are reminded of deeds they have done that they know were harmful to the environment, they might ___ with a feeling of \"eco-guilt.\"",
+     "options": [
+      "be left",
+      "leave"
+     ],
+     "answer": 0,
+     "why": "사람들에게 감정이 '남겨지는' 거라서 수동태 be left."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "People who experience eco-guilt seek pro-environmental actions to compensate for this guilt and restore balance.",
+   "steps": [
+    {
+     "hl": [
+      "People"
+     ],
+     "tag": "S",
+     "say": "주어는 People."
+    },
+    {
+     "hl": [
+      "who experience eco-guilt"
+     ],
+     "tag": "수식",
+     "say": "who experience eco-guilt가 People을 꾸며. '환경 죄책감을 겪는 사람들'."
+    },
+    {
+     "hl": [
+      "seek"
+     ],
+     "tag": "V",
+     "say": "진짜 동사는 seek. 주어가 복수라서 -s가 없어."
+    },
+    {
+     "hl": [
+      "pro-environmental actions"
+     ],
+     "tag": "O",
+     "say": "목적어는 pro-environmental actions, 친환경 행동."
+    },
+    {
+     "hl": [
+      "to compensate for this guilt and restore balance"
+     ],
+     "tag": "수식",
+     "say": "to compensate와 restore가 and로 나란히 이어져. compensate for는 '~을 보상하다, 상쇄하다'. restore는 '회복하다'."
+    }
+   ],
+   "check": [
+    {
+     "q": "People ___ eco-guilt seek pro-environmental actions to compensate for this guilt and restore balance.",
+     "options": [
+      "who experience",
+      "experience"
+     ],
+     "answer": 0,
+     "why": "동사 seek가 따로 있으니까 People을 꾸미려면 관계대명사 who가 필요해."
+    },
+    {
+     "q": "People who experience eco-guilt seek pro-environmental actions to compensate for this guilt and ___ balance.",
+     "options": [
+      "restore",
+      "restoring"
+     ],
+     "answer": 0,
+     "why": "to compensate와 and로 연결되니까 똑같이 동사원형 restore."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "In their search for such a balance, people are inclined to believe in \"quick-fixes,\" because they want to re-establish the moral balance and escape the guilt as quickly and easily as possible.",
+   "steps": [
+    {
+     "hl": [
+      "In their search for such a balance"
+     ],
+     "tag": "수식",
+     "say": "In their search for such a balance, '그런 균형을 찾는 과정에서'. 어순은 such a 명사야."
+    },
+    {
+     "hl": [
+      "people"
+     ],
+     "tag": "S",
+     "say": "주어는 people."
+    },
+    {
+     "hl": [
+      "are inclined to believe"
+     ],
+     "tag": "V",
+     "say": "be inclined to do는 '~하는 경향이 있다'. 바로 여기가 정답 자리였어. 원래 문제엔 reluctant '꺼리는'이 있었어.",
+     "read": "people are inclined to believe in \"quick-fixes,\""
+    },
+    {
+     "hl": [
+      "because they want to re-establish the moral balance and escape the guilt"
+     ],
+     "tag": "구문",
+     "say": "because 뒤 이유. want to 뒤에 re-establish와 escape가 나란히 왔어."
+    },
+    {
+     "hl": [
+      "as quickly and easily as possible"
+     ],
+     "tag": "어휘",
+     "say": "as 원급 as possible, '가능한 한 ~하게'. 동사를 꾸미니까 부사 quickly, easily."
+    }
+   ],
+   "check": [
+    {
+     "q": "In their search for ___ balance, people are inclined to believe in \"quick-fixes,\" because they want to re-establish the moral balance and escape the guilt as quickly and easily as possible.",
+     "options": [
+      "such a",
+      "a such"
+     ],
+     "answer": 0,
+     "why": "such는 관사 a 앞에 와. such a balance 순서야."
+    },
+    {
+     "q": "In their search for such a balance, people are inclined ___ in \"quick-fixes,\" because they want to re-establish the moral balance and escape the guilt as quickly and easily as possible.",
+     "options": [
+      "to believe",
+      "believe"
+     ],
+     "answer": 0,
+     "why": "be inclined to do, to부정사가 와야 해."
+    },
+    {
+     "q": "In their search for such a balance, people are inclined to believe in \"quick-fixes,\" because they want to re-establish the moral balance and escape the guilt as ___ as possible.",
+     "options": [
+      "quickly and easily",
+      "quick and easy"
+     ],
+     "answer": 0,
+     "why": "동사 escape를 꾸미니까 부사 quickly and easily."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "In the same way that people may change their attitudes to reduce inconsistencies between attitudes and behavior, people may also change their evaluation of past environmentally burdening behaviors and future environmentally friendly behaviors.",
+   "steps": [
+    {
+     "hl": [
+      "In the same way that people may change their attitudes"
+     ],
+     "tag": "수식",
+     "say": "In the same way that ~, '~하는 것과 같은 방식으로'. way 뒤에는 how를 못 쓰고 that을 써."
+    },
+    {
+     "hl": [
+      "to reduce inconsistencies between attitudes and behavior"
+     ],
+     "tag": "수식",
+     "say": "to reduce는 '줄이기 위해'. between A and B는 'A와 B 사이의'."
+    },
+    {
+     "hl": [
+      "people may also change"
+     ],
+     "tag": "V",
+     "say": "쉼표 뒤가 주절이야. 주어 people, 동사 may change."
+    },
+    {
+     "hl": [
+      "their evaluation of"
+     ],
+     "tag": "O",
+     "say": "목적어는 their evaluation, '평가'야. 무엇에 대한 평가인지는 of 뒤에 나와."
+    },
+    {
+     "hl": [
+      "past environmentally burdening behaviors",
+      "future environmentally friendly behaviors"
+     ],
+     "tag": "구문",
+     "say": "과거의 행동과 미래의 행동이 and로 나란히. burdening은 행동이 환경에 부담을 '주는' 거라 능동의 -ing야."
+    }
+   ],
+   "check": [
+    {
+     "q": "In the same way ___ people may change their attitudes to reduce inconsistencies between attitudes and behavior, people may also change their evaluation of past environmentally burdening behaviors and future environmentally friendly behaviors.",
+     "options": [
+      "that",
+      "how"
+     ],
+     "answer": 0,
+     "why": "the way 뒤에는 how를 같이 쓰지 않아. that을 쓰거나 생략해."
+    },
+    {
+     "q": "In the same way that people may change their attitudes ___ inconsistencies between attitudes and behavior, people may also change their evaluation of past environmentally burdening behaviors and future environmentally friendly behaviors.",
+     "options": [
+      "to reduce",
+      "reduce"
+     ],
+     "answer": 0,
+     "why": "'줄이기 위해'라는 목적이니까 to부정사."
+    },
+    {
+     "q": "In the same way that people may change their attitudes to reduce inconsistencies between attitudes and behavior, people may also change their evaluation of past environmentally ___ behaviors and future environmentally friendly behaviors.",
+     "options": [
+      "burdening",
+      "burdened"
+     ],
+     "answer": 0,
+     "why": "행동이 환경에 부담을 '주는' 거니까 능동의 burdening."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "For instance, people are more likely to sign a petition addressing environmental damage after viewing evidence of human-caused environmental damage.",
+   "steps": [
+    {
+     "hl": [
+      "For instance"
+     ],
+     "tag": "수식",
+     "say": "For instance는 '예를 들어'. 앞 문장의 예시가 나와."
+    },
+    {
+     "hl": [
+      "people"
+     ],
+     "tag": "S",
+     "say": "주어는 people."
+    },
+    {
+     "hl": [
+      "are more likely to sign"
+     ],
+     "tag": "V",
+     "say": "be more likely to do, '~할 가능성이 더 높다'. 동사는 are, 보어가 likely야.",
+     "read": "people are more likely to sign a petition"
+    },
+    {
+     "hl": [
+      "a petition addressing environmental damage"
+     ],
+     "tag": "O",
+     "say": "목적어는 a petition. addressing은 청원서가 환경 피해를 '다루는' 거라서 능동의 현재분사야."
+    },
+    {
+     "hl": [
+      "after viewing evidence of human-caused environmental damage"
+     ],
+     "tag": "수식",
+     "say": "after 뒤에 동명사 viewing. human-caused는 '인간이 일으킨', 수동의 뜻이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "For instance, people are more likely to sign a petition ___ environmental damage after viewing evidence of human-caused environmental damage.",
+     "options": [
+      "addressing",
+      "addresses"
+     ],
+     "answer": 0,
+     "why": "동사 are가 이미 있어. 청원서를 꾸미는 말이니까 현재분사 addressing."
+    },
+    {
+     "q": "For instance, people are more likely to sign a petition addressing environmental damage after viewing evidence of ___ environmental damage.",
+     "options": [
+      "human-caused",
+      "human-causing"
+     ],
+     "answer": 0,
+     "why": "피해가 인간에 의해 '일어난' 거니까 수동의 human-caused."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 사람들은 착한 일을 하면 나쁜 일을 해도 된다고 느끼고, 나쁜 일을 떠올리면 죄책감을 덜려고 친환경 행동을 찾아.",
+  "정답은 3번, reluctant를 inclined로 고치는 거야. 빨리 죄책감에서 벗어나고 싶으니까, 쉬운 해결책을 믿으려는 '경향이 있다'가 맞아.",
+  "헷갈렸던 오답은 5번 more야. 환경 피해 증거를 보면 죄책감이 생기니까, 청원서에 서명할 가능성은 '더 높아지는' 게 맞아."
+ ]
+}

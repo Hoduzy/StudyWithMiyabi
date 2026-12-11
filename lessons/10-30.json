@@ -1,0 +1,406 @@
+{
+ "key": "10-30",
+ "title": "말과 몸짓이 다를 때, 우리는 몸짓을 믿는다",
+ "intro": [
+  "이번 지문은 말과 표정이 다를 때 어느 쪽을 믿는지에 관한 이야기야. 사람들은 말보다 몸짓, 표정을 더 믿는대.",
+  "어휘 문제였어. 예시 속 동료의 표정이 말과 어긋나야 한다는 걸 잡으면 정답이 보여."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "한 연구에서 비언어적 신호가 더 강하다는 게 확인됐어. 말과 몸짓이 서로 어긋날 때 특히 그래."
+  },
+  {
+   "part": "전개",
+   "range": "3~4",
+   "say": "그래서 몸짓이 말과 안 맞으면 말로 남을 움직이려는 시도는 실패해. 사람들은 몸짓을 더 믿거든."
+  },
+  {
+   "part": "예시",
+   "range": "5~7",
+   "say": "즐겁다면서 눈을 피하고 억지로 웃으면 안 믿게 돼. 언짢은 얼굴로 일을 맡아서 좋았다는 동료도 마찬가지야."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals.",
+   "steps": [
+    {
+     "hl": [
+      "A study by Eva McMahan"
+     ],
+     "tag": "S",
+     "say": "주어는 A study, Eva McMahan의 연구야."
+    },
+    {
+     "hl": [
+      "professor of speech communication"
+     ],
+     "tag": "수식",
+     "say": "쉼표 사이는 Eva McMahan이 누군지 설명하는 동격이야. 말하기 소통 교수래."
+    },
+    {
+     "hl": [
+      "confirmed"
+     ],
+     "tag": "V",
+     "say": "진짜 동사는 confirmed, '확인했다'."
+    },
+    {
+     "hl": [
+      "the dominance of nonverbal signals"
+     ],
+     "tag": "O",
+     "say": "dominance는 '우세함'. 비언어적 신호가 더 강하다는 걸 확인했대. 빈칸 추론에 쓰일 수 있는 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "A study by Eva McMahan, professor of speech communication, ___ the dominance of nonverbal signals.",
+     "options": [
+      "confirmed",
+      "confirming"
+     ],
+     "answer": 0,
+     "why": "문장에 동사가 필요하니까 confirmed."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ).",
+   "steps": [
+    {
+     "hl": [
+      "The phenomenon"
+     ],
+     "tag": "S",
+     "say": "The phenomenon은 비언어적 신호가 우세한 현상이야."
+    },
+    {
+     "hl": [
+      "was especially pronounced"
+     ],
+     "tag": "V",
+     "say": "pronounced는 여기서 '두드러진'이라는 형용사야."
+    },
+    {
+     "hl": [
+      "when adults found themselves in situations with conflicting messages"
+     ],
+     "tag": "구문",
+     "say": "find oneself는 '자신이 ~에 처해 있음을 알게 되다'. 주어 adults 자신이라 themselves. conflicting은 '서로 어긋나는'."
+    },
+    {
+     "hl": [
+      "in which the contents of the verbal and nonverbal messages differ"
+     ],
+     "tag": "핵심",
+     "say": "in which 뒤는 완전한 절. 말과 몸짓의 내용이 다른 상황이야. 서술형 대비 문장이야.",
+     "read": "situations in which the contents of the verbal and nonverbal messages differ"
+    }
+   ],
+   "check": [
+    {
+     "q": "The phenomenon, however, was especially pronounced when adults found ___ in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ).",
+     "options": [
+      "themselves",
+      "them"
+     ],
+     "answer": 0,
+     "why": "주어 adults 자신을 가리키니까 재귀대명사."
+    },
+    {
+     "q": "The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations ___ the contents of the verbal and nonverbal messages differ).",
+     "options": [
+      "in which",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이라 '전치사+관계대명사' in which."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message.",
+   "steps": [
+    {
+     "hl": [
+      "Attempts"
+     ],
+     "tag": "S",
+     "say": "주어는 Attempts, 복수야."
+    },
+    {
+     "hl": [
+      "to manipulate another person verbally"
+     ],
+     "tag": "수식",
+     "say": "to manipulate가 Attempts를 꾸며. '다른 사람을 말로 조종하려는 시도'. another 뒤엔 단수 person."
+    },
+    {
+     "hl": [
+      "are therefore likely to fail"
+     ],
+     "tag": "V",
+     "say": "동사는 are, 주어가 복수라서. be likely to do는 '~할 가능성이 있다'. 실패하기 쉽대."
+    },
+    {
+     "hl": [
+      "if the accompanying nonverbal communication does not match the spoken message"
+     ],
+     "tag": "핵심",
+     "say": "accompanying은 '함께 따라오는'. 몸짓이 말과 안 맞으면 실패한다는 거야. 서술형, 빈칸 대비 문장이고, fail은 어휘 선지 1번이었어."
+    }
+   ],
+   "check": [
+    {
+     "q": "Attempts to manipulate ___ person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message.",
+     "options": [
+      "another",
+      "other"
+     ],
+     "answer": 0,
+     "why": "단수 person 앞에는 another."
+    },
+    {
+     "q": "Attempts to manipulate another person verbally ___ therefore likely to fail if the accompanying nonverbal communication does not match the spoken message.",
+     "options": [
+      "are",
+      "is"
+     ],
+     "answer": 0,
+     "why": "주어 Attempts가 복수라서 are."
+    },
+    {
+     "q": "Attempts to manipulate another person verbally are therefore likely to fail if the ___ nonverbal communication does not match the spoken message.",
+     "options": [
+      "accompanying",
+      "accompanied"
+     ],
+     "answer": 0,
+     "why": "몸짓이 말에 '따라오는' 쪽이니까 능동 accompanying."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "This is because people trust nonverbal messages more than verbal ones.",
+   "steps": [
+    {
+     "hl": [
+      "This is"
+     ],
+     "tag": "S",
+     "say": "This는 앞 문장 내용. This is because는 '이건 ~ 때문이야'."
+    },
+    {
+     "hl": [
+      "because people trust nonverbal messages"
+     ],
+     "tag": "구문",
+     "say": "because절이 이유를 말해. This is why와 헷갈리지 마. why 뒤에는 결과가 와."
+    },
+    {
+     "hl": [
+      "more than verbal ones"
+     ],
+     "tag": "핵심",
+     "say": "ones는 messages를 받아. 몸짓을 말보다 더 믿는다는 주제문이야. more는 어휘 선지 2번이었어.",
+     "read": "people trust nonverbal messages more than verbal ones"
+    }
+   ],
+   "check": [
+    {
+     "q": "This is ___ people trust nonverbal messages more than verbal ones.",
+     "options": [
+      "because",
+      "why"
+     ],
+     "answer": 0,
+     "why": "뒤에 앞 문장의 '원인'이 오니까 because."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words.",
+   "steps": [
+    {
+     "hl": [
+      "When somebody tells you that they enjoy spending time with you"
+     ],
+     "tag": "수식",
+     "say": "When절이야. enjoy 뒤에는 동명사 spending. 너랑 시간 보내는 게 즐겁다고 말해."
+    },
+    {
+     "hl": [
+      "but you notice"
+     ],
+     "tag": "V",
+     "say": "그런데 네가 알아차려."
+    },
+    {
+     "hl": [
+      "how they are looking away and are forcing a smile"
+     ],
+     "tag": "O",
+     "say": "how절은 '~하는 모습'. 눈을 피하고 억지로 웃는 모습이야."
+    },
+    {
+     "hl": [
+      "you are probably less inclined to believe their words"
+     ],
+     "tag": "핵심",
+     "say": "주절. be inclined to do는 '~하고 싶어지다'. less가 붙어서 덜 믿게 된대. believe는 어휘 선지 3번이었어.",
+     "read": "you are probably less inclined to believe their words"
+    }
+   ],
+   "check": [
+    {
+     "q": "When somebody tells you that they enjoy ___ time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words.",
+     "options": [
+      "spending",
+      "to spend"
+     ],
+     "answer": 0,
+     "why": "enjoy 뒤에는 동명사."
+    },
+    {
+     "q": "When somebody tells you that they enjoy spending time with you, but you notice ___ they are looking away and are forcing a smile, you are probably less inclined to believe their words.",
+     "options": [
+      "how",
+      "what"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이라 how. what은 뭔가 빠진 절을 이끌어."
+    },
+    {
+     "q": "When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined ___ their words.",
+     "options": [
+      "to believe",
+      "believing"
+     ],
+     "answer": 0,
+     "why": "be inclined 뒤에는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression that they were happy to take over your workload.",
+   "steps": [
+    {
+     "hl": [
+      "The same is probably true"
+     ],
+     "tag": "S",
+     "say": "The same is true, '마찬가지야'. 앞 예시와 같은 상황이 또 나와."
+    },
+    {
+     "hl": [
+      "when you are back at the office after a sickness"
+     ],
+     "tag": "수식",
+     "say": "아프고 나서 회사에 돌아왔을 때."
+    },
+    {
+     "hl": [
+      "your colleague tells you"
+     ],
+     "tag": "V",
+     "say": "동료가 너에게 말해."
+    },
+    {
+     "hl": [
+      "with a grumpy expression"
+     ],
+     "tag": "핵심",
+     "say": "바로 정답 자리! 원래 smiling이었는데 grumpy, '언짢은'이어야 해. 말과 표정이 어긋나야 앞 예시와 '마찬가지'가 되거든."
+    },
+    {
+     "hl": [
+      "that they were happy to take over your workload"
+     ],
+     "tag": "O",
+     "say": "that절이 말한 내용. happy to do는 '~해서 기쁜'. take over는 '넘겨받다'."
+    }
+   ],
+   "check": [
+    {
+     "q": "The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression ___ they were happy to take over your workload.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이니까 that."
+    },
+    {
+     "q": "The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression that they were happy ___ over your workload.",
+     "options": [
+      "to take",
+      "taking"
+     ],
+     "answer": 0,
+     "why": "감정 형용사 happy 뒤 원인을 나타내는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "You might not believe that they enjoyed replacing you while you were gone.",
+   "steps": [
+    {
+     "hl": [
+      "You might not believe"
+     ],
+     "tag": "V",
+     "say": "주어 You, 동사 might not believe. 아마 안 믿을 거야."
+    },
+    {
+     "hl": [
+      "that they enjoyed replacing you"
+     ],
+     "tag": "O",
+     "say": "enjoy 뒤 동명사 replacing. 너를 대신하는 게 즐거웠다는 말. replacing은 어휘 선지 5번이었어."
+    },
+    {
+     "hl": [
+      "while you were gone"
+     ],
+     "tag": "수식",
+     "say": "while 뒤에는 절이 와. during은 명사만 받아. gone은 '떠나고 없는'."
+    }
+   ],
+   "check": [
+    {
+     "q": "You might not believe that they enjoyed ___ you while you were gone.",
+     "options": [
+      "replacing",
+      "to replace"
+     ],
+     "answer": 0,
+     "why": "enjoy 뒤에는 동명사."
+    },
+    {
+     "q": "You might not believe that they enjoyed replacing you ___ you were gone.",
+     "options": [
+      "while",
+      "during"
+     ],
+     "answer": 0,
+     "why": "뒤에 주어와 동사가 있으니까 접속사 while."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 말과 몸짓이 어긋나면 사람들은 몸짓을 더 믿어. 그래서 말로만 남을 움직이려 하면 실패하기 쉬워.",
+  "정답은 4번, smiling을 grumpy로. The same is true로 앞 예시와 같다고 했으니, 기쁘다는 말과 어긋나는 언짢은 표정이 와야 해.",
+  "헷갈렸던 오답은 5번 replacing이야. 동료가 내 일을 떠맡았으니 나를 '대신한' 게 맞아. 문맥에 딱 맞는 단어야."
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "key": "9-37",
+ "title": "문화가 만드는 언어 습득과 소통 방식",
+ "intro": [
+  "이번 지문은 언어가 문화를 담고 있다는 이야기야. 아이들은 단어만 배우는 게 아니라 그 문화의 말하는 방식을 배운대.",
+  "글의 순서 문제였어. 대명사 They, 연결어 By contrast, 지시어 This phenomenon이 길잡이야."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "언어는 문화가 드러난 거야. 아이들은 언어 자체보다, 상황에 맞게 소통하는 패턴과 방식을 배워."
+  },
+  {
+   "part": "전개①",
+   "range": "3~5",
+   "say": "개인주의 문화는 직접적인 말, 집단주의 문화는 간접적이고 모호한 말을 써."
+  },
+  {
+   "part": "전개②",
+   "range": "6~9",
+   "say": "영어만 I를 대문자로 써. 개인주의가 반영된 걸 수도 있어. 일본어는 상황에 따라 자신을 부르는 말이 달라."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Language is a manifestation of culture.",
+   "steps": [
+    {
+     "hl": [
+      "Language"
+     ],
+     "tag": "S",
+     "say": "주어는 Language."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "a manifestation of culture"
+     ],
+     "tag": "C",
+     "say": "보어는 a manifestation of culture, '문화가 드러난 것'. 짧지만 이 지문의 출발점이야.",
+     "read": "Language is a manifestation of culture."
+    },
+    {
+     "hl": [
+      "manifestation"
+     ],
+     "tag": "어휘",
+     "say": "manifestation은 '발현, 드러남'. manifest가 '분명히 드러내다'라는 동사야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Language is a ___ of culture.",
+     "options": [
+      "manifestation",
+      "manifest"
+     ],
+     "answer": 0,
+     "why": "관사 a 뒤 명사 자리니까 manifestation."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that enable them to function as competent communicators in different situational contexts.",
+   "steps": [
+    {
+     "hl": [
+      "At different language acquisition stages"
+     ],
+     "tag": "수식",
+     "say": "acquisition은 '습득'. 언어 습득의 여러 단계에서."
+    },
+    {
+     "hl": [
+      "children do not learn language per se"
+     ],
+     "tag": "구문",
+     "say": "주어 children, 동사 do not learn. per se는 '그 자체로'. not A; rather B, 'A가 아니라 오히려 B'야."
+    },
+    {
+     "hl": [
+      "they learn"
+     ],
+     "tag": "S",
+     "say": "rather 뒤 새 절이야. 주어 they는 아이들, 동사는 learn."
+    },
+    {
+     "hl": [
+      "the various patterns and styles of language interaction"
+     ],
+     "tag": "O",
+     "say": "목적어는 언어 상호작용의 다양한 패턴과 방식."
+    },
+    {
+     "hl": [
+      "that enable them to function as competent communicators"
+     ],
+     "tag": "핵심",
+     "say": "that절이 patterns and styles를 꾸며. 복수라서 enable. enable 목적어 to do는 '~가 …할 수 있게 하다'. 빈칸 추론에서 나올 수 있는 핵심 문장이야.",
+     "read": "enable them to function as competent communicators"
+    }
+   ],
+   "check": [
+    {
+     "q": "At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction ___ enable them to function as competent communicators in different situational contexts.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "앞에 선행사 patterns and styles가 있으니까 that."
+    },
+    {
+     "q": "At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that ___ them to function as competent communicators in different situational contexts.",
+     "options": [
+      "enable",
+      "enables"
+     ],
+     "answer": 0,
+     "why": "선행사 patterns and styles가 복수라서 enable."
+    },
+    {
+     "q": "At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that enable them ___ as competent communicators in different situational contexts.",
+     "options": [
+      "to function",
+      "function"
+     ],
+     "answer": 0,
+     "why": "enable 목적어 뒤에는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "They develop a culture-specific communication style that is, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures.",
+   "steps": [
+    {
+     "hl": [
+      "They"
+     ],
+     "tag": "S",
+     "say": "They는 앞 문장의 children이야. 순서 문제에서 (C)가 첫 번째로 오는 단서야."
+    },
+    {
+     "hl": [
+      "develop"
+     ],
+     "tag": "V",
+     "say": "동사는 develop."
+    },
+    {
+     "hl": [
+      "a culture-specific communication style"
+     ],
+     "tag": "O",
+     "say": "목적어는 문화 특유의 소통 방식."
+    },
+    {
+     "hl": [
+      "direct and explicit in individualistic cultures"
+     ],
+     "tag": "C",
+     "say": "that is 뒤 보어 자리라서 형용사 direct, explicit. 개인주의 문화에서는 직접적이고 분명해."
+    },
+    {
+     "hl": [
+      "indirect and implicit in collectivistic cultures"
+     ],
+     "tag": "핵심",
+     "say": "집단주의 문화에서는 간접적이고 암시적이야. explicit과 implicit, 반대말 짝을 기억해. 빈칸 추론 근거 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "They develop a culture-specific communication style ___, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures.",
+     "options": [
+      "that is",
+      "is"
+     ],
+     "answer": 0,
+     "why": "동사 develop이 이미 있으니까 style을 꾸미려면 that이 필요해."
+    },
+    {
+     "q": "They develop a culture-specific communication style that is, for example, ___ in individualistic cultures or indirect and implicit in collectivistic cultures.",
+     "options": [
+      "direct and explicit",
+      "directly and explicitly"
+     ],
+     "answer": 0,
+     "why": "be동사 is의 보어 자리라서 형용사."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Examples of words linked with the direct style are categorical words like absolutely, certainly, or positively.",
+   "steps": [
+    {
+     "hl": [
+      "Examples of words"
+     ],
+     "tag": "S",
+     "say": "주어는 Examples, 복수야."
+    },
+    {
+     "hl": [
+      "linked with the direct style"
+     ],
+     "tag": "수식",
+     "say": "linked with는 '~와 연결된'. 과거분사가 words를 꾸며."
+    },
+    {
+     "hl": [
+      "are"
+     ],
+     "tag": "V",
+     "say": "동사는 are. 주어가 Examples라서 복수야."
+    },
+    {
+     "hl": [
+      "categorical words like absolutely, certainly, or positively"
+     ],
+     "tag": "C",
+     "say": "보어는 categorical words, '단정적인 단어들'. like는 '~같은'이라는 전치사야.",
+     "read": "absolutely, certainly, or positively"
+    }
+   ],
+   "check": [
+    {
+     "q": "Examples of words ___ with the direct style are categorical words like absolutely, certainly, or positively.",
+     "options": [
+      "linked",
+      "are linked"
+     ],
+     "answer": 0,
+     "why": "동사 are가 따로 있으니까 수식하는 과거분사 linked."
+    },
+    {
+     "q": "Examples of words linked with the direct style ___ categorical words like absolutely, certainly, or positively.",
+     "options": [
+      "are",
+      "is"
+     ],
+     "answer": 0,
+     "why": "주어 Examples가 복수라서 are."
+    },
+    {
+     "q": "Examples of words linked with the direct style are categorical words ___ absolutely, certainly, or positively.",
+     "options": [
+      "like",
+      "likely"
+     ],
+     "answer": 0,
+     "why": "'~같은'이라는 전치사 like."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably.",
+   "steps": [
+    {
+     "hl": [
+      "By contrast"
+     ],
+     "tag": "수식",
+     "say": "By contrast는 '대조적으로'. 직접적인 말과 반대 이야기가 시작돼."
+    },
+    {
+     "hl": [
+      "the cultural assumptions of interdependence and harmony"
+     ],
+     "tag": "S",
+     "say": "주어는 assumptions, 복수. 상호 의존과 조화라는 문화적 전제야."
+    },
+    {
+     "hl": [
+      "require"
+     ],
+     "tag": "V",
+     "say": "동사는 require. 주어가 복수라 -s가 없어."
+    },
+    {
+     "hl": [
+      "that collectivists limit themselves"
+     ],
+     "tag": "구문",
+     "say": "require that 뒤에는 should가 생략돼서 동사원형 limit가 와. 자기 자신을 제한하니까 재귀대명사 themselves야."
+    },
+    {
+     "hl": [
+      "implicit and even ambiguous use of words"
+     ],
+     "tag": "수식",
+     "say": "명사 use를 꾸미니까 형용사 implicit, ambiguous. ambiguous는 '모호한'."
+    },
+    {
+     "hl": [
+      "using terms like maybe, perhaps, or probably"
+     ],
+     "tag": "핵심",
+     "say": "using은 '사용하면서'라는 분사구문. 서술형 대비 문장이야. should 생략과 themselves를 꼭 챙겨.",
+     "read": "maybe, perhaps, or probably"
+    }
+   ],
+   "check": [
+    {
+     "q": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists ___ themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably.",
+     "options": [
+      "limit",
+      "to limit"
+     ],
+     "answer": 0,
+     "why": "require that절에서는 should가 생략돼서 동사원형 limit."
+    },
+    {
+     "q": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit ___ to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably.",
+     "options": [
+      "themselves",
+      "them"
+     ],
+     "answer": 0,
+     "why": "주어 collectivists 자신을 제한하니까 재귀대명사."
+    },
+    {
+     "q": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, ___ terms like maybe, perhaps, or probably.",
+     "options": [
+      "using",
+      "use"
+     ],
+     "answer": 0,
+     "why": "쉼표 뒤 분사구문이니까 using."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "The English language is the only language in the world that spells I with a capital letter.",
+   "steps": [
+    {
+     "hl": [
+      "The English language"
+     ],
+     "tag": "S",
+     "say": "주어는 The English language."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "the only language in the world"
+     ],
+     "tag": "C",
+     "say": "보어는 the only language, 세상에서 유일한 언어."
+    },
+    {
+     "hl": [
+      "that spells I with a capital letter"
+     ],
+     "tag": "수식",
+     "say": "that절이 language를 꾸며. spell A with B는 'A를 B로 쓰다'. I를 대문자로 쓰는 유일한 언어래."
+    }
+   ],
+   "check": [
+    {
+     "q": "The English language is the only language in the world ___ I with a capital letter.",
+     "options": [
+      "that spells",
+      "spells"
+     ],
+     "answer": 0,
+     "why": "동사 is가 이미 있으니까 language를 꾸미려면 that이 필요해."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "This phenomenon may reflect the fact that the roots of individualism are in England.",
+   "steps": [
+    {
+     "hl": [
+      "This phenomenon"
+     ],
+     "tag": "S",
+     "say": "주어는 This phenomenon. 앞 문장의 I 대문자 현상을 가리켜. 단수형이고 복수는 phenomena야."
+    },
+    {
+     "hl": [
+      "may reflect"
+     ],
+     "tag": "V",
+     "say": "동사는 may reflect, '반영하는 것일지도 몰라'."
+    },
+    {
+     "hl": [
+      "the fact"
+     ],
+     "tag": "O",
+     "say": "목적어는 the fact."
+    },
+    {
+     "hl": [
+      "that the roots of individualism are in England"
+     ],
+     "tag": "구문",
+     "say": "that절은 the fact의 내용을 말하는 동격절이야. 주어 roots가 복수라 are."
+    }
+   ],
+   "check": [
+    {
+     "q": "This ___ may reflect the fact that the roots of individualism are in England.",
+     "options": [
+      "phenomenon",
+      "phenomena"
+     ],
+     "answer": 0,
+     "why": "This 뒤에는 단수 phenomenon."
+    },
+    {
+     "q": "This phenomenon may reflect the fact ___ the roots of individualism are in England.",
+     "options": [
+      "that",
+      "of"
+     ],
+     "answer": 0,
+     "why": "뒤에 완전한 절이 오니까 접속사 that."
+    },
+    {
+     "q": "This phenomenon may reflect the fact that the roots of individualism ___ in England.",
+     "options": [
+      "are",
+      "is"
+     ],
+     "answer": 0,
+     "why": "주어 roots가 복수라서 are."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "There is no Japanese equivalent for the English I.",
+   "steps": [
+    {
+     "hl": [
+      "There is"
+     ],
+     "tag": "V",
+     "say": "There is 구문이야. 동사 is 뒤에 진짜 주어가 와."
+    },
+    {
+     "hl": [
+      "no Japanese equivalent"
+     ],
+     "tag": "S",
+     "say": "주어는 no Japanese equivalent, 단수라서 is. equivalent는 '상응하는 것'."
+    },
+    {
+     "hl": [
+      "for the English I"
+     ],
+     "tag": "수식",
+     "say": "영어의 I에 해당하는 일본어가 없대."
+    }
+   ],
+   "check": [
+    {
+     "q": "There ___ no Japanese equivalent for the English I.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "주어 equivalent가 단수라서 is."
+    }
+   ]
+  },
+  {
+   "s": 8,
+   "en": "Different words are used to refer to the self, depending on the social situation, the speaker's gender, age, and the other social attributes relative to the listener.",
+   "steps": [
+    {
+     "hl": [
+      "Different words"
+     ],
+     "tag": "S",
+     "say": "주어는 Different words."
+    },
+    {
+     "hl": [
+      "are used"
+     ],
+     "tag": "V",
+     "say": "단어가 사용'되는' 거라 수동태 are used."
+    },
+    {
+     "hl": [
+      "to refer to the self"
+     ],
+     "tag": "수식",
+     "say": "to refer to는 '~을 가리키기 위해'. refer는 to가 꼭 필요해."
+    },
+    {
+     "hl": [
+      "depending on"
+     ],
+     "tag": "구문",
+     "say": "depending on은 '~에 따라'. 상황, 성별, 나이, 다른 속성이 나란히 와."
+    },
+    {
+     "hl": [
+      "the other social attributes relative to the listener"
+     ],
+     "tag": "어휘",
+     "say": "the other 복수명사는 '나머지 다른 ~들'. relative to는 '~에 대한'."
+    }
+   ],
+   "check": [
+    {
+     "q": "Different words ___ to refer to the self, depending on the social situation, the speaker's gender, age, and the other social attributes relative to the listener.",
+     "options": [
+      "are used",
+      "use"
+     ],
+     "answer": 0,
+     "why": "단어가 사용'되는' 거니까 수동태."
+    },
+    {
+     "q": "Different words are used to refer ___ the self, depending on the social situation, the speaker's gender, age, and the other social attributes relative to the listener.",
+     "options": [
+      "to",
+      "with"
+     ],
+     "answer": 0,
+     "why": "'~을 가리키다'는 refer to."
+    },
+    {
+     "q": "Different words are used to refer to the self, depending on the social situation, the speaker's gender, age, and ___ social attributes relative to the listener.",
+     "options": [
+      "the other",
+      "another"
+     ],
+     "answer": 0,
+     "why": "another는 단수명사 앞에 와. 복수 attributes 앞에는 the other."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 아이들은 언어와 함께 그 문화의 소통 방식을 배워. 개인주의는 직접적인 말, 집단주의는 간접적인 말을 쓰고, 영어의 대문자 I도 그 흔적일 수 있어.",
+  "정답은 5번, (C)-(B)-(A). They가 children을 받고, By contrast로 대조하고, This phenomenon이 I 대문자를 가리키는 순서야.",
+  "헷갈렸던 오답은 2번, (B)-(A)-(C)야. By contrast가 바로 이어질 것 같지만, 무엇과 대조하는지 앞에 나와야 해. 그게 (C)야."
+ ]
+}

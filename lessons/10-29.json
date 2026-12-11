@@ -1,0 +1,479 @@
+{
+ "key": "10-29",
+ "title": "높은 조기 사망률과 인구 증가",
+ "intro": [
+  "이번 지문은 생존을 허들 경주에 비유해. 옛날엔 처음 몇 개의 허들이 너무 높아서 많은 사람이 일찍 쓰러졌대.",
+  "어법 문제였고, 그 회차 오답률 1위였어. 관계대명사와 도치를 특히 꼼꼼히 보자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~3",
+   "say": "생존은 매년 허들을 넘는 경주야. 초기 허들은 아주 높았고, 인류는 생명을 많이 잃는 자연 상태에 가까웠어."
+  },
+  {
+   "part": "뒷받침①",
+   "range": "4~5",
+   "say": "무화과 씨앗 중 아주 적은 수만 나무가 되고, 야생 개코원숭이의 4분의 1은 한 살 전에 죽어."
+  },
+  {
+   "part": "뒷받침②",
+   "range": "6~7",
+   "say": "옛날 사람의 유아 사망률도 유인원과 비슷하거나 더 높았어. 수렵 채집 조상도 마찬가지였고."
+  },
+  {
+   "part": "마무리",
+   "range": "8",
+   "say": "그렇지 않았다면, 최근의 엄청난 인구 증가는 훨씬 더 일찍 일어났을 거야."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "You might think of survival as a race in which a hurdle has to be jumped every year.",
+   "steps": [
+    {
+     "hl": [
+      "You"
+     ],
+     "tag": "S",
+     "say": "주어는 You."
+    },
+    {
+     "hl": [
+      "might think of"
+     ],
+     "tag": "V",
+     "say": "think of A as B는 'A를 B로 여기다'."
+    },
+    {
+     "hl": [
+      "survival as a race"
+     ],
+     "tag": "O",
+     "say": "생존을 하나의 경주로 생각해 보래."
+    },
+    {
+     "hl": [
+      "in which a hurdle has to be jumped every year"
+     ],
+     "tag": "구문",
+     "say": "in which 뒤는 완전한 절이야. 허들이 뛰어넘어'져야' 하니까 has to be jumped, 조동사 수동태.",
+     "read": "in which a hurdle has to be jumped every year"
+    }
+   ],
+   "check": [
+    {
+     "q": "You might think of survival as a race ___ a hurdle has to be jumped every year.",
+     "options": [
+      "in which",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이라 '전치사+관계대명사' in which가 필요해."
+    },
+    {
+     "q": "You might think of survival as a race in which a hurdle has to ___ every year.",
+     "options": [
+      "be jumped",
+      "jump"
+     ],
+     "answer": 0,
+     "why": "허들은 뛰어넘어'지는' 대상이라 수동태."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "The early hurdles were once very high, and many people fell before clearing the first few.",
+   "steps": [
+    {
+     "hl": [
+      "The early hurdles"
+     ],
+     "tag": "S",
+     "say": "주어는 The early hurdles, 초기의 허들."
+    },
+    {
+     "hl": [
+      "were once very high"
+     ],
+     "tag": "V",
+     "say": "한때 아주 높았대. 초기에 살아남기가 어려웠다는 비유야."
+    },
+    {
+     "hl": [
+      "many people fell"
+     ],
+     "tag": "S",
+     "say": "and 뒤 두 번째 절, 많은 사람이 쓰러졌어. 일찍 죽었다는 뜻이야."
+    },
+    {
+     "hl": [
+      "before clearing the first few"
+     ],
+     "tag": "핵심",
+     "say": "before 뒤 동명사 clearing. clear는 '닿지 않고 뛰어넘다'. 의미 추론으로 물을 수 있는 비유 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "The early hurdles were once very high, and many people fell before ___ the first few.",
+     "options": [
+      "clearing",
+      "clear"
+     ],
+     "answer": 0,
+     "why": "전치사 before 뒤에는 동명사."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life.",
+   "steps": [
+    {
+     "hl": [
+      "Demographically"
+     ],
+     "tag": "어휘",
+     "say": "Demographically, '인구 통계학적으로'."
+    },
+    {
+     "hl": [
+      "humankind"
+     ],
+     "tag": "S",
+     "say": "주어는 humankind, 인류."
+    },
+    {
+     "hl": [
+      "was living close to a state of nature"
+     ],
+     "tag": "V",
+     "say": "인류는 자연 상태에 가깝게 살았대."
+    },
+    {
+     "hl": [
+      "nature is extremely wasteful of life"
+     ],
+     "tag": "핵심",
+     "say": "wasteful of는 '~을 낭비하는'. 자연은 생명을 엄청 많이 잃게 한다는 거야. 이 문장이 주제문이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Demographically, humankind was living close to a state of nature, and nature is extremely ___ of life.",
+     "options": [
+      "wasteful",
+      "wastefully"
+     ],
+     "answer": 0,
+     "why": "be동사 is의 보어 자리라서 형용사."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "From only a very small number of figs will even one of many seeds become a fig tree.",
+   "steps": [
+    {
+     "hl": [
+      "From only a very small number of figs"
+     ],
+     "tag": "수식",
+     "say": "출처를 나타내는 부사구가 맨 앞에 나왔어. 그래서 주어와 조동사가 도치돼."
+    },
+    {
+     "hl": [
+      "will"
+     ],
+     "tag": "V",
+     "say": "도치된 조동사 will."
+    },
+    {
+     "hl": [
+      "even one of many seeds"
+     ],
+     "tag": "S",
+     "say": "주어는 even one of many seeds, 많은 씨앗 중 단 하나."
+    },
+    {
+     "hl": [
+      "become a fig tree"
+     ],
+     "tag": "구문",
+     "say": "조동사 will 뒤라서 동사원형 become. 주어가 단수여도 becomes가 아니야.",
+     "read": "will even one of many seeds become a fig tree"
+    }
+   ],
+   "check": [
+    {
+     "q": "From only a very small number of figs will even one of many seeds ___ a fig tree.",
+     "options": [
+      "become",
+      "becomes"
+     ],
+     "answer": 0,
+     "why": "앞에 조동사 will이 있으니까 동사원형."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates.",
+   "steps": [
+    {
+     "hl": [
+      "Almost a quarter of baboons"
+     ],
+     "tag": "S",
+     "say": "주어는 a quarter of baboons. 분수 of 명사는 of 뒤 명사에 수를 맞춰서 복수야."
+    },
+    {
+     "hl": [
+      "born in the wild"
+     ],
+     "tag": "수식",
+     "say": "born은 '태어난'. 야생에서 태어난 개코원숭이."
+    },
+    {
+     "hl": [
+      "die"
+     ],
+     "tag": "V",
+     "say": "동사는 die. baboons에 맞춰 복수야."
+    },
+    {
+     "hl": [
+      "before they are a year old"
+     ],
+     "tag": "수식",
+     "say": "한 살이 되기 전에."
+    },
+    {
+     "hl": [
+      "which is fairly typical for primates"
+     ],
+     "tag": "핵심",
+     "say": "쉼표 뒤 which는 앞 절 전체를 받아. 절 전체는 단수라서 is. 서술형 대비 문장이고, 오답률 높았던 3번 선지야.",
+     "read": "which is fairly typical for primates"
+    }
+   ],
+   "check": [
+    {
+     "q": "Almost a quarter of baboons ___ in the wild die before they are a year old, which is fairly typical for primates.",
+     "options": [
+      "born",
+      "were born"
+     ],
+     "answer": 0,
+     "why": "동사 die가 따로 있으니까 꾸미는 과거분사 born."
+    },
+    {
+     "q": "Almost a quarter of baboons born in the wild ___ before they are a year old, which is fairly typical for primates.",
+     "options": [
+      "die",
+      "dies"
+     ],
+     "answer": 0,
+     "why": "a quarter of 뒤 baboons가 복수라서 die."
+    },
+    {
+     "q": "Almost a quarter of baboons born in the wild die before they are a year old, which ___ fairly typical for primates.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "which가 앞 절 전체를 받으니까 단수 is."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes.",
+   "steps": [
+    {
+     "hl": [
+      "Infant mortality rates for humans"
+     ],
+     "tag": "S",
+     "say": "주어는 Infant mortality rates, 유아 사망률. 복수야."
+    },
+    {
+     "hl": [
+      "in pre-modern agricultural societies"
+     ],
+     "tag": "수식",
+     "say": "근대 이전 농업 사회에서."
+    },
+    {
+     "hl": [
+      "were similar to, and sometimes higher, than"
+     ],
+     "tag": "V",
+     "say": "similar to와 higher than이 같은 목적어를 나눠 써. 비슷했고, 때로는 더 높았대."
+    },
+    {
+     "hl": [
+      "those of apes"
+     ],
+     "tag": "O",
+     "say": "those는 복수 rates를 받아. 유인원의 사망률이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than ___ of apes.",
+     "options": [
+      "those",
+      "that"
+     ],
+     "answer": 0,
+     "why": "복수 rates를 받으니까 those."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century.",
+   "steps": [
+    {
+     "hl": [
+      "Things were little better"
+     ],
+     "tag": "S",
+     "say": "Things were little better, '사정이 거의 나을 게 없었다'. little이 '거의 ~ 않다'야."
+    },
+    {
+     "hl": [
+      "for our hunter-gatherer ancestors"
+     ],
+     "tag": "수식",
+     "say": "수렵 채집을 하던 우리 조상들에게도."
+    },
+    {
+     "hl": [
+      "a quarter of whom failed to reach their first birthday"
+     ],
+     "tag": "핵심",
+     "say": "바로 정답 자리! 원래 them이었는데 whom이어야 해. 쉼표로 절을 이으려면 접속사 역할을 하는 관계대명사가 필요하거든. fail to는 '~하지 못하다'.",
+     "read": "a quarter of whom failed to reach their first birthday"
+    },
+    {
+     "hl": [
+      "another quarter"
+     ],
+     "tag": "S",
+     "say": "while 뒤 주어 another quarter, '또 다른 4분의 1'. another는 단수명사 앞에 와."
+    },
+    {
+     "hl": [
+      "didn't live long enough to reproduce"
+     ],
+     "tag": "구문",
+     "say": "부사 enough to do, '~할 만큼 충분히'. 자손을 낳을 만큼 오래 살지 못했대. 서술형 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Things were little better for our hunter-gatherer ancestors, a quarter of ___ failed to reach their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century.",
+     "options": [
+      "whom",
+      "them"
+     ],
+     "answer": 0,
+     "why": "쉼표만으로 두 절을 이을 수 없어. 접속사 역할을 하는 관계대명사 whom."
+    },
+    {
+     "q": "Things were little better for our hunter-gatherer ancestors, a quarter of whom failed ___ their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century.",
+     "options": [
+      "to reach",
+      "reaching"
+     ],
+     "answer": 0,
+     "why": "fail 뒤에는 to부정사."
+    },
+    {
+     "q": "Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while ___ quarter didn't live long enough to reproduce just about everywhere until the nineteenth century.",
+     "options": [
+      "another",
+      "other"
+     ],
+     "answer": 0,
+     "why": "단수 quarter 앞에는 another."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "Had it been otherwise, the huge recent growth in human population would have occurred much earlier.",
+   "steps": [
+    {
+     "hl": [
+      "Had it been otherwise"
+     ],
+     "tag": "구문",
+     "say": "If it had been otherwise에서 If가 빠지고 도치됐어. 가정법 과거완료, '그렇지 않았더라면'.",
+     "read": "Had it been otherwise"
+    },
+    {
+     "hl": [
+      "the huge recent growth in human population"
+     ],
+     "tag": "S",
+     "say": "주어는 최근의 엄청난 인구 증가."
+    },
+    {
+     "hl": [
+      "would have occurred"
+     ],
+     "tag": "V",
+     "say": "가정법 과거완료 주절이라 would have p.p."
+    },
+    {
+     "hl": [
+      "much earlier"
+     ],
+     "tag": "핵심",
+     "say": "much는 비교급 earlier를 강조해서 '훨씬 더'. very는 비교급을 못 꾸며. 서술형 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "___ it been otherwise, the huge recent growth in human population would have occurred much earlier.",
+     "options": [
+      "Had",
+      "Having"
+     ],
+     "answer": 0,
+     "why": "If가 생략된 가정법 과거완료라서 Had가 앞으로 나와."
+    },
+    {
+     "q": "Had it been otherwise, the huge recent growth in human population would ___ much earlier.",
+     "options": [
+      "have occurred",
+      "occur"
+     ],
+     "answer": 0,
+     "why": "가정법 과거완료 주절은 would have p.p."
+    },
+    {
+     "q": "Had it been otherwise, the huge recent growth in human population would have occurred ___ earlier.",
+     "options": [
+      "much",
+      "very"
+     ],
+     "answer": 0,
+     "why": "비교급 강조는 much. very는 비교급을 꾸미지 못해."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 옛날엔 생존의 첫 허들이 너무 높아서, 식물도 동물도 사람도 어릴 때 많이 죽었어. 그래서 인구가 늦게 늘었지.",
+  "정답은 5번, them을 whom으로. 쉼표로 이어진 두 절 사이에 접속사가 없으니까 관계대명사가 필요해.",
+  "헷갈렸던 오답은 3번 is야. which가 앞 절 전체를 받으니까 단수 is가 맞아. baboons를 받는다고 착각하면 틀려."
+ ]
+}

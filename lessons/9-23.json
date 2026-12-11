@@ -1,0 +1,574 @@
+{
+ "key": "9-23",
+ "title": "음악적 긴장과 해소가 감정적 드라마를 연출하는 방식",
+ "intro": [
+  "오늘 수업 지문은 음악 이야기야. 편안한 리듬만으로는 부족하고, 긴장이 생겼다가 풀리는 과정이 음악을 재밌게 만든다는 내용이야.",
+  "글의 주제를 묻는 문제였어. 'however' 뒤에 나오는 주제문을 같이 찾아 보자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~4",
+   "say": "편안한 리듬도 좋지만, 긴장을 만들어 어딘가로 끌고 가는 과정이 진짜 만족감을 준다는 주장이야."
+  },
+  {
+   "part": "전개",
+   "range": "5~7",
+   "say": "마디 없는 전주곡의 예시. 모호한 리듬이 긴장을 만들고, 리듬이 정해진 다음 악장에서 그 긴장이 풀려."
+  },
+  {
+   "part": "마무리",
+   "range": "8",
+   "say": "리듬이 예측 가능해진 뒤에도, 뜻밖의 화음과 조바꿈이 또 새로운 긴장을 만들어 곡을 발전시켜."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Music can bring us into a very comfortable rhythm, and it can be satisfying in and of itself.",
+   "steps": [
+    {
+     "hl": [
+      "Music"
+     ],
+     "tag": "S",
+     "say": "첫 문장, 주어부터. 앞 절의 주어는 Music이야."
+    },
+    {
+     "hl": [
+      "can bring"
+     ],
+     "tag": "V",
+     "say": "동사는 can bring. 조동사 뒤라서 동사원형 bring이 왔어.",
+     "read": "can bring"
+    },
+    {
+     "hl": [
+      "us"
+     ],
+     "tag": "O",
+     "say": "목적어는 us. bring A into B는 'A를 B 속으로 데려가다'라는 묶음 표현이야."
+    },
+    {
+     "hl": [
+      "and it can be"
+     ],
+     "tag": "구문",
+     "say": "and 뒤에 새 절이 시작돼. it이 Music을 다시 가리키고, 동사는 can be야."
+    },
+    {
+     "hl": [
+      "satisfying"
+     ],
+     "tag": "C",
+     "say": "보어 satisfying. 음악이 만족을 '주는' 쪽이라 능동의 -ing를 썼어."
+    },
+    {
+     "hl": [
+      "in and of itself"
+     ],
+     "tag": "어휘",
+     "say": "in and of itself는 '그 자체로'. by itself, in itself랑 같은 뜻이니까 같이 외워 둬.",
+     "read": "in and of itself"
+    }
+   ],
+   "check": [
+    {
+     "q": "Music can bring us into a very comfortable rhythm, and ___ can be satisfying in and of itself.",
+     "options": [
+      "it",
+      "which"
+     ],
+     "answer": 0,
+     "why": "앞에 and가 이미 절을 이어 주고 있어. 접속사 역할을 또 하는 which는 못 들어가고, 대명사 it이 music을 받아."
+    },
+    {
+     "q": "Music can bring us into a very comfortable rhythm, and it can be ___ in and of itself.",
+     "options": [
+      "satisfying",
+      "satisfied"
+     ],
+     "answer": 0,
+     "why": "음악이 만족감을 주는 쪽이니까 능동의 satisfying이 맞아. satisfied는 사람이 만족을 느낄 때 써."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "Most of the time, however, we want something more to happen.",
+   "steps": [
+    {
+     "hl": [
+      "Most of the time"
+     ],
+     "tag": "수식",
+     "say": "Most of the time은 '대개, 대부분의 경우'. most of 뒤에는 the가 붙은 명사가 와."
+    },
+    {
+     "hl": [
+      "however"
+     ],
+     "tag": "핵심",
+     "say": "however가 보이면 귀 쫑긋. 앞 내용을 뒤집는 신호라서, 여기서부터 글의 진짜 주장이 시작돼."
+    },
+    {
+     "hl": [
+      "we"
+     ],
+     "tag": "S",
+     "say": "주어는 we."
+    },
+    {
+     "hl": [
+      "want"
+     ],
+     "tag": "V",
+     "say": "동사는 want."
+    },
+    {
+     "hl": [
+      "something more"
+     ],
+     "tag": "O",
+     "say": "목적어는 something more. something 같은 -thing 대명사는 형용사가 뒤에서 꾸며 줘."
+    },
+    {
+     "hl": [
+      "to happen"
+     ],
+     "tag": "OC",
+     "say": "목적격보어 to happen. want 목적어 to부정사, '~가 …하기를 원하다' 구조야.",
+     "read": "we want something more to happen"
+    }
+   ],
+   "check": [
+    {
+     "q": "Most of ___, however, we want something more to happen.",
+     "options": [
+      "the time",
+      "time"
+     ],
+     "answer": 0,
+     "why": "most of 뒤에는 정해진 대상을 가리키는 the가 필요해. most of the time으로 통째로 외우자."
+    },
+    {
+     "q": "Most of the time, however, we want ___ to happen.",
+     "options": [
+      "something more",
+      "more something"
+     ],
+     "answer": 0,
+     "why": "something은 꾸며 주는 말이 뒤에 와. 그래서 something more 순서야."
+    },
+    {
+     "q": "Most of the time, however, we want something more ___.",
+     "options": [
+      "to happen",
+      "happen"
+     ],
+     "answer": 0,
+     "why": "want는 목적격보어로 to부정사를 써. want A to do 구조야."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "There needs to be a process that creates tension and drives the movement towards something in particular.",
+   "steps": [
+    {
+     "hl": [
+      "There needs to be"
+     ],
+     "tag": "구문",
+     "say": "There로 시작하면 진짜 주어는 동사 뒤에 있어. 여기선 needs to be가 주어 앞으로 나온 도치 구조야.",
+     "read": "There needs to be a process"
+    },
+    {
+     "hl": [
+      "a process"
+     ],
+     "tag": "S",
+     "say": "진짜 주어는 a process. 단수라서 동사도 needs로 -s가 붙었어."
+    },
+    {
+     "hl": [
+      "that creates tension and drives the movement"
+     ],
+     "tag": "수식",
+     "say": "that부터는 a process를 꾸미는 관계사절이야. 주격 관계대명사 that 뒤에 동사 creates와 drives가 and로 나란히 이어져."
+    },
+    {
+     "hl": [
+      "something in particular"
+     ],
+     "tag": "어휘",
+     "say": "in particular는 원래 '특히'인데, something 뒤에 붙으면 '특정한'이라는 뜻이 돼. drive A towards B는 'A를 B 쪽으로 몰고 가다'."
+    },
+    {
+     "hl": [
+      "There needs to be a process that creates tension"
+     ],
+     "tag": "핵심",
+     "say": "이 문장이 바로 주제문이야. 주제 문제랑 빈칸 문제에 잘 나오니까 꼭 기억해."
+    }
+   ],
+   "check": [
+    {
+     "q": "There ___ to be a process that creates tension and drives the movement towards something in particular.",
+     "options": [
+      "needs",
+      "need"
+     ],
+     "answer": 0,
+     "why": "도치 구조라서 주어가 뒤에 있어. 진짜 주어 a process가 단수니까 needs."
+    },
+    {
+     "q": "There needs to be a process ___ tension and drives the movement towards something in particular.",
+     "options": [
+      "that creates",
+      "creates"
+     ],
+     "answer": 0,
+     "why": "문장에 이미 동사 needs가 있어. a process를 꾸미려면 관계대명사 that이 있어야 해."
+    },
+    {
+     "q": "There needs to be a process that creates tension and ___ the movement towards something in particular.",
+     "options": [
+      "drives",
+      "drive"
+     ],
+     "answer": 0,
+     "why": "and가 creates와 나란히 이어 주니까 똑같이 단수 동사 drives."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "The excitement that arises in this process creates satisfaction and pleasure.",
+   "steps": [
+    {
+     "hl": [
+      "The excitement"
+     ],
+     "tag": "S",
+     "say": "주어는 The excitement. 단수야."
+    },
+    {
+     "hl": [
+      "that arises in this process"
+     ],
+     "tag": "수식",
+     "say": "that arises in this process가 주어를 뒤에서 꾸며 줘. '이 과정에서 생기는'."
+    },
+    {
+     "hl": [
+      "creates"
+     ],
+     "tag": "V",
+     "say": "진짜 동사는 creates. 주어와 동사 사이가 멀어도 주어가 단수니까 -s.",
+     "read": "The excitement that arises in this process creates"
+    },
+    {
+     "hl": [
+      "satisfaction and pleasure"
+     ],
+     "tag": "O",
+     "say": "목적어는 satisfaction and pleasure, 만족감과 즐거움 두 개야."
+    },
+    {
+     "hl": [
+      "arises"
+     ],
+     "tag": "어휘",
+     "say": "arise는 '생기다', 목적어가 없는 동사야. 목적어를 갖는 arouse '불러일으키다'랑 헷갈리지 마."
+    }
+   ],
+   "check": [
+    {
+     "q": "The excitement ___ in this process creates satisfaction and pleasure.",
+     "options": [
+      "that arises",
+      "arises"
+     ],
+     "answer": 0,
+     "why": "동사 creates가 따로 있어. excitement를 꾸미려면 관계대명사 that이 필요해."
+    },
+    {
+     "q": "The excitement that arises in this process ___ satisfaction and pleasure.",
+     "options": [
+      "creates",
+      "create"
+     ],
+     "answer": 0,
+     "why": "주어는 단수 excitement. process에 속지 말고 creates."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "This is seen in the measureless prelude as well.",
+   "steps": [
+    {
+     "hl": [
+      "This"
+     ],
+     "tag": "S",
+     "say": "주어는 This. 앞에서 말한 '긴장을 만드는 과정'을 가리켜."
+    },
+    {
+     "hl": [
+      "is seen"
+     ],
+     "tag": "V",
+     "say": "동사는 is seen, 수동태야. 이 현상이 '보이는' 거니까 be+p.p.",
+     "read": "This is seen"
+    },
+    {
+     "hl": [
+      "in the measureless prelude"
+     ],
+     "tag": "수식",
+     "say": "in the measureless prelude, '마디가 없는 전주곡에서'. 여기서부터 예시가 시작돼."
+    },
+    {
+     "hl": [
+      "as well"
+     ],
+     "tag": "어휘",
+     "say": "as well은 문장 끝에서 '역시, 또한'. too랑 같아."
+    }
+   ],
+   "check": [
+    {
+     "q": "This ___ in the measureless prelude as well.",
+     "options": [
+      "is seen",
+      "sees"
+     ],
+     "answer": 0,
+     "why": "This가 무언가를 보는 게 아니라 '보이는' 거야. 뒤에 목적어도 없으니까 수동태 is seen."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "But there the tension might be caused by the ambiguity of the rhythm.",
+   "steps": [
+    {
+     "hl": [
+      "But there"
+     ],
+     "tag": "수식",
+     "say": "But there에서 there는 '거기에서', 즉 마디 없는 전주곡에서라는 뜻이야."
+    },
+    {
+     "hl": [
+      "the tension"
+     ],
+     "tag": "S",
+     "say": "주어는 the tension."
+    },
+    {
+     "hl": [
+      "might be caused"
+     ],
+     "tag": "V",
+     "say": "동사는 might be caused. 조동사 뒤 be+p.p.로 '유발될 수도 있다'는 수동태야.",
+     "read": "might be caused"
+    },
+    {
+     "hl": [
+      "by the ambiguity of the rhythm"
+     ],
+     "tag": "수식",
+     "say": "by 뒤가 원인이야. 리듬의 모호함 때문에 긴장이 생긴다는 거지."
+    },
+    {
+     "hl": [
+      "might"
+     ],
+     "tag": "핵심",
+     "say": "여기서 might는 과거가 아니야. '~일 수도 있다'고 부드럽게 말하는 느낌이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "But there the tension might ___ by the ambiguity of the rhythm.",
+     "options": [
+      "be caused",
+      "cause"
+     ],
+     "answer": 0,
+     "why": "긴장이 모호함에 의해 '유발되는' 거야. 뒤에 by가 있으니까 수동태 be caused."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm.",
+   "steps": [
+    {
+     "hl": [
+      "Therefore"
+     ],
+     "tag": "수식",
+     "say": "Therefore는 '그러므로'. 앞 문장의 결과를 말하는 신호야."
+    },
+    {
+     "hl": [
+      "the fluid movement"
+     ],
+     "tag": "S",
+     "say": "주어는 the fluid movement. in the prelude는 주어를 꾸미는 말이야."
+    },
+    {
+     "hl": [
+      "creates"
+     ],
+     "tag": "V",
+     "say": "동사는 creates. 주어가 단수라서 -s."
+    },
+    {
+     "hl": [
+      "a tension"
+     ],
+     "tag": "O",
+     "say": "목적어는 a tension."
+    },
+    {
+     "hl": [
+      "that can be released"
+     ],
+     "tag": "수식",
+     "say": "that 이하가 a tension을 꾸며. 긴장이 '해소되는' 거니까 can be released, 수동태.",
+     "read": "a tension that can be released"
+    },
+    {
+     "hl": [
+      "a set rhythm"
+     ],
+     "tag": "어휘",
+     "say": "set은 여기서 '정해진'이라는 형용사야. 앞에 나온 fluid '유동적인'과 반대말이야."
+    },
+    {
+     "hl": [
+      "the fluid movement in the prelude usually creates a tension"
+     ],
+     "tag": "핵심",
+     "say": "이 문장은 서술형 대비 문장이야. 관계사절이랑 수동태를 같이 물어보기 좋거든."
+    }
+   ],
+   "check": [
+    {
+     "q": "Therefore, the fluid movement in the prelude usually ___ a tension that can be released in the subsequent movement with a set rhythm.",
+     "options": [
+      "creates",
+      "create"
+     ],
+     "answer": 0,
+     "why": "주어는 단수 movement야. prelude는 꾸미는 말 안에 있는 명사라서 상관없어."
+    },
+    {
+     "q": "Therefore, the fluid movement in the prelude usually creates a tension that can ___ in the subsequent movement with a set rhythm.",
+     "options": [
+      "be released",
+      "release"
+     ],
+     "answer": 0,
+     "why": "긴장이 해소'되는' 거니까 수동태. 뒤에 목적어도 없어."
+    },
+    {
+     "q": "Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a ___ rhythm.",
+     "options": [
+      "set",
+      "setting"
+     ],
+     "answer": 0,
+     "why": "리듬이 '정해진' 거니까 과거분사 set."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "This, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+   "steps": [
+    {
+     "hl": [
+      "This"
+     ],
+     "tag": "S",
+     "say": "주어는 This. in turn은 '그다음에는'이라는 뜻이야."
+    },
+    {
+     "hl": [
+      "creates"
+     ],
+     "tag": "V",
+     "say": "동사는 creates."
+    },
+    {
+     "hl": [
+      "new and other types of tensions"
+     ],
+     "tag": "O",
+     "say": "목적어는 new and other types of tensions. other 뒤엔 복수 명사, another 뒤엔 단수 명사가 와."
+    },
+    {
+     "hl": [
+      ", where the rhythm is unambiguous and predictable"
+     ],
+     "tag": "수식",
+     "say": "쉼표 뒤 where는 앞 명사를 보충 설명하는 관계부사야. 뒤에 주어와 동사가 다 있는 완전한 절이 와."
+    },
+    {
+     "hl": [
+      "but where unexpected chords and modulations create drama"
+     ],
+     "tag": "구문",
+     "say": "but 뒤에 where절이 하나 더 와서 두 where절이 나란히 놓여. unexpected는 '예상되지 않은'이라는 수동의 뜻이야."
+    },
+    {
+     "hl": [
+      "drama and an experience of development"
+     ],
+     "tag": "O",
+     "say": "두 번째 where절의 목적어는 drama와 an experience of development, 두 개야."
+    }
+   ],
+   "check": [
+    {
+     "q": "This, in turn, creates new and ___ types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+     "options": [
+      "other",
+      "another"
+     ],
+     "answer": 0,
+     "why": "뒤에 복수 명사 types가 오니까 other. another는 단수 명사 앞에 써."
+    },
+    {
+     "q": "This, in turn, creates new and other types of tensions, ___ the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤에 the rhythm is ~라는 완전한 절이 와. 빠진 성분이 없으니까 관계부사 where."
+    },
+    {
+     "q": "This, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where ___ chords and modulations create drama and an experience of development in the piece.",
+     "options": [
+      "unexpected",
+      "unexpecting"
+     ],
+     "answer": 0,
+     "why": "화음이 '예상되지 않은' 거니까 수동의 unexpected."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 음악은 편안함만으로도 좋지만, 긴장이 생기고 풀리는 과정이 있어야 더 큰 만족감을 줘. 전주곡과 그다음 악장이 그 예시였어.",
+  "정답은 '음악적 전개에서 긴장감의 역할'. however 바로 뒤, 3번 문장이 주제문이었어. 이 문장은 빈칸으로도 잘 나와.",
+  "제일 헷갈리는 오답은 '리듬과 멜로디의 중요성'이야. 리듬 얘기가 자주 나오지만, 글의 핵심은 리듬 자체가 아니라 긴장과 해소야."
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "key": "10-32",
+ "title": "대중문화가 사회의 매개 기관을 약하게 만드는 방식",
+ "intro": [
+  "이번 지문은 대중문화와 법원 이야기야. 사람들이 소셜 네트워크로 재판에 압력을 넣는 게 왜 해로운지 말해.",
+  "빈칸 추론 3점 문제였어. 정의는 어디서, 어떤 방식으로 이뤄져야 하는지가 빈칸이야."
+ ],
+ "flow": [
+  {
+   "part": "중심 생각",
+   "range": "1",
+   "say": "대중문화는 가족이나 학교 같은 사회의 매개 기관을 약하게 만들고 그 역할을 줄여."
+  },
+  {
+   "part": "예시",
+   "range": "2~3",
+   "say": "법원은 중요한 전통 기관인데, 사람들이 소셜 네트워크로 판결에 압력을 넣는 게 습관이 되면 해로워."
+  },
+  {
+   "part": "마무리",
+   "range": "4~5",
+   "say": "정의는 가상 광장이 아니라 법원에서, 대중의 압력에 흔들리지 않는 방식으로 이뤄져야 해."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "If we understand mass culture as a weakening factor of the cultural ties that unite people to their traditions, mass culture weakens the intermediary institutions in society (e.g. the family or the school), diminishing their role and overlapping these institutions.",
+   "steps": [
+    {
+     "hl": [
+      "If we understand mass culture as a weakening factor"
+     ],
+     "tag": "수식",
+     "say": "If절이야. understand A as B, 'A를 B로 이해하다'. weakening은 '약하게 만드는'이라 능동이야."
+    },
+    {
+     "hl": [
+      "that unite people to their traditions"
+     ],
+     "tag": "수식",
+     "say": "that절이 cultural ties를 꾸며. 사람들을 전통에 묶어 주는 유대야."
+    },
+    {
+     "hl": [
+      "mass culture weakens"
+     ],
+     "tag": "S",
+     "say": "쉼표 뒤 주절, 주어 mass culture, 동사 weakens."
+    },
+    {
+     "hl": [
+      "the intermediary institutions in society"
+     ],
+     "tag": "O",
+     "say": "목적어는 사회의 매개 기관들. e.g.는 '예를 들어'야. 가족이나 학교 같은 곳."
+    },
+    {
+     "hl": [
+      "diminishing their role and overlapping these institutions"
+     ],
+     "tag": "핵심",
+     "say": "분사구문 두 개가 and로 나란히. 역할을 줄이고 그 기관들과 겹쳐. 주제문이자 서술형 대비 문장이야.",
+     "read": "diminishing their role and overlapping these institutions"
+    }
+   ],
+   "check": [
+    {
+     "q": "If we understand mass culture as a ___ factor of the cultural ties that unite people to their traditions, mass culture weakens the intermediary institutions in society (e.g. the family or the school), diminishing their role and overlapping these institutions.",
+     "options": [
+      "weakening",
+      "weakened"
+     ],
+     "answer": 0,
+     "why": "유대를 약하게 '만드는' 요인이니까 능동 weakening."
+    },
+    {
+     "q": "If we understand mass culture as a weakening factor of the cultural ties ___ people to their traditions, mass culture weakens the intermediary institutions in society (e.g. the family or the school), diminishing their role and overlapping these institutions.",
+     "options": [
+      "that unite",
+      "unite"
+     ],
+     "answer": 0,
+     "why": "ties를 꾸미려면 관계대명사 that이 필요해."
+    },
+    {
+     "q": "If we understand mass culture as a weakening factor of the cultural ties that unite people to their traditions, mass culture weakens the intermediary institutions in society (e.g. the family or the school), diminishing their role and ___ these institutions.",
+     "options": [
+      "overlapping",
+      "overlap"
+     ],
+     "answer": 0,
+     "why": "diminishing과 나란한 분사구문이라 overlapping."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "For example, courts are traditional social institutions and important for the normal and harmonious functioning of collective life.",
+   "steps": [
+    {
+     "hl": [
+      "For example"
+     ],
+     "tag": "수식",
+     "say": "For example, 예시가 시작돼. 매개 기관의 예로 법원이 나와."
+    },
+    {
+     "hl": [
+      "courts"
+     ],
+     "tag": "S",
+     "say": "주어는 courts, 법원들."
+    },
+    {
+     "hl": [
+      "are"
+     ],
+     "tag": "V",
+     "say": "동사는 are."
+    },
+    {
+     "hl": [
+      "traditional social institutions and important"
+     ],
+     "tag": "C",
+     "say": "보어 두 개가 and로 나란히. 명사구와 형용사 important."
+    },
+    {
+     "hl": [
+      "the normal and harmonious functioning of collective life"
+     ],
+     "tag": "어휘",
+     "say": "functioning은 '기능'이라는 명사로 쓰여서 앞에 형용사, 뒤에 of가 와. 집단생활이 정상적이고 조화롭게 돌아가도록."
+    }
+   ],
+   "check": [
+    {
+     "q": "For example, courts are traditional social institutions and ___ for the normal and harmonious functioning of collective life.",
+     "options": [
+      "important",
+      "importantly"
+     ],
+     "answer": 0,
+     "why": "are의 보어로 명사구와 나란하니까 형용사."
+    },
+    {
+     "q": "For example, courts are traditional social institutions and important for the normal and ___ functioning of collective life.",
+     "options": [
+      "harmonious",
+      "harmoniously"
+     ],
+     "answer": 0,
+     "why": "명사로 쓰인 functioning을 꾸미니까 형용사."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "However, when people turn to social networks to put pressure on judicial decisions in certain mediated and politicized processes, this practice is popularized and becomes a habitual form of culture, which is harmful.",
+   "steps": [
+    {
+     "hl": [
+      "when people turn to social networks"
+     ],
+     "tag": "수식",
+     "say": "However 뒤 when절. turn to는 '~에 의지하다'."
+    },
+    {
+     "hl": [
+      "to put pressure on judicial decisions"
+     ],
+     "tag": "수식",
+     "say": "to put은 '압력을 넣기 위해'. judicial decisions는 법원의 판결이야."
+    },
+    {
+     "hl": [
+      "mediated and politicized processes"
+     ],
+     "tag": "어휘",
+     "say": "politicized는 '정치화된'. 과정이 그렇게 '된' 거라 과거분사야."
+    },
+    {
+     "hl": [
+      "this practice"
+     ],
+     "tag": "S",
+     "say": "주절의 주어는 this practice, 이런 관행."
+    },
+    {
+     "hl": [
+      "is popularized and becomes a habitual form of culture"
+     ],
+     "tag": "V",
+     "say": "관행이 대중화'되는' 거라 수동태. 그리고 단수 주어라 becomes. 습관적인 문화가 돼."
+    },
+    {
+     "hl": [
+      "which is harmful"
+     ],
+     "tag": "핵심",
+     "say": "쉼표 뒤 which가 앞 절 전체를 받아. it을 쓰면 접속사가 없어서 틀려. 서술형과 빈칸 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "However, when people turn to social networks ___ pressure on judicial decisions in certain mediated and politicized processes, this practice is popularized and becomes a habitual form of culture, which is harmful.",
+     "options": [
+      "to put",
+      "put"
+     ],
+     "answer": 0,
+     "why": "'압력을 넣기 위해'라는 목적의 to부정사."
+    },
+    {
+     "q": "However, when people turn to social networks to put pressure on judicial decisions in certain mediated and politicized processes, this practice ___ and becomes a habitual form of culture, which is harmful.",
+     "options": [
+      "is popularized",
+      "popularizes"
+     ],
+     "answer": 0,
+     "why": "관행이 대중화'되는' 거라 수동태."
+    },
+    {
+     "q": "However, when people turn to social networks to put pressure on judicial decisions in certain mediated and politicized processes, this practice is popularized and becomes a habitual form of culture, ___ is harmful.",
+     "options": [
+      "which",
+      "it"
+     ],
+     "answer": 0,
+     "why": "쉼표만으로 절을 이을 수 없으니까 관계대명사 which."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Justice must not be done in the public square, which today is converted into a virtual dimension, the social networks.",
+   "steps": [
+    {
+     "hl": [
+      "Justice"
+     ],
+     "tag": "S",
+     "say": "주어는 Justice, 정의, 재판."
+    },
+    {
+     "hl": [
+      "must not be done"
+     ],
+     "tag": "V",
+     "say": "정의가 행해'지는' 거라 조동사 수동태 must not be done."
+    },
+    {
+     "hl": [
+      "in the public square"
+     ],
+     "tag": "수식",
+     "say": "public square는 사람들이 모이는 광장."
+    },
+    {
+     "hl": [
+      "which today is converted into a virtual dimension"
+     ],
+     "tag": "구문",
+     "say": "which가 the public square를 설명해. 광장이 가상 공간으로 바뀌'는' 거라 수동태. convert A into B는 'A를 B로 바꾸다'."
+    },
+    {
+     "hl": [
+      "the social networks"
+     ],
+     "tag": "어휘",
+     "say": "쉼표 뒤 the social networks는 가상 공간이 뭔지 다시 말한 동격이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Justice must not ___ in the public square, which today is converted into a virtual dimension, the social networks.",
+     "options": [
+      "be done",
+      "do"
+     ],
+     "answer": 0,
+     "why": "정의가 행해'지는' 거라 수동태."
+    },
+    {
+     "q": "Justice must not be done in the public square, which today ___ into a virtual dimension, the social networks.",
+     "options": [
+      "is converted",
+      "converts"
+     ],
+     "answer": 0,
+     "why": "광장이 바뀌'는' 대상이라 수동태."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "In a democratic state of law, the appropriate place to judge and make justice is the court and in a way that is immune to popular pressure.",
+   "steps": [
+    {
+     "hl": [
+      "In a democratic state of law"
+     ],
+     "tag": "수식",
+     "say": "민주적인 법치 국가에서."
+    },
+    {
+     "hl": [
+      "the appropriate place"
+     ],
+     "tag": "S",
+     "say": "주어는 the appropriate place, 단수야."
+    },
+    {
+     "hl": [
+      "to judge and make justice"
+     ],
+     "tag": "수식",
+     "say": "to judge and make가 place를 꾸며. 재판하고 정의를 실현할 알맞은 장소."
+    },
+    {
+     "hl": [
+      "is the court"
+     ],
+     "tag": "V",
+     "say": "동사 is, 보어 the court. 그곳은 법원이야."
+    },
+    {
+     "hl": [
+      "that is immune to popular pressure"
+     ],
+     "tag": "핵심",
+     "say": "that절이 a way를 꾸며. immune to는 '~에 영향받지 않는'. 이게 바로 빈칸 정답이었어.",
+     "read": "in a way that is immune to popular pressure"
+    }
+   ],
+   "check": [
+    {
+     "q": "In a democratic state of law, the appropriate place ___ and make justice is the court and in a way that is immune to popular pressure.",
+     "options": [
+      "to judge",
+      "judges"
+     ],
+     "answer": 0,
+     "why": "진짜 동사 is가 있으니까 place를 꾸미는 to부정사."
+    },
+    {
+     "q": "In a democratic state of law, the appropriate place to judge and make justice ___ the court and in a way that is immune to popular pressure.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "주어 place가 단수라서 is."
+    },
+    {
+     "q": "In a democratic state of law, the appropriate place to judge and make justice is the court and in a way ___ immune to popular pressure.",
+     "options": [
+      "that is",
+      "is"
+     ],
+     "answer": 0,
+     "why": "a way를 꾸미려면 관계대명사 that이 필요해."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 대중문화는 가족, 학교, 법원 같은 매개 기관을 약하게 만들어. 소셜 네트워크로 판결을 압박하는 습관은 해롭고, 정의는 법원에서 이뤄져야 해.",
+  "정답은 1번, immune to popular pressure. 소셜 네트워크로 압력을 넣는 게 해롭다고 했으니, 그 압력에 흔들리지 않아야 해.",
+  "헷갈렸던 오답은 3번, 사회 변화에 부응하는이야. 소셜 네트워크라는 변화가 나와서 끌리지만, 글쓴이는 그 변화에 휘둘리면 안 된다고 했어."
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "key": "10-23",
+ "title": "문어 다리의 놀라운 능력: 스스로 움직이고 맛보기",
+ "intro": [
+  "이번 지문은 문어 이야기야. 문어는 뉴런의 절반 이상이 뇌가 아니라 다리에 있대. 그래서 다리가 거의 스스로 생각해.",
+  "글의 주제를 고르는 문제였어. 다리가 환경과 직접 상호작용하는 '원리'가 핵심이야."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~3",
+   "say": "문어는 뉴런이 약 5억 개인데, 그 절반 이상이 중앙의 뇌가 아니라 다리 전체에 퍼져 있어."
+  },
+  {
+   "part": "전개",
+   "range": "4~6",
+   "say": "각 다리에는 움직임과 감각 반응을 스스로 처리하는 신경망이 있어서, 뇌의 세세한 지시가 필요 없어."
+  },
+  {
+   "part": "마무리",
+   "range": "7~10",
+   "say": "다리의 빨판은 붙잡을 뿐 아니라 화학 신호도 감지해. 그래서 문어는 만지는 걸 맛볼 수 있어."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons.",
+   "steps": [
+    {
+     "hl": [
+      "Research on cephalopod neurobiology"
+     ],
+     "tag": "S",
+     "say": "주어는 Research. cephalopod는 문어, 오징어 같은 두족류야."
+    },
+    {
+     "hl": [
+      "suggests"
+     ],
+     "tag": "V",
+     "say": "동사는 suggests, '시사하다'."
+    },
+    {
+     "hl": [
+      "that an octopus possesses roughly five hundred million neurons"
+     ],
+     "tag": "O",
+     "say": "that절이 목적어야. 뒤가 완전한 절이라 what이 아니라 that. roughly는 '대략', five hundred million은 5억이야.",
+     "read": "an octopus possesses roughly five hundred million neurons"
+    }
+   ],
+   "check": [
+    {
+     "q": "Research on cephalopod neurobiology suggests ___ an octopus possesses roughly five hundred million neurons.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이니까 접속사 that."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "What makes this system unusual is where many of those neurons are located.",
+   "steps": [
+    {
+     "hl": [
+      "What makes this system unusual"
+     ],
+     "tag": "S",
+     "say": "주어는 What절, '이 체계를 특이하게 만드는 것'. make 목적어 형용사라서 unusual이야."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is. What절 주어는 단수 취급해."
+    },
+    {
+     "hl": [
+      "where many of those neurons are located"
+     ],
+     "tag": "C",
+     "say": "보어는 where 간접의문문. 평서문 어순이고, 뉴런이 위치'해 있는' 거라 수동태 are located."
+    },
+    {
+     "hl": [
+      "unusual"
+     ],
+     "tag": "핵심",
+     "say": "서술형 대비 문장이야. What 주어, 형용사 보어, 간접의문문 어순, 세 가지를 꼭 챙기자.",
+     "read": "What makes this system unusual is where many of those neurons are located."
+    }
+   ],
+   "check": [
+    {
+     "q": "___ makes this system unusual is where many of those neurons are located.",
+     "options": [
+      "What",
+      "That"
+     ],
+     "answer": 0,
+     "why": "주어가 없는 절을 이끌면서 '~것'이라는 뜻이니까 What."
+    },
+    {
+     "q": "What makes this system ___ is where many of those neurons are located.",
+     "options": [
+      "unusual",
+      "unusually"
+     ],
+     "answer": 0,
+     "why": "make의 목적격보어 자리라서 형용사."
+    },
+    {
+     "q": "What makes this system unusual is where ___ located.",
+     "options": [
+      "many of those neurons are",
+      "are many of those neurons"
+     ],
+     "answer": 0,
+     "why": "간접의문문은 주어 동사 순서의 평서문 어순이야."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "More than half are distributed throughout the arms rather than concentrated entirely in the central brain.",
+   "steps": [
+    {
+     "hl": [
+      "More than half"
+     ],
+     "tag": "S",
+     "say": "주어는 More than half, 뉴런의 절반 이상이야."
+    },
+    {
+     "hl": [
+      "are distributed"
+     ],
+     "tag": "V",
+     "say": "뉴런이 분포'되어' 있는 거라 수동태 are distributed."
+    },
+    {
+     "hl": [
+      "throughout the arms"
+     ],
+     "tag": "수식",
+     "say": "throughout the arms, '다리 전체에 걸쳐'."
+    },
+    {
+     "hl": [
+      "rather than concentrated entirely in the central brain"
+     ],
+     "tag": "핵심",
+     "say": "A rather than B, 'B보다는 A'. distributed와 concentrated가 나란히 과거분사야. 빈칸 추론 근거 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "More than half are ___ throughout the arms rather than concentrated entirely in the central brain.",
+     "options": [
+      "distributed",
+      "distributing"
+     ],
+     "answer": 0,
+     "why": "뉴런이 분포'되는' 거라 수동태."
+    },
+    {
+     "q": "More than half are distributed throughout the arms rather than ___ entirely in the central brain.",
+     "options": [
+      "concentrated",
+      "concentrating"
+     ],
+     "answer": 0,
+     "why": "rather than 앞의 distributed와 나란히 과거분사."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
+   "steps": [
+    {
+     "hl": [
+      "Each arm"
+     ],
+     "tag": "S",
+     "say": "주어는 Each arm. each 뒤에는 단수명사가 와."
+    },
+    {
+     "hl": [
+      "contains"
+     ],
+     "tag": "V",
+     "say": "그래서 동사도 단수 contains."
+    },
+    {
+     "hl": [
+      "networks of nerve cells"
+     ],
+     "tag": "O",
+     "say": "목적어는 networks of nerve cells, 신경 세포 네트워크."
+    },
+    {
+     "hl": [
+      "capable of controlling complex movements and responding to sensory input locally"
+     ],
+     "tag": "수식",
+     "say": "형용사구 capable of가 뒤에서 꾸며. of 뒤 동명사 controlling과 responding이 and로 나란히. locally는 '국소적으로', 그 자리에서."
+    },
+    {
+     "hl": [
+      "locally"
+     ],
+     "tag": "핵심",
+     "say": "서술형 대비 문장이야. each 단수 수일치, 그리고 동명사 병렬을 꼭 기억해.",
+     "read": "capable of controlling complex movements and responding to sensory input locally"
+    }
+   ],
+   "check": [
+    {
+     "q": "Each arm ___ networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
+     "options": [
+      "contains",
+      "contain"
+     ],
+     "answer": 0,
+     "why": "Each arm은 단수 취급이라 contains."
+    },
+    {
+     "q": "Each arm contains networks of nerve cells ___ of controlling complex movements and responding to sensory input locally.",
+     "options": [
+      "capable",
+      "capably"
+     ],
+     "answer": 0,
+     "why": "명사를 꾸미는 형용사 capable."
+    },
+    {
+     "q": "Each arm contains networks of nerve cells capable of controlling complex movements and ___ to sensory input locally.",
+     "options": [
+      "responding",
+      "respond"
+     ],
+     "answer": 0,
+     "why": "of 뒤 controlling과 나란히 동명사 responding."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "This means that many actions do not require detailed instructions from the brain itself.",
+   "steps": [
+    {
+     "hl": [
+      "This"
+     ],
+     "tag": "S",
+     "say": "주어 This는 앞 문장 내용, 다리마다 신경망이 있다는 거야."
+    },
+    {
+     "hl": [
+      "means"
+     ],
+     "tag": "V",
+     "say": "동사는 means."
+    },
+    {
+     "hl": [
+      "that many actions do not require detailed instructions"
+     ],
+     "tag": "O",
+     "say": "that절이 목적어. 많은 행동이 세세한 지시를 필요로 하지 않는대."
+    },
+    {
+     "hl": [
+      "from the brain itself"
+     ],
+     "tag": "구문",
+     "say": "itself는 the brain을 강조해서 '뇌 그 자체'."
+    }
+   ],
+   "check": [
+    {
+     "q": "This means ___ many actions do not require detailed instructions from the brain itself.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이니까 that."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly.",
+   "steps": [
+    {
+     "hl": [
+      "Instead"
+     ],
+     "tag": "수식",
+     "say": "Instead, '대신에'. 뇌 대신 다리가 일한대."
+    },
+    {
+     "hl": [
+      "the arms"
+     ],
+     "tag": "S",
+     "say": "주어는 the arms."
+    },
+    {
+     "hl": [
+      "function as"
+     ],
+     "tag": "V",
+     "say": "동사는 function as, '~로서 작동하다'. 여기 function은 동사야."
+    },
+    {
+     "hl": [
+      "highly capable extensions of the nervous system"
+     ],
+     "tag": "C",
+     "say": "신경계의 아주 유능한 연장선이래."
+    },
+    {
+     "hl": [
+      "that interact with the environment directly"
+     ],
+     "tag": "핵심",
+     "say": "that절이 extensions를 꾸며서 복수 interact. 주제문이고 문장 삽입, 빈칸에도 걸린 문장이야. 환경과 직접 상호작용, 이게 정답의 핵심이야.",
+     "read": "the arms function as highly capable extensions of the nervous system"
+    }
+   ],
+   "check": [
+    {
+     "q": "Instead, the arms ___ as highly capable extensions of the nervous system that interact with the environment directly.",
+     "options": [
+      "function",
+      "to function"
+     ],
+     "answer": 0,
+     "why": "문장의 동사 자리야. 다른 동사가 없어."
+    },
+    {
+     "q": "Instead, the arms function as highly capable extensions of the nervous system ___ interact with the environment directly.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "선행사 extensions가 있으니까 that."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "The suckers lining each arm play an important role in this process.",
+   "steps": [
+    {
+     "hl": [
+      "The suckers"
+     ],
+     "tag": "S",
+     "say": "주어는 The suckers, 빨판들이야."
+    },
+    {
+     "hl": [
+      "lining each arm"
+     ],
+     "tag": "수식",
+     "say": "line은 '~을 따라 늘어서다'. 빨판이 늘어서는 주체라서 현재분사 lining."
+    },
+    {
+     "hl": [
+      "play"
+     ],
+     "tag": "V",
+     "say": "동사는 play. 주어가 복수 suckers라서 -s가 없어."
+    },
+    {
+     "hl": [
+      "an important role in this process"
+     ],
+     "tag": "O",
+     "say": "play a role in, '~에서 역할을 하다'."
+    }
+   ],
+   "check": [
+    {
+     "q": "The suckers ___ each arm play an important role in this process.",
+     "options": [
+      "lining",
+      "lined"
+     ],
+     "answer": 0,
+     "why": "빨판이 늘어서는 주체니까 능동 lining."
+    },
+    {
+     "q": "The suckers lining each arm ___ an important role in this process.",
+     "options": [
+      "play",
+      "plays"
+     ],
+     "answer": 0,
+     "why": "주어 suckers가 복수라 play. 바로 앞 arm에 속지 마."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "These structures provide strong grip but also detect chemical signals on surfaces they contact.",
+   "steps": [
+    {
+     "hl": [
+      "These structures"
+     ],
+     "tag": "S",
+     "say": "These structures는 빨판들을 가리켜."
+    },
+    {
+     "hl": [
+      "provide strong grip"
+     ],
+     "tag": "V",
+     "say": "첫 번째 동사 provide, 강한 붙잡는 힘을 줘."
+    },
+    {
+     "hl": [
+      "but also detect chemical signals"
+     ],
+     "tag": "V",
+     "say": "but also 뒤에 두 번째 동사 detect. provide와 나란히 원형이야. 화학 신호를 감지해."
+    },
+    {
+     "hl": [
+      "on surfaces they contact"
+     ],
+     "tag": "구문",
+     "say": "surfaces 뒤에 목적격 관계대명사가 생략됐어. '그것들이 닿는 표면'. 문장 삽입과 빈칸의 근거야."
+    }
+   ],
+   "check": [
+    {
+     "q": "These structures provide strong grip but also ___ chemical signals on surfaces they contact.",
+     "options": [
+      "detect",
+      "detecting"
+     ],
+     "answer": 0,
+     "why": "provide와 나란히 이어지는 동사라서 detect."
+    }
+   ]
+  },
+  {
+   "s": 8,
+   "en": "Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch.",
+   "steps": [
+    {
+     "hl": [
+      "Marine biologists"
+     ],
+     "tag": "S",
+     "say": "주어는 Marine biologists, 해양 생물학자들."
+    },
+    {
+     "hl": [
+      "studying octopus behavior"
+     ],
+     "tag": "수식",
+     "say": "생물학자들이 연구'하는' 거라 현재분사 studying."
+    },
+    {
+     "hl": [
+      "have shown"
+     ],
+     "tag": "V",
+     "say": "동사는 have shown. 주어가 복수라 have야."
+    },
+    {
+     "hl": [
+      "that this allows the animal to gather chemical information"
+     ],
+     "tag": "O",
+     "say": "allow 목적어 to do, '~가 …하게 해 주다'. 그래서 to gather."
+    },
+    {
+     "hl": [
+      "through touch"
+     ],
+     "tag": "핵심",
+     "say": "접촉을 통해서. 서술형 대비 문장이야. allow 뒤 to부정사를 꼭 기억해.",
+     "read": "this allows the animal to gather chemical information through touch"
+    }
+   ],
+   "check": [
+    {
+     "q": "Marine biologists ___ octopus behavior have shown that this allows the animal to gather chemical information through touch.",
+     "options": [
+      "studying",
+      "studied"
+     ],
+     "answer": 0,
+     "why": "생물학자들이 연구하는 주체니까 studying."
+    },
+    {
+     "q": "Marine biologists studying octopus behavior ___ that this allows the animal to gather chemical information through touch.",
+     "options": [
+      "have shown",
+      "has shown"
+     ],
+     "answer": 0,
+     "why": "주어 biologists가 복수라 have."
+    },
+    {
+     "q": "Marine biologists studying octopus behavior have shown that this allows the animal ___ chemical information through touch.",
+     "options": [
+      "to gather",
+      "gathering"
+     ],
+     "answer": 0,
+     "why": "allow 목적어 뒤에는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 9,
+   "en": "In practical terms, an octopus can effectively taste what it touches.",
+   "steps": [
+    {
+     "hl": [
+      "In practical terms"
+     ],
+     "tag": "수식",
+     "say": "In practical terms, '실질적으로 말해서'."
+    },
+    {
+     "hl": [
+      "an octopus"
+     ],
+     "tag": "S",
+     "say": "주어는 an octopus."
+    },
+    {
+     "hl": [
+      "can effectively taste"
+     ],
+     "tag": "V",
+     "say": "동사는 can taste. effectively는 여기서 '사실상'이야."
+    },
+    {
+     "hl": [
+      "what it touches"
+     ],
+     "tag": "O",
+     "say": "what it touches, '그것이 만지는 것'. 목적어가 빠진 절이라 what이야. 문어는 만지면서 맛을 본대. 신기하지?"
+    }
+   ],
+   "check": [
+    {
+     "q": "In practical terms, an octopus can effectively taste ___ it touches.",
+     "options": [
+      "what",
+      "that"
+     ],
+     "answer": 0,
+     "why": "선행사가 없고 touches의 목적어가 빠졌으니까 what."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 문어는 뉴런의 절반 이상이 다리에 있어서, 다리가 뇌의 지시 없이도 움직이고 감각에 반응해. 빨판으로 화학 신호까지 느껴서 만지는 걸 맛볼 수 있어.",
+  "정답은 5번, 문어 다리가 주변 환경과 직접 상호작용하는 원리. 6번 문장의 interact with the environment directly가 핵심이야.",
+  "헷갈렸던 오답은 2번, 다리를 제어하는 중앙 뇌의 기능이야. 오히려 뇌의 세세한 지시가 필요 없다고 했으니 반대야."
+ ]
+}

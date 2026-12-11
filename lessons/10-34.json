@@ -1,0 +1,522 @@
+{
+ "key": "10-34",
+ "title": "모든 것이 연결된 디지털 사회의 숨은 위험",
+ "intro": [
+  "이번 지문은 모든 게 연결된 세상의 위험에 관한 이야기야. 연결될수록 작은 실수가 멀리, 빠르게 퍼진대.",
+  "빈칸 추론 3점 문제였어. 예전엔 분리되어 안전했는데 지금은 아니다, 이 대비를 잡자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~4",
+   "say": "소셜 미디어와 금융 산업처럼 세상이 다 연결되면서, 지구 반대편의 실수에도 우리가 흔들리게 됐어. 예전처럼 분리되어 있지 않아."
+  },
+  {
+   "part": "전개",
+   "range": "5~7",
+   "say": "정보의 디지털화와 스스로 소통하는 스마트 시스템 때문에, 서로 의존하는 구조가 복잡한 실패를 낳아."
+  },
+  {
+   "part": "마무리",
+   "range": "8~9",
+   "say": "분리돼 있던 것들이 부딪히면 예측이 훨씬 어려워져. 연결성이 작은 실패의 영향을 바로 퍼뜨리거든."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Social media has altered business, politics, and friendships, making going viral a household term.",
+   "steps": [
+    {
+     "hl": [
+      "Social media"
+     ],
+     "tag": "S",
+     "say": "주어는 Social media. 요즘은 단수 취급을 많이 해."
+    },
+    {
+     "hl": [
+      "has altered"
+     ],
+     "tag": "V",
+     "say": "동사는 has altered, 현재완료. '바꿔 놓았다'."
+    },
+    {
+     "hl": [
+      "business, politics, and friendships"
+     ],
+     "tag": "O",
+     "say": "목적어 세 개, 비즈니스, 정치, 우정."
+    },
+    {
+     "hl": [
+      "making going viral a household term"
+     ],
+     "tag": "구문",
+     "say": "making은 결과를 나타내는 분사구문. make 목적어 보어 구조에서 목적어가 동명사 going viral이야. household term은 '누구나 아는 말'."
+    }
+   ],
+   "check": [
+    {
+     "q": "Social media ___ altered business, politics, and friendships, making going viral a household term.",
+     "options": [
+      "has",
+      "is"
+     ],
+     "answer": 0,
+     "why": "altered가 목적어를 받는 능동이니까 현재완료 has altered."
+    },
+    {
+     "q": "Social media has altered business, politics, and friendships, ___ going viral a household term.",
+     "options": [
+      "making",
+      "makes"
+     ],
+     "answer": 0,
+     "why": "쉼표 뒤 접속사 없이 이어지니까 분사구문 making."
+    },
+    {
+     "q": "Social media has altered business, politics, and friendships, making ___ viral a household term.",
+     "options": [
+      "going",
+      "to go"
+     ],
+     "answer": 0,
+     "why": "make의 목적어 자리에 to부정사는 바로 못 와. 동명사 going."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world.",
+   "steps": [
+    {
+     "hl": [
+      "The global financial industry"
+     ],
+     "tag": "S",
+     "say": "주어는 The global financial industry, 세계 금융 산업."
+    },
+    {
+     "hl": [
+      "links"
+     ],
+     "tag": "V",
+     "say": "동사는 links, '연결하다'."
+    },
+    {
+     "hl": [
+      "every bank and countless households in every country"
+     ],
+     "tag": "O",
+     "say": "every 뒤엔 단수명사. 모든 은행과 수많은 가정을 연결해."
+    },
+    {
+     "hl": [
+      "making us vulnerable to human error"
+     ],
+     "tag": "구문",
+     "say": "make 목적어 형용사, '~을 …하게 만들다'. vulnerable to는 '~에 취약한'."
+    },
+    {
+     "hl": [
+      "taking place on the other side of the world"
+     ],
+     "tag": "핵심",
+     "say": "taking place가 error를 꾸며. 지구 반대편에서 일어나는 실수. 서술형 대비 문장이야.",
+     "read": "making us vulnerable to human error taking place on the other side of the world"
+    }
+   ],
+   "check": [
+    {
+     "q": "The global financial industry links every ___ and countless households in every country, making us vulnerable to human error taking place on the other side of the world.",
+     "options": [
+      "bank",
+      "banks"
+     ],
+     "answer": 0,
+     "why": "every 뒤에는 단수명사."
+    },
+    {
+     "q": "The global financial industry links every bank and countless households in every country, making us ___ to human error taking place on the other side of the world.",
+     "options": [
+      "vulnerable",
+      "vulnerably"
+     ],
+     "answer": 0,
+     "why": "make의 목적격보어 자리라서 형용사."
+    },
+    {
+     "q": "The global financial industry links every bank and countless households in every country, making us vulnerable to human error ___ place on the other side of the world.",
+     "options": [
+      "taking",
+      "takes"
+     ],
+     "answer": 0,
+     "why": "error를 꾸미는 현재분사. 동사 자리가 아니야."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls.",
+   "steps": [
+    {
+     "hl": [
+      "As Columbia University strategy professor Rita McGrath explains"
+     ],
+     "tag": "수식",
+     "say": "As는 '~가 설명하듯이'."
+    },
+    {
+     "hl": [
+      "most of our institutions"
+     ],
+     "tag": "S",
+     "say": "주어는 most of our institutions. of 뒤 복수명사에 맞춰 복수야."
+    },
+    {
+     "hl": [
+      "were separate"
+     ],
+     "tag": "V",
+     "say": "동사는 were, 보어는 separate. 예전엔 서로 떨어져 있었어."
+    },
+    {
+     "hl": [
+      "thereby buffered from the effects of errors outside their walls"
+     ],
+     "tag": "구문",
+     "say": "buffer A from B는 'A를 B로부터 보호하다'. 기관들이 보호'된' 거라 buffered야. thereby는 '그 덕분에'."
+    }
+   ],
+   "check": [
+    {
+     "q": "As Columbia University strategy professor Rita McGrath explains, years ago ___ our institutions were separate and thereby buffered from the effects of errors outside their walls.",
+     "options": [
+      "most of",
+      "most"
+     ],
+     "answer": 0,
+     "why": "소유격 our 앞에서는 most of를 써."
+    },
+    {
+     "q": "As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby ___ from the effects of errors outside their walls.",
+     "options": [
+      "buffered",
+      "buffering"
+     ],
+     "answer": 0,
+     "why": "기관이 보호'되는' 거라 과거분사."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "That is no longer the case.",
+   "steps": [
+    {
+     "hl": [
+      "That"
+     ],
+     "tag": "S",
+     "say": "That은 앞 문장, 기관들이 분리돼 보호받던 상황이야."
+    },
+    {
+     "hl": [
+      "is no longer"
+     ],
+     "tag": "V",
+     "say": "no longer는 '더 이상 ~ 아닌'."
+    },
+    {
+     "hl": [
+      "the case"
+     ],
+     "tag": "핵심",
+     "say": "be the case는 '사실이다'. 이제는 그렇지 않대. 짧지만 흐름을 뒤집는 문장이라 문장 삽입에서 중요해.",
+     "read": "That is no longer the case."
+    }
+   ],
+   "check": [
+    {
+     "q": "That is ___ the case.",
+     "options": [
+      "no longer",
+      "no more"
+     ],
+     "answer": 0,
+     "why": "'더 이상 ~ 아니다'라는 상태 변화에는 no longer를 써."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased.",
+   "steps": [
+    {
+     "hl": [
+      "The digitization of massive amounts of information"
+     ],
+     "tag": "S",
+     "say": "주어는 The digitization, 디지털화. 단수야. information은 셀 수 없어서 amounts of를 써."
+    },
+    {
+     "hl": [
+      "has continued"
+     ],
+     "tag": "V",
+     "say": "동사는 has continued. 주어가 단수라 has."
+    },
+    {
+     "hl": [
+      "to grow enormously"
+     ],
+     "tag": "O",
+     "say": "continue to do, '계속 ~하다'. 엄청나게 커져 왔어."
+    },
+    {
+     "hl": [
+      "as the cost of computing power has decreased"
+     ],
+     "tag": "수식",
+     "say": "as는 여기서 '~함에 따라'. 컴퓨터 비용이 줄면서."
+    }
+   ],
+   "check": [
+    {
+     "q": "The digitization of massive ___ of information has continued to grow enormously as the cost of computing power has decreased.",
+     "options": [
+      "amounts",
+      "numbers"
+     ],
+     "answer": 0,
+     "why": "information은 셀 수 없으니까 amounts."
+    },
+    {
+     "q": "The digitization of massive amounts of information ___ continued to grow enormously as the cost of computing power has decreased.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "answer": 0,
+     "why": "주어 digitization이 단수라서 has."
+    },
+    {
+     "q": "The digitization of massive amounts of information has continued ___ enormously as the cost of computing power has decreased.",
+     "options": [
+      "to grow",
+      "grow"
+     ],
+     "answer": 0,
+     "why": "continue 뒤에는 to부정사나 동명사가 와."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns.",
+   "steps": [
+    {
+     "hl": [
+      "The development of smart systems"
+     ],
+     "tag": "S",
+     "say": "주어는 The development, 스마트 시스템의 발달."
+    },
+    {
+     "hl": [
+      "that communicate autonomously"
+     ],
+     "tag": "수식",
+     "say": "that절이 systems를 꾸며. autonomously는 '스스로, 자율적으로'."
+    },
+    {
+     "hl": [
+      "gave rise to"
+     ],
+     "tag": "V",
+     "say": "give rise to, '~을 낳다, 일으키다'."
+    },
+    {
+     "hl": [
+      "an infinite variety of potential breakdowns"
+     ],
+     "tag": "O",
+     "say": "무한히 다양한 고장 가능성. breakdown은 '고장'이야. 빈칸 추론의 근거가 되는 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "The development of smart systems ___ autonomously gave rise to an infinite variety of potential breakdowns.",
+     "options": [
+      "that communicate",
+      "communicate"
+     ],
+     "answer": 0,
+     "why": "동사 gave가 따로 있으니까 systems를 꾸미려면 that이 필요해."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "This interdependence is a breeding ground for complex failure.",
+   "steps": [
+    {
+     "hl": [
+      "This interdependence"
+     ],
+     "tag": "S",
+     "say": "주어 This interdependence, 서로 의존하는 상태."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "a breeding ground for complex failure"
+     ],
+     "tag": "C",
+     "say": "breeding ground는 '온상', 무언가가 자라나는 곳. 복잡한 실패가 자라는 곳이래."
+    }
+   ],
+   "check": [
+    {
+     "q": "This interdependence is a breeding ground ___ complex failure.",
+     "options": [
+      "for",
+      "of"
+     ],
+     "answer": 0,
+     "why": "'~의 온상'은 a breeding ground for."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes far more difficult to predict what's going to happen next.\"",
+   "steps": [
+    {
+     "hl": [
+      "As Rita puts it"
+     ],
+     "tag": "수식",
+     "say": "As Rita puts it, 'Rita가 말하듯이'."
+    },
+    {
+     "hl": [
+      "that used to be kept separate"
+     ],
+     "tag": "구문",
+     "say": "that절이 things를 꾸며. used to는 '예전엔 ~했다'. keep 목적어 형용사의 수동태라 be kept separate야."
+    },
+    {
+     "hl": [
+      "bump up against each other"
+     ],
+     "tag": "V",
+     "say": "when절의 동사 bump. 주어 things가 복수라서 -s가 없어. 서로 부딪친다는 뜻이야."
+    },
+    {
+     "hl": [
+      "it becomes far more difficult"
+     ],
+     "tag": "S",
+     "say": "it은 가주어. far는 비교급 more를 강조해서 '훨씬'. very는 비교급을 못 꾸며."
+    },
+    {
+     "hl": [
+      "to predict what's going to happen next"
+     ],
+     "tag": "핵심",
+     "say": "진주어 to predict. 다음에 무슨 일이 일어날지 예측하기가 훨씬 어려워져. 서술형 대비 문장이야.",
+     "read": "to predict what's going to happen next"
+    }
+   ],
+   "check": [
+    {
+     "q": "As Rita puts it, when \"things ___ to be kept separate bump up against each other, it becomes far more difficult to predict what's going to happen next.\"",
+     "options": [
+      "that used",
+      "used"
+     ],
+     "answer": 0,
+     "why": "동사 bump가 따로 있으니까 things를 꾸미려면 that이 필요해."
+    },
+    {
+     "q": "As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes ___ more difficult to predict what's going to happen next.\"",
+     "options": [
+      "far",
+      "very"
+     ],
+     "answer": 0,
+     "why": "비교급 강조는 far. very는 비교급을 못 꾸며."
+    },
+    {
+     "q": "As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes far more difficult ___ what's going to happen next.\"",
+     "options": [
+      "to predict",
+      "predict"
+     ],
+     "answer": 0,
+     "why": "가주어 it의 진주어니까 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 8,
+   "en": "Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures.",
+   "steps": [
+    {
+     "hl": [
+      "Information technology"
+     ],
+     "tag": "S",
+     "say": "주어는 Information technology, 정보 기술."
+    },
+    {
+     "hl": [
+      "creates"
+     ],
+     "tag": "V",
+     "say": "동사는 creates."
+    },
+    {
+     "hl": [
+      "new vulnerabilities"
+     ],
+     "tag": "O",
+     "say": "새로운 취약점을 만들어."
+    },
+    {
+     "hl": [
+      "because interconnectedness instantly spreads the impact of small failures"
+     ],
+     "tag": "핵심",
+     "say": "because 뒤가 빈칸 정답이었어. 상호 연결성이 작은 실패의 영향을 즉시 퍼뜨려서야.",
+     "read": "interconnectedness instantly spreads the impact of small failures"
+    }
+   ],
+   "check": [
+    {
+     "q": "Information technology creates new vulnerabilities ___ interconnectedness instantly spreads the impact of small failures.",
+     "options": [
+      "because",
+      "because of"
+     ],
+     "answer": 0,
+     "why": "뒤에 주어와 동사가 있는 절이니까 because."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 예전엔 기관들이 떨어져 있어서 바깥 실수로부터 안전했어. 지금은 모든 게 연결돼서, 작은 실패도 바로 퍼지고 예측하기 어려워졌어.",
+  "정답은 4번, interconnectedness instantly spreads the impact of small failures. 1~2번의 연결과 취약성, 7번의 상호 의존성이 근거야.",
+  "헷갈렸던 오답은 2번, 방대한 온라인 정보가 사회 위계를 무너뜨린다야. 정보의 양은 나오지만, 위계 이야기는 글 어디에도 없어."
+ ]
+}

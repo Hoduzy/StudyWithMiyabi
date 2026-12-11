@@ -1,0 +1,506 @@
+{
+ "key": "10-36",
+ "title": "사용성 테스트: 좋은 디자인을 만드는 열쇠",
+ "intro": [
+  "이번 지문은 디자이너 이야기야. 디자이너는 사용자가 아니라서, 자기 작품을 객관적으로 보기 어렵대.",
+  "글의 순서 문제였어. (C)의 질문, (B)의 답, (A)의 This technique, 이 질문과 답의 흐름이 핵심이야."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~3",
+   "say": "디자이너는 '우리는 사용자가 아니다'를 받아들여야 해. 실제 사용자를 관찰해서 만든 화면이 가장 좋아."
+  },
+  {
+   "part": "전개",
+   "range": "4~5",
+   "say": "그럼 어떻게 더 좋게 만들까? 아주 효과적인 방법이 사용성 테스트야."
+  },
+  {
+   "part": "마무리",
+   "range": "6~8",
+   "say": "실제 활동을 시켜 보며 문제를 찾고, 그 결과를 바탕으로 디자인을 고쳐 나가."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "A simple truth that designers must embrace in order to create more effective products and experiences is the fact that we are not the user.",
+   "steps": [
+    {
+     "hl": [
+      "A simple truth"
+     ],
+     "tag": "S",
+     "say": "주어는 A simple truth, 단수야."
+    },
+    {
+     "hl": [
+      "that designers must embrace"
+     ],
+     "tag": "수식",
+     "say": "that절이 truth를 꾸며. embrace는 '받아들이다'. 디자이너가 받아들여야 하는 진실."
+    },
+    {
+     "hl": [
+      "in order to create more effective products and experiences"
+     ],
+     "tag": "수식",
+     "say": "in order to do, '~하기 위해'."
+    },
+    {
+     "hl": [
+      "is the fact"
+     ],
+     "tag": "V",
+     "say": "진짜 동사는 is, 보어는 the fact."
+    },
+    {
+     "hl": [
+      "that we are not the user"
+     ],
+     "tag": "핵심",
+     "say": "that절은 the fact의 내용을 말하는 동격절이야. 우리는 사용자가 아니다, 이 글의 출발점이야.",
+     "read": "we are not the user"
+    }
+   ],
+   "check": [
+    {
+     "q": "A simple truth ___ designers must embrace in order to create more effective products and experiences is the fact that we are not the user.",
+     "options": [
+      "that",
+      "of"
+     ],
+     "answer": 0,
+     "why": "embrace의 목적어가 빠진 절이 truth를 꾸미니까 관계대명사 that."
+    },
+    {
+     "q": "A simple truth that designers must embrace in order ___ more effective products and experiences is the fact that we are not the user.",
+     "options": [
+      "to create",
+      "create"
+     ],
+     "answer": 0,
+     "why": "in order 뒤에는 to부정사."
+    },
+    {
+     "q": "A simple truth that designers must embrace in order to create more effective products and experiences ___ the fact that we are not the user.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "주어의 핵심은 단수 truth라서 is."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "We're much too close to what we build to objectively see it and understand how users will interact with it.",
+   "steps": [
+    {
+     "hl": [
+      "We're"
+     ],
+     "tag": "S",
+     "say": "We're는 We are. 우리, 디자이너들이야."
+    },
+    {
+     "hl": [
+      "much too close to what we build"
+     ],
+     "tag": "C",
+     "say": "what we build는 '우리가 만드는 것'. 너무 가까이 있대."
+    },
+    {
+     "hl": [
+      "to objectively see it"
+     ],
+     "tag": "구문",
+     "say": "too 형용사 to do, '너무 ~해서 …할 수 없다'. to와 see 사이에 부사 objectively가 끼어 있어.",
+     "read": "much too close to what we build to objectively see it"
+    },
+    {
+     "hl": [
+      "how users will interact with it"
+     ],
+     "tag": "핵심",
+     "say": "understand의 목적어, 간접의문문이라 평서문 어순이야. 서술형과 빈칸 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "We're ___ close to what we build to objectively see it and understand how users will interact with it.",
+     "options": [
+      "much too",
+      "so much"
+     ],
+     "answer": 0,
+     "why": "뒤에 to부정사가 이어지는 '너무 ~해서 …못하는'은 too ~ to. much가 too를 강조해."
+    },
+    {
+     "q": "We're much too close to ___ we build to objectively see it and understand how users will interact with it.",
+     "options": [
+      "what",
+      "that"
+     ],
+     "answer": 0,
+     "why": "선행사가 없고 build의 목적어가 빠졌으니까 what."
+    },
+    {
+     "q": "We're much too close to what we build to objectively see it and understand how ___ interact with it.",
+     "options": [
+      "users will",
+      "will users"
+     ],
+     "answer": 0,
+     "why": "간접의문문은 평서문 어순이야."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "The best user interfaces are those that have been shaped by observations of real users and their interactions with them.",
+   "steps": [
+    {
+     "hl": [
+      "The best user interfaces"
+     ],
+     "tag": "S",
+     "say": "주어는 The best user interfaces, 가장 좋은 사용자 화면들."
+    },
+    {
+     "hl": [
+      "are"
+     ],
+     "tag": "V",
+     "say": "동사는 are."
+    },
+    {
+     "hl": [
+      "those"
+     ],
+     "tag": "C",
+     "say": "those는 user interfaces를 받아. 뒤에서 꾸밈을 받을 땐 them이 아니라 those야."
+    },
+    {
+     "hl": [
+      "that have been shaped by observations of real users"
+     ],
+     "tag": "수식",
+     "say": "화면이 만들어'져' 온 거라 현재완료 수동태. 실제 사용자 관찰로 만들어졌대."
+    },
+    {
+     "hl": [
+      "their interactions with them"
+     ],
+     "tag": "구문",
+     "say": "their는 사용자들, them은 화면들. 사용자들과 화면의 상호작용이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "The best user interfaces are ___ that have been shaped by observations of real users and their interactions with them.",
+     "options": [
+      "those",
+      "them"
+     ],
+     "answer": 0,
+     "why": "뒤에서 that절의 꾸밈을 받으니까 those."
+    },
+    {
+     "q": "The best user interfaces are those that have ___ by observations of real users and their interactions with them.",
+     "options": [
+      "been shaped",
+      "shaped"
+     ],
+     "answer": 0,
+     "why": "화면이 만들어'진' 거라 수동태."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "So how can designers shape their work to be more effective?",
+   "steps": [
+    {
+     "hl": [
+      "So how"
+     ],
+     "tag": "수식",
+     "say": "So how, '그러면 어떻게'. 질문이 나와."
+    },
+    {
+     "hl": [
+      "can designers shape"
+     ],
+     "tag": "V",
+     "say": "의문문이라 조동사 can이 주어 designers 앞에 왔어."
+    },
+    {
+     "hl": [
+      "their work"
+     ],
+     "tag": "O",
+     "say": "목적어는 their work, 자기 작업."
+    },
+    {
+     "hl": [
+      "to be more effective"
+     ],
+     "tag": "핵심",
+     "say": "to be는 '~이 되도록'. 작업이 더 효과적이 되도록. 이 질문 다음엔 답이 와야 해. 문장 삽입과 순서의 열쇠야."
+    }
+   ],
+   "check": [
+    {
+     "q": "So ___ can designers shape their work to be more effective?",
+     "options": [
+      "how",
+      "what"
+     ],
+     "answer": 0,
+     "why": "shape의 목적어 their work가 있어서 완전한 문장이야. 방법을 묻는 how."
+    },
+    {
+     "q": "So how can designers shape their work ___ more effective?",
+     "options": [
+      "to be",
+      "be"
+     ],
+     "answer": 0,
+     "why": "'~이 되도록'이라는 목적의 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "An incredibly effective way is with usability testing.",
+   "steps": [
+    {
+     "hl": [
+      "An incredibly effective way"
+     ],
+     "tag": "S",
+     "say": "주어는 An incredibly effective way. 바로 앞 질문의 답이야."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "with usability testing"
+     ],
+     "tag": "C",
+     "say": "usability testing은 '사용성 테스트'. 실제 사람이 써 보게 하는 거야. 문장 삽입과 빈칸 대비 문장이야.",
+     "read": "An incredibly effective way is with usability testing."
+    }
+   ],
+   "check": [
+    {
+     "q": "An ___ effective way is with usability testing.",
+     "options": [
+      "incredibly",
+      "incredible"
+     ],
+     "answer": 0,
+     "why": "형용사 effective를 꾸미니까 부사."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "The goal of this method is to uncover problems in a design, discover existing opportunities, and learn more about the behaviors and preferences of users by asking participants to engage in realistic activities.",
+   "steps": [
+    {
+     "hl": [
+      "The goal of this method"
+     ],
+     "tag": "S",
+     "say": "주어는 The goal, 이 방법의 목표."
+    },
+    {
+     "hl": [
+      "is"
+     ],
+     "tag": "V",
+     "say": "동사는 is."
+    },
+    {
+     "hl": [
+      "to uncover problems in a design"
+     ],
+     "tag": "C",
+     "say": "보어는 to부정사. 디자인의 문제를 밝혀내는 것."
+    },
+    {
+     "hl": [
+      "discover existing opportunities, and learn more"
+     ],
+     "tag": "구문",
+     "say": "to 뒤 uncover, discover, learn 세 개가 나란히 동사원형. existing은 '지금 있는'."
+    },
+    {
+     "hl": [
+      "by asking participants to engage in realistic activities"
+     ],
+     "tag": "수식",
+     "say": "by 뒤 동명사. ask 목적어 to do, '~에게 …하라고 부탁하다'. engage in은 '참여하다'."
+    }
+   ],
+   "check": [
+    {
+     "q": "The goal of this method is ___ problems in a design, discover existing opportunities, and learn more about the behaviors and preferences of users by asking participants to engage in realistic activities.",
+     "options": [
+      "to uncover",
+      "uncover"
+     ],
+     "answer": 0,
+     "why": "be동사의 보어로 '~하는 것'이니까 to부정사."
+    },
+    {
+     "q": "The goal of this method is to uncover problems in a design, discover existing opportunities, and ___ more about the behaviors and preferences of users by asking participants to engage in realistic activities.",
+     "options": [
+      "learn",
+      "learning"
+     ],
+     "answer": 0,
+     "why": "uncover, discover와 나란히 동사원형."
+    },
+    {
+     "q": "The goal of this method is to uncover problems in a design, discover existing opportunities, and learn more about the behaviors and preferences of users by asking participants ___ in realistic activities.",
+     "options": [
+      "to engage",
+      "engage"
+     ],
+     "answer": 0,
+     "why": "ask 목적어 뒤에는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "This technique is effective for understanding how well a design will perform once it is in the hands of real users.",
+   "steps": [
+    {
+     "hl": [
+      "This technique"
+     ],
+     "tag": "S",
+     "say": "This technique는 앞의 사용성 테스트야. 순서 문제에서 (A)가 맨 뒤에 오는 단서야."
+    },
+    {
+     "hl": [
+      "is effective for"
+     ],
+     "tag": "V",
+     "say": "동사 is, 보어 effective. for 뒤엔 동명사."
+    },
+    {
+     "hl": [
+      "understanding how well a design will perform"
+     ],
+     "tag": "O",
+     "say": "how well은 '얼마나 잘'. 평서문 어순으로 a design will perform이야."
+    },
+    {
+     "hl": [
+      "once it is in the hands of real users"
+     ],
+     "tag": "구문",
+     "say": "once는 '일단 ~하면'. 시간 조건절이라 미래여도 현재형 is를 써."
+    }
+   ],
+   "check": [
+    {
+     "q": "This technique is effective for ___ how well a design will perform once it is in the hands of real users.",
+     "options": [
+      "understanding",
+      "understand"
+     ],
+     "answer": 0,
+     "why": "전치사 for 뒤에는 동명사."
+    },
+    {
+     "q": "This technique is effective for understanding how well a design will perform once it ___ in the hands of real users.",
+     "options": [
+      "is",
+      "will be"
+     ],
+     "answer": 0,
+     "why": "시간 조건절에서는 미래 대신 현재형."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "Designers can use this method to improve their work through subsequent revisions based on the findings from representative users.",
+   "steps": [
+    {
+     "hl": [
+      "Designers"
+     ],
+     "tag": "S",
+     "say": "주어는 Designers."
+    },
+    {
+     "hl": [
+      "can use"
+     ],
+     "tag": "V",
+     "say": "동사는 can use."
+    },
+    {
+     "hl": [
+      "this method"
+     ],
+     "tag": "O",
+     "say": "목적어는 this method, 사용성 테스트."
+    },
+    {
+     "hl": [
+      "to improve their work through subsequent revisions"
+     ],
+     "tag": "수식",
+     "say": "to improve는 '개선하기 위해'. subsequent revisions는 '이후의 수정들'."
+    },
+    {
+     "hl": [
+      "based on the findings from representative users"
+     ],
+     "tag": "어휘",
+     "say": "based on은 '~에 근거한'. representative users는 '대표 사용자들'이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Designers can use this method ___ their work through subsequent revisions based on the findings from representative users.",
+     "options": [
+      "to improve",
+      "improve"
+     ],
+     "answer": 0,
+     "why": "'개선하기 위해'라는 목적의 to부정사."
+    },
+    {
+     "q": "Designers can use this method to improve their work through subsequent revisions ___ on the findings from representative users.",
+     "options": [
+      "based",
+      "are based"
+     ],
+     "answer": 0,
+     "why": "동사 can use가 있으니까 꾸미는 과거분사 based."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 디자이너는 자기 작품에 너무 가까워서 객관적으로 보기 어려워. 그래서 실제 사용자에게 써 보게 하는 사용성 테스트로 문제를 찾고 고쳐야 해.",
+  "정답은 5번, (C)-(B)-(A). (C) 끝의 질문에 (B)가 사용성 테스트로 답하고, (A)의 This technique이 그걸 받아.",
+  "헷갈렸던 오답은 3번, (B)-(C)-(A)야. effective라는 말이 이어져서 끌리지만, 답을 먼저 하고 나중에 질문하는 건 순서가 거꾸로야."
+ ]
+}

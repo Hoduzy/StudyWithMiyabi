@@ -1,0 +1,483 @@
+{
+ "key": "10-24",
+ "title": "시대와 계층에 갇힌 아리스토텔레스 철학의 한계",
+ "intro": [
+  "이번 지문은 아리스토텔레스 이야기야. 위대한 철학자지만, 오늘날 보면 낯설고 이상한 생각도 있대.",
+  "글의 제목 문제였어. 오답률이 높았으니까, 글쓴이가 아리스토텔레스를 칭찬하는지 비판하는지 잘 보자."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~4",
+   "say": "아리스토텔레스는 노예 제도를 정당화했고, 철학자가 가장 좋은 것을 누릴 만하다고 봤어. 좀 자기 잇속을 차리는 것 같지?"
+  },
+  {
+   "part": "전개",
+   "range": "5~7",
+   "say": "위대한 사상가도 자기 시대에 속해 있어. 그가 이해한 인간 번영과 옳음은 그리스 특권층의 시각이었어."
+  },
+  {
+   "part": "마무리",
+   "range": "8",
+   "say": "그래서 잘한 점도 많지만, 깊은 결함도 있어."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Consistent though he may be, some of Aristotle's ideas meet us today as strange.",
+   "steps": [
+    {
+     "hl": [
+      "Consistent though he may be"
+     ],
+     "tag": "구문",
+     "say": "보어 형용사가 앞으로 나온 양보절이야. Though he may be consistent와 같아. '비록 일관적일지라도'.",
+     "read": "Consistent though he may be"
+    },
+    {
+     "hl": [
+      "some of Aristotle's ideas"
+     ],
+     "tag": "S",
+     "say": "주어는 some of Aristotle's ideas. some of 뒤 명사에 수를 맞추니까 복수야."
+    },
+    {
+     "hl": [
+      "meet"
+     ],
+     "tag": "V",
+     "say": "그래서 동사는 meet, -s가 없어."
+    },
+    {
+     "hl": [
+      "us today as strange"
+     ],
+     "tag": "O",
+     "say": "오늘날 우리에게 낯설게 다가온대. 빈칸과 서술형이 걸린 첫 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "___ though he may be, some of Aristotle's ideas meet us today as strange.",
+     "options": [
+      "Consistent",
+      "Consistently"
+     ],
+     "answer": 0,
+     "why": "be의 보어가 앞으로 나온 거라 형용사."
+    },
+    {
+     "q": "Consistent though he may be, some of Aristotle's ideas ___ us today as strange.",
+     "options": [
+      "meet",
+      "meets"
+     ],
+     "answer": 0,
+     "why": "some of 뒤 ideas가 복수라서 meet."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence.",
+   "steps": [
+    {
+     "hl": [
+      "He"
+     ],
+     "tag": "S",
+     "say": "주어 He는 아리스토텔레스."
+    },
+    {
+     "hl": [
+      "had no difficulty"
+     ],
+     "tag": "V",
+     "say": "have difficulty -ing, '~하는 데 어려움이 있다'. no가 붙어서 '아무 어려움이 없었다'."
+    },
+    {
+     "hl": [
+      "justifying slavery"
+     ],
+     "tag": "O",
+     "say": "그래서 to justify가 아니라 justifying. 노예 제도를 정당화하는 데 거리낌이 없었대."
+    },
+    {
+     "hl": [
+      "philosophers enjoyed positions of high privilege and influence"
+     ],
+     "tag": "수식",
+     "say": "and 뒤 두 번째 절. 그 시대 철학자들은 높은 특권과 영향력을 누렸어. 문장 삽입에서 볼 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "He had no difficulty ___ slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence.",
+     "options": [
+      "justifying",
+      "to justify"
+     ],
+     "answer": 0,
+     "why": "have difficulty 뒤에는 -ing가 와."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life.",
+   "steps": [
+    {
+     "hl": [
+      "Because of their practice of contemplation"
+     ],
+     "tag": "수식",
+     "say": "Because of 뒤에는 명사구. contemplation은 '사색, 깊은 생각'."
+    },
+    {
+     "hl": [
+      "for the highest human good"
+     ],
+     "tag": "어휘",
+     "say": "the highest human good, 인간의 최고선. good이 여기선 '선'이라는 명사야."
+    },
+    {
+     "hl": [
+      "philosophers"
+     ],
+     "tag": "S",
+     "say": "주어는 philosophers."
+    },
+    {
+     "hl": [
+      "were considered worthy"
+     ],
+     "tag": "V",
+     "say": "consider A 형용사의 수동태, '~하다고 여겨졌다'. worthy to do는 '~할 자격이 있는'."
+    },
+    {
+     "hl": [
+      "to have all the best things in life"
+     ],
+     "tag": "핵심",
+     "say": "all the best things, 삶의 가장 좋은 것들 전부. 서술형 대비 문장이야. worth가 아니라 worthy to do인 걸 기억해.",
+     "read": "were considered worthy to have all the best things in life"
+    }
+   ],
+   "check": [
+    {
+     "q": "___ their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life.",
+     "options": [
+      "Because of",
+      "Because"
+     ],
+     "answer": 0,
+     "why": "뒤에 절이 아니라 명사구가 오니까 Because of."
+    },
+    {
+     "q": "Because of their practice of contemplation for the highest human good, philosophers were ___ worthy to have all the best things in life.",
+     "options": [
+      "considered",
+      "considering"
+     ],
+     "answer": 0,
+     "why": "철학자들이 그렇게 여겨'진' 거니까 수동태."
+    },
+    {
+     "q": "Because of their practice of contemplation for the highest human good, philosophers were considered ___ to have all the best things in life.",
+     "options": [
+      "worthy",
+      "worth"
+     ],
+     "answer": 0,
+     "why": "to부정사가 이어지는 건 worthy. worth는 뒤에 -ing가 와."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Somehow that assertion seems oddly self-serving.",
+   "steps": [
+    {
+     "hl": [
+      "Somehow"
+     ],
+     "tag": "수식",
+     "say": "Somehow, '왠지'."
+    },
+    {
+     "hl": [
+      "that assertion"
+     ],
+     "tag": "S",
+     "say": "that assertion은 앞의 주장, 철학자가 최고의 것을 누릴 만하다는 말이야."
+    },
+    {
+     "hl": [
+      "seems"
+     ],
+     "tag": "V",
+     "say": "seem 뒤에는 형용사 보어가 와."
+    },
+    {
+     "hl": [
+      "oddly self-serving"
+     ],
+     "tag": "C",
+     "say": "self-serving은 '자기 잇속만 차리는'. 형용사를 꾸미니까 부사 oddly야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Somehow that assertion seems ___ self-serving.",
+     "options": [
+      "oddly",
+      "odd"
+     ],
+     "answer": 0,
+     "why": "형용사 self-serving을 꾸미니까 부사 oddly."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
+   "steps": [
+    {
+     "hl": [
+      "It serves us"
+     ],
+     "tag": "S",
+     "say": "It은 가주어야. serve는 여기서 '~에게 도움이 되다'."
+    },
+    {
+     "hl": [
+      "to remember"
+     ],
+     "tag": "구문",
+     "say": "진주어는 to remember 이하. 기억하는 게 우리에게 도움이 된대."
+    },
+    {
+     "hl": [
+      "that every great thinker is of her own time"
+     ],
+     "tag": "O",
+     "say": "every 뒤 단수명사라 is. be of one's own time은 '자기 시대에 속하다'. her는 사상가 일반을 가리켜."
+    },
+    {
+     "hl": [
+      "speaks to a particular audience"
+     ],
+     "tag": "V",
+     "say": "is와 나란히 단수 speaks. 특정한 청중에게 말한다는 거야."
+    },
+    {
+     "hl": [
+      "Aristotle is no exception"
+     ],
+     "tag": "핵심",
+     "say": "아리스토텔레스도 예외가 아니야. 빈칸 추론의 근거가 되는 일반 원칙이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "___ serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
+     "options": [
+      "It",
+      "That"
+     ],
+     "answer": 0,
+     "why": "뒤의 to부정사를 받는 가주어는 It."
+    },
+    {
+     "q": "It serves us to remember that ___ great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
+     "options": [
+      "every",
+      "all"
+     ],
+     "answer": 0,
+     "why": "단수명사 thinker와 단수동사 is가 오니까 every."
+    },
+    {
+     "q": "It serves us to remember that every great thinker is of her own time and ___ to a particular audience, and certainly Aristotle is no exception.",
+     "options": [
+      "speaks",
+      "speak"
+     ],
+     "answer": 0,
+     "why": "주어 every great thinker에 맞춰 단수 speaks."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today.",
+   "steps": [
+    {
+     "hl": [
+      "Human flourishing"
+     ],
+     "tag": "S",
+     "say": "주어는 Human flourishing, 인간의 번영."
+    },
+    {
+     "hl": [
+      "as he understood it"
+     ],
+     "tag": "수식",
+     "say": "as는 '~대로의'. 그가 이해했던 대로의 인간 번영."
+    },
+    {
+     "hl": [
+      "probably would not be"
+     ],
+     "tag": "V",
+     "say": "동사는 would not be."
+    },
+    {
+     "hl": [
+      "nearly as inclusive"
+     ],
+     "tag": "C",
+     "say": "not nearly as 형용사 as, '~만큼 전혀 …하지 않은'. be의 보어라서 형용사 inclusive."
+    },
+    {
+     "hl": [
+      "as we would want it to be today"
+     ],
+     "tag": "핵심",
+     "say": "want 목적어 to do. 오늘날 우리가 바라는 만큼 포용적이지 않다는 거야. 서술형 대비 문장이야.",
+     "read": "as we would want it to be today"
+    }
+   ],
+   "check": [
+    {
+     "q": "Human flourishing as he understood it probably would not be nearly as ___ as we would want it to be today.",
+     "options": [
+      "inclusive",
+      "inclusively"
+     ],
+     "answer": 0,
+     "why": "be의 보어 자리라서 형용사."
+    },
+    {
+     "q": "Human flourishing as he understood it probably would not be nearly as inclusive as we would want it ___ today.",
+     "options": [
+      "to be",
+      "being"
+     ],
+     "answer": 0,
+     "why": "want 목적어 뒤에는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
+   "steps": [
+    {
+     "hl": [
+      "How he understood right and good"
+     ],
+     "tag": "S",
+     "say": "주어는 How절, '그가 옳음과 선을 어떻게 이해했는가'. 뒤가 완전한 절이라 What이 아니라 How야."
+    },
+    {
+     "hl": [
+      "is best taken to be"
+     ],
+     "tag": "V",
+     "say": "take A to be B, 'A를 B로 여기다'의 수동태. 절 주어는 단수라 is."
+    },
+    {
+     "hl": [
+      "an indicator"
+     ],
+     "tag": "C",
+     "say": "보어는 an indicator, '지표'."
+    },
+    {
+     "hl": [
+      "how the privileged elite of ancient Greek society tended to understand"
+     ],
+     "tag": "핵심",
+     "say": "of 뒤 간접의문문. 고대 그리스 특권층이 어떻게 이해했는지를 보여 준다는 거야. tend to 뒤에 원형. 서술형 대비 문장이야.",
+     "read": "the privileged elite of ancient Greek society"
+    }
+   ],
+   "check": [
+    {
+     "q": "___ he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
+     "options": [
+      "How",
+      "What"
+     ],
+     "answer": 0,
+     "why": "understood의 목적어 right and good이 있어서 완전한 절이야. 그래서 How."
+    },
+    {
+     "q": "How he understood right and good is best ___ to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
+     "options": [
+      "taken",
+      "taking"
+     ],
+     "answer": 0,
+     "why": "그렇게 여겨'지는' 거니까 수동태 taken."
+    },
+    {
+     "q": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended ___ right and good.",
+     "options": [
+      "to understand",
+      "understanding"
+     ],
+     "answer": 0,
+     "why": "tend 뒤에는 to부정사."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "As a result, for all it does well, it is also deeply flawed.",
+   "steps": [
+    {
+     "hl": [
+      "As a result"
+     ],
+     "tag": "수식",
+     "say": "As a result, '그 결과'."
+    },
+    {
+     "hl": [
+      "for all it does well"
+     ],
+     "tag": "구문",
+     "say": "for all은 '~에도 불구하고'. all 뒤에 that이 생략됐어. '잘하는 모든 것에도 불구하고'."
+    },
+    {
+     "hl": [
+      "it is also deeply flawed"
+     ],
+     "tag": "핵심",
+     "say": "주어 it은 그의 철학. flawed는 '결함이 있는'. 주제문이자 빈칸 근거야. 제목의 Trapped, 갇혔다는 말과 연결돼.",
+     "read": "it is also deeply flawed"
+    }
+   ],
+   "check": [
+    {
+     "q": "As a result, for all ___ it does well, it is also deeply flawed.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "all이 선행사니까 that. what은 선행사를 품고 있어서 all과 같이 못 써."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 아리스토텔레스의 사상 중엔 노예 제도 정당화처럼 오늘날 낯선 것도 있어. 위대한 사상가도 자기 시대와 계층의 시각에 갇혀 있었기 때문이야.",
+  "정답은 1번, Aristotle's Ethics Trapped in His Time and Class. strange, self-serving, flawed 같은 부정적인 단어들이 근거야.",
+  "헷갈렸던 오답은 2번, 사회적 약자를 위한 최고선이야. highest good이라는 말이 나와서 끌리지만, 실제로는 특권층을 위한 생각이라 반대야."
+ ]
+}

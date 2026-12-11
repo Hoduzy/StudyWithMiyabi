@@ -1,0 +1,496 @@
+{
+ "key": "10-39",
+ "title": "역사 기록의 편향을 넘어서: 사료를 결을 거슬러 읽기",
+ "intro": [
+  "이번 지문은 평범한 사람들의 역사를 연구하는 사회사학자 이야기야. 기록이 거의 없어서 아주 창의적으로 읽어야 한대.",
+  "문장 삽입 3점 문제였어. 주어진 문장의 such sources가 무엇을 가리키는지 찾는 게 핵심이야."
+ ],
+ "flow": [
+  {
+   "part": "도입",
+   "range": "1~2",
+   "say": "사회사학자도 여러 1차 자료를 써. 그런데 엘리트보다 평범한 사람들을 중요하게 봐."
+  },
+  {
+   "part": "반전",
+   "range": "3~4",
+   "say": "하지만 평범한 사람들은 교육을 못 받아서 기록을 거의 남기지 못했고, 남긴 것도 잘 보존되지 않았어."
+  },
+  {
+   "part": "전개",
+   "range": "5~6",
+   "say": "이런 편향 때문에 창의적이어야 해. 그래서 엘리트가 만든 문서도 분석해."
+  },
+  {
+   "part": "결말",
+   "range": "7~8",
+   "say": "그 문서를 그대로 믿지 않고 거꾸로 읽어. 침묵이나 소문 속에서 노예들의 태도와 행동의 단서를 찾는 거야."
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0,
+   "en": "Like all historians, social historians draw from a variety of primary sources.",
+   "steps": [
+    {
+     "hl": [
+      "Like all historians"
+     ],
+     "tag": "수식",
+     "say": "Like는 '~처럼'이라는 전치사야. likely와 헷갈리지 마."
+    },
+    {
+     "hl": [
+      "social historians"
+     ],
+     "tag": "S",
+     "say": "주어는 social historians, 사회사학자들."
+    },
+    {
+     "hl": [
+      "draw from"
+     ],
+     "tag": "V",
+     "say": "draw from은 '~에서 끌어오다'. 능동이야."
+    },
+    {
+     "hl": [
+      "a variety of primary sources"
+     ],
+     "tag": "O",
+     "say": "a variety of는 '다양한'. primary sources는 1차 자료, 그 시대에 직접 만들어진 기록이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "___ all historians, social historians draw from a variety of primary sources.",
+     "options": [
+      "Like",
+      "Likely"
+     ],
+     "answer": 0,
+     "why": "'~처럼'은 전치사 Like."
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "en": "Social history often emphasizes ordinary people rather than elites.",
+   "steps": [
+    {
+     "hl": [
+      "Social history"
+     ],
+     "tag": "S",
+     "say": "주어는 Social history, 사회사."
+    },
+    {
+     "hl": [
+      "often emphasizes"
+     ],
+     "tag": "V",
+     "say": "동사는 emphasizes, '강조하다'."
+    },
+    {
+     "hl": [
+      "ordinary people rather than elites"
+     ],
+     "tag": "O",
+     "say": "A rather than B, 'B보다는 A'. 엘리트보다 평범한 사람들을 봐."
+    }
+   ],
+   "check": [
+    {
+     "q": "Social history often emphasizes ordinary people ___ elites.",
+     "options": [
+      "rather than",
+      "rather"
+     ],
+     "answer": 0,
+     "why": "'B보다는 A'는 A rather than B."
+    }
+   ]
+  },
+  {
+   "s": 2,
+   "en": "Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation.",
+   "steps": [
+    {
+     "hl": [
+      "Yet, in most places and times"
+     ],
+     "tag": "수식",
+     "say": "Yet은 '하지만'. 대부분의 장소와 시대에서."
+    },
+    {
+     "hl": [
+      "non-elites"
+     ],
+     "tag": "S",
+     "say": "주어는 non-elites, 엘리트가 아닌 사람들."
+    },
+    {
+     "hl": [
+      "lacked access to education"
+     ],
+     "tag": "V",
+     "say": "lack은 '~이 부족하다'라는 타동사라 in 없이 목적어를 받아. 교육받을 기회가 없었어."
+    },
+    {
+     "hl": [
+      "did not produce substantial amounts of documentation"
+     ],
+     "tag": "핵심",
+     "say": "documentation은 셀 수 없어서 amounts of. 기록을 많이 남기지 못했대. 문장 삽입에서 볼 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Yet, in most places and times, non-elites ___ access to education and, thus, did not produce substantial amounts of documentation.",
+     "options": [
+      "lacked",
+      "lacked in"
+     ],
+     "answer": 0,
+     "why": "타동사 lack은 전치사 없이 목적어를 받아."
+    },
+    {
+     "q": "Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial ___ of documentation.",
+     "options": [
+      "amounts",
+      "numbers"
+     ],
+     "answer": 0,
+     "why": "documentation은 셀 수 없어서 amounts."
+    }
+   ]
+  },
+  {
+   "s": 3,
+   "en": "Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers.",
+   "steps": [
+    {
+     "hl": [
+      "Even when they did produce documentation"
+     ],
+     "tag": "구문",
+     "say": "did produce에서 did는 강조야. '정말 기록을 남겼을 때조차'."
+    },
+    {
+     "hl": [
+      "these materials"
+     ],
+     "tag": "S",
+     "say": "주어는 these materials, 그 자료들."
+    },
+    {
+     "hl": [
+      "rarely ended up in archives"
+     ],
+     "tag": "V",
+     "say": "rarely는 '거의 ~ 않다'. 일반동사 앞에 와. archives는 기록 보관소."
+    },
+    {
+     "hl": [
+      "where they could be preserved and made available to researchers"
+     ],
+     "tag": "핵심",
+     "say": "where 뒤는 완전한 절. 보존되고, 이용 가능하게 '만들어지는' 거라 be preserved and made. 서술형과 문장 삽입 대비 문장이야.",
+     "read": "where they could be preserved and made available to researchers"
+    }
+   ],
+   "check": [
+    {
+     "q": "Even ___ did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers.",
+     "options": [
+      "when they",
+      "they"
+     ],
+     "answer": 0,
+     "why": "주절이 따로 있으니까 앞 절에는 접속사 when이 필요해."
+    },
+    {
+     "q": "Even when they did produce documentation, these materials rarely ended up in archives ___ they could be preserved and made available to researchers.",
+     "options": [
+      "where",
+      "which"
+     ],
+     "answer": 0,
+     "why": "뒤가 완전한 절이니까 관계부사 where."
+    },
+    {
+     "q": "Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and ___ available to researchers.",
+     "options": [
+      "made",
+      "make"
+     ],
+     "answer": 0,
+     "why": "be preserved와 나란히, 이용 가능하게 '만들어지는' 거라 made."
+    }
+   ]
+  },
+  {
+   "s": 4,
+   "en": "Because of such biases in the historical record, social historians have to be very creative in their work.",
+   "steps": [
+    {
+     "hl": [
+      "Because of such biases in the historical record"
+     ],
+     "tag": "수식",
+     "say": "Because of 뒤에는 명사구. such biases는 앞의 기록 부족과 보존 문제를 가리켜."
+    },
+    {
+     "hl": [
+      "social historians"
+     ],
+     "tag": "S",
+     "say": "주어는 social historians."
+    },
+    {
+     "hl": [
+      "have to be"
+     ],
+     "tag": "V",
+     "say": "have to는 '~해야 한다'."
+    },
+    {
+     "hl": [
+      "very creative in their work"
+     ],
+     "tag": "C",
+     "say": "be의 보어라 형용사 creative. 아주 창의적이어야 해. 빈칸 근거 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "___ such biases in the historical record, social historians have to be very creative in their work.",
+     "options": [
+      "Because of",
+      "Because"
+     ],
+     "answer": 0,
+     "why": "뒤에 명사구가 오니까 Because of."
+    },
+    {
+     "q": "Because of ___ biases in the historical record, social historians have to be very creative in their work.",
+     "options": [
+      "such",
+      "so"
+     ],
+     "answer": 0,
+     "why": "명사 앞에서 '그런'은 such."
+    },
+    {
+     "q": "Because of such biases in the historical record, social historians have to be very ___ in their work.",
+     "options": [
+      "creative",
+      "creatively"
+     ],
+     "answer": 0,
+     "why": "be의 보어라서 형용사."
+    }
+   ]
+  },
+  {
+   "s": 5,
+   "en": "Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites.",
+   "steps": [
+    {
+     "hl": [
+      "Like other historians"
+     ],
+     "tag": "수식",
+     "say": "other 뒤에는 복수명사. 다른 역사가들처럼."
+    },
+    {
+     "hl": [
+      "social historians"
+     ],
+     "tag": "S",
+     "say": "주어는 social historians."
+    },
+    {
+     "hl": [
+      "analyze"
+     ],
+     "tag": "V",
+     "say": "동사는 analyze."
+    },
+    {
+     "hl": [
+      "textual sources"
+     ],
+     "tag": "O",
+     "say": "목적어는 textual sources, 글로 된 자료들."
+    },
+    {
+     "hl": [
+      "produced by government officials, employers, and other elites"
+     ],
+     "tag": "핵심",
+     "say": "produced는 '만들어진'. 엘리트가 만든 자료야. 바로 이게 주어진 문장의 such sources가 가리키는 것! 서술형 대비 문장이야."
+    }
+   ],
+   "check": [
+    {
+     "q": "Like ___ historians, social historians analyze textual sources produced by government officials, employers, and other elites.",
+     "options": [
+      "other",
+      "another"
+     ],
+     "answer": 0,
+     "why": "복수 historians 앞에는 other."
+    },
+    {
+     "q": "Like other historians, social historians analyze textual sources ___ by government officials, employers, and other elites.",
+     "options": [
+      "produced",
+      "are produced"
+     ],
+     "answer": 0,
+     "why": "동사 analyze가 있으니까 꾸미는 과거분사 produced."
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "en": "Yet rather than simply take such sources at face value, they read them \"against the grain\".",
+   "steps": [
+    {
+     "hl": [
+      "Yet rather than simply take such sources at face value"
+     ],
+     "tag": "구문",
+     "say": "rather than 뒤에 동사원형 take. take ~ at face value는 '~을 겉보기 그대로 받아들이다'. such sources는 앞의 엘리트 자료야."
+    },
+    {
+     "hl": [
+      "they"
+     ],
+     "tag": "S",
+     "say": "주어 they는 사회사학자들."
+    },
+    {
+     "hl": [
+      "read"
+     ],
+     "tag": "V",
+     "say": "동사는 read."
+    },
+    {
+     "hl": [
+      "them \"against the grain\""
+     ],
+     "tag": "핵심",
+     "say": "against the grain은 '결을 거슬러', 보통과 다르게. 이 문장이 문장 삽입의 주어진 문장이야. 6번 뒤, 8번 앞에 들어가.",
+     "read": "they read them \"against the grain\""
+    }
+   ],
+   "check": [
+    {
+     "q": "Yet rather than simply ___ such sources at face value, they read them \"against the grain\".",
+     "options": [
+      "take",
+      "to take"
+     ],
+     "answer": 0,
+     "why": "rather than이 절 앞에 오면 뒤에 동사원형이 와."
+    },
+    {
+     "q": "Yet rather than simply take ___ sources at face value, they read them \"against the grain\".",
+     "options": [
+      "such",
+      "so"
+     ],
+     "answer": 0,
+     "why": "명사 앞에서 '그런'은 such."
+    },
+    {
+     "q": "Yet rather than simply take such sources at face value, ___ read them \"against the grain\".",
+     "options": [
+      "they",
+      "which"
+     ],
+     "answer": 0,
+     "why": "새 절의 주어니까 대명사 they."
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "en": "So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples' attitudes and actions.",
+   "steps": [
+    {
+     "hl": [
+      "So, for example"
+     ],
+     "tag": "수식",
+     "say": "So, for example. 거꾸로 읽는 방법의 예시야."
+    },
+    {
+     "hl": [
+      "a social historian will read legal documents"
+     ],
+     "tag": "S",
+     "say": "주어 a social historian, 동사 will read. 법률 문서를 읽어."
+    },
+    {
+     "hl": [
+      "not only for the \"facts\" provided by slaveowners"
+     ],
+     "tag": "수식",
+     "say": "not only A; also B 구조. provided는 노예 소유주가 '제공한'. 첫째, 겉으로 드러난 사실을 위해."
+    },
+    {
+     "hl": [
+      "she will also examine the silences, interruptions, rumors, and other details"
+     ],
+     "tag": "V",
+     "say": "둘째, 침묵, 끊긴 부분, 소문 같은 세부까지 살펴봐."
+    },
+    {
+     "hl": [
+      "that offer hints about the enslaved peoples' attitudes and actions"
+     ],
+     "tag": "핵심",
+     "say": "that절이 details를 꾸며. enslaved는 '노예가 된'. peoples는 복수라 소유격은 아포스트로피만 붙여."
+    }
+   ],
+   "check": [
+    {
+     "q": "So, for example, a social historian will read legal documents not only for the \"facts\" ___ by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples' attitudes and actions.",
+     "options": [
+      "provided",
+      "are provided"
+     ],
+     "answer": 0,
+     "why": "동사 will read가 있으니까 꾸미는 과거분사."
+    },
+    {
+     "q": "So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details ___ hints about the enslaved peoples' attitudes and actions.",
+     "options": [
+      "that offer",
+      "offer"
+     ],
+     "answer": 0,
+     "why": "details를 꾸미려면 관계대명사 that이 필요해."
+    },
+    {
+     "q": "So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the ___ peoples' attitudes and actions.",
+     "options": [
+      "enslaved",
+      "enslaving"
+     ],
+     "answer": 0,
+     "why": "사람들이 노예가 '된' 거라 과거분사."
+    }
+   ]
+  }
+ ],
+ "outro": [
+  "정리하자. 평범한 사람들은 기록을 거의 남기지 못했어. 그래서 사회사학자는 엘리트가 만든 자료를 그대로 믿지 않고, 그 속의 침묵과 소문에서 단서를 찾아.",
+  "정답은 5번. 6번 문장에서 엘리트가 만든 자료가 처음 나오니까, such sources가 들어갈 자리는 그 뒤야. 8번이 그 구체적인 예시고.",
+  "헷갈렸던 오답은 4번이야. creative 다음에 거꾸로 읽기가 이어질 것 같지만, such sources가 가리킬 자료가 아직 안 나왔어."
+ ]
+}
