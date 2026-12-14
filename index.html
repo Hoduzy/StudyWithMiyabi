@@ -569,7 +569,17 @@ mark.whl{background:color-mix(in srgb,var(--green) 22%,transparent);color:inheri
 .wfr .wg{font-weight:800}
 .wfl{display:block;font-size:12.5px;font-weight:700;color:var(--teal);line-height:1.4;margin-bottom:4px}
 .wz{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;vertical-align:middle;min-width:min(150px,100%);max-width:100%;min-height:44px;padding:3px 4px 5px;margin:2px 3px;border-bottom:2.5px solid var(--teal);border-radius:6px 6px 0 0;cursor:pointer;transition:background .2s,box-shadow .2s;line-height:1.25}
-.wz.sel{background:color-mix(in srgb,var(--teal) 15%,var(--paper));box-shadow:inset 0 0 0 1.6px var(--teal)}
+.wz.sel{background-color:color-mix(in srgb,var(--teal) 15%,var(--paper));box-shadow:inset 0 0 0 1.6px var(--teal)}
+.wz{align-content:flex-start;align-items:flex-start;box-sizing:border-box}
+.wz.multi{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--rh) - 1.5px),color-mix(in srgb,var(--teal) 28%,transparent) calc(var(--rh) - 1.5px),color-mix(in srgb,var(--teal) 28%,transparent) var(--rh));background-position:0 3px;background-repeat:no-repeat;background-size:100% calc(100% - 8px)}
+.wmeas{position:fixed;left:-10000px;top:0;visibility:hidden;pointer-events:none;border-color:transparent}
+.wmeas .wml{display:block}
+.wz .w{position:relative}
+.wz{position:relative}.wz.empty .wpun{position:absolute;right:6px;bottom:4px}
+.wwant{position:absolute;left:50%;top:calc(100% + 4px);transform:translateX(-50%);font-size:11.5px;font-weight:800;color:var(--bad);white-space:nowrap;line-height:1;pointer-events:none}
+.wfr.marked .wz{row-gap:22px;padding-bottom:20px}
+.wfix{margin-top:8px;font-size:15px;font-weight:700;line-height:1.55}.wfix b{color:var(--bad);margin-right:8px;font-size:13px}
+.wretry small{display:block;margin-top:4px;color:var(--mute);font-weight:700;font-size:13px}
 .wz.empty::after{content:attr(data-n);color:var(--mute);font-size:13px;font-weight:700;padding:0 6px}
 .wz .w{font-size:15.5px;min-height:36px;padding:6px 10px;border-color:var(--teal);box-shadow:0 2px 0 var(--teal)}
 .wz .ph{min-height:36px;width:28px}
@@ -593,7 +603,7 @@ mark.whl{background:color-mix(in srgb,var(--green) 22%,transparent);color:inheri
 .wretry p{margin:0;font-weight:700;color:var(--bad);line-height:1.5}
 .wretry .lafter{margin-top:10px}
 .wsent{margin-top:8px;font-family:"Times New Roman",Georgia,"Noto Serif",serif;font-size:clamp(16.5px,2.2vw,18px);line-height:1.7;background:var(--paper);border-radius:8px;padding:8px 12px;overflow-wrap:break-word}
-.wsent b{font-weight:400;background:color-mix(in srgb,var(--green) 16%,transparent);border-radius:3px;padding:0 2px}
+.wsent .wdif{font-weight:800;text-decoration:underline 2px;text-decoration-color:var(--bad);text-underline-offset:3px}
 .wbasis{margin-top:8px;font-size:13.5px;color:var(--mute);font-weight:700}
 .wbasis i{font-style:normal;display:inline-block;width:1.1em;height:.8em;border-radius:3px;background:color-mix(in srgb,var(--green) 22%,transparent);margin-right:4px;vertical-align:-.05em}
 .wnext{margin-top:14px}
@@ -2051,7 +2061,8 @@ function wPassage(src, hl){
   }
   return out;
 }
-// 정답 빈칸을 <보기> 어구로 나누기 (채점 표시용)
+/* wcmp:start — 칩 단위 위치 비교 (재도전 판정·오답 노트·다시 보기 공통) */
+// 정답 빈칸을 <보기> 어구(칩)로 나누기. 같은 글자 칩은 같은 칩으로 본다.
 function wSegment(blanks, bank){
   const left = {}; bank.forEach(b=>{ const k=wn(b); left[k]=(left[k]||0)+1; });
   const keys = Object.keys(left).sort((a,b)=>b.split(' ').length-a.split(' ').length);
@@ -2060,13 +2071,42 @@ function wSegment(blanks, bank){
   const out = []; for (const b of blanks){ const r = seg(wn(b).split(' ').filter(Boolean)); if (!r) return null; out.push(r); }
   return out;
 }
-function wLcsKeep(a, b){
-  const n=a.length, m=b.length, L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
-  for (let i=n-1;i>=0;i--) for (let j=m-1;j>=0;j--) L[i][j] = a[i]===b[j] ? L[i+1][j+1]+1 : Math.max(L[i+1][j], L[i][j+1]);
-  const keep = new Set(); let i=0, j=0;
-  while (i<n && j<m){ if (a[i]===b[j]){ keep.add(i); i++; j++; } else if (L[i+1][j]>=L[i][j+1]) i++; else j++; }
-  return keep;
+// 영어 낱말 뒤 조사: 모음으로 끝나는 소리면 b(는/와), 아니면 a(은/과)
+function wJosa(w, a, b){ const s = String(w).toLowerCase().replace(/[^a-z]+$/,''); return /([aiouwy]|ee|re)$/.test(s) ? b : a; }
+// mine: 빈칸별 칩 글자 배열. 모든 빈칸을 이어 붙인 칩 목록을 정답 칩 목록과 위치별로 1:1 비교한다.
+// (같은 자리라도 다른 빈칸에 들어가 있으면 다른 위치로 본다.)
+function wCompare(mine, answers, bank){
+  const disp = {}; bank.forEach(t=>{ disp[wn(t)] = t; });
+  const U = []; mine.forEach((arr,b)=>arr.forEach(t=>U.push({t:wn(t), d:t, b})));
+  let best = null;
+  answers.forEach((ans, ai)=>{ const seg = wSegment(ans, bank); if (!seg) return;
+    const E = []; seg.forEach((arr,b)=>arr.forEach(t=>E.push({t, d:disp[t]||t, b})));
+    const same = E.map((e,i)=>!!U[i] && U[i].t===e.t && U[i].b===e.b), hit = same.filter(Boolean).length;
+    if (!best || hit > best.hit) best = {ai, E, same, hit}; });
+  if (!best) return {ok:false, ai:0, exp:[], mine:U, bad:U.map((_,i)=>i), want:{}, miss:[], note:''};
+  const {E, same} = best;
+  const bad = U.map((_,i)=>i).filter(i=>!same[i]);         // 내 칩 중 위치가 다른 것
+  const miss = E.map((_,i)=>i).filter(i=>!same[i]);        // 모범 답안 칩 중 내가 못 맞힌 자리
+  const ok = !bad.length && U.length===E.length;
+  const want = {}; bad.forEach(i=>{ const e = E[i]; want[i] = !e ? '빼기' : e.t===U[i].t ? `빈칸 ${e.b+1}` : e.d; });
+  return {ok, ai:best.ai, exp:E, mine:U, bad, want, miss, note: ok ? '' : wNote(U, E, bad)};
 }
+function wNote(U, E, bad){
+  const Q = s => `'${s}'`;
+  if (bad.length===2 && U.length===E.length){ const [i,j] = bad;
+    if (U[i].t===E[j].t && U[j].t===E[i].t) return `${Q(U[i].d)}${wJosa(U[i].d,'과','와')} ${Q(U[j].d)}의 자리가 바뀌었어.`; }
+  if (bad.length && U.length===E.length){
+    for (const i of bad){ const X = U[i], R = U.filter((_,k)=>k!==i);
+      for (let j=0;j<E.length;j++){ const C = R.slice(0,j).concat([X], R.slice(j));
+        if (C.every((c,k)=>c.t===E[k].t && (k===j || c.b===E[k].b))){
+          const nx = E[j+1], pv = E[j-1], tl = wJosa(X.d,'은','는');
+          if (nx && nx.b===E[j].b) return `${Q(X.d)}${tl} ${Q(nx.d)} 앞에 와야 해.`;
+          if (pv && pv.b===E[j].b) return `${Q(X.d)}${tl} ${Q(pv.d)} 뒤에 와야 해.`;
+          return `${Q(X.d)}${tl} 빈칸 ${E[j].b+1}에 와야 해.`; } } } }
+  const lack = E.length - U.length;
+  return [bad.length ? `빨간 칩 ${bad.length}개의 위치가 달라.` : '', lack>0 ? `빠진 칩이 ${lack}개 있어.` : ''].filter(Boolean).join(' ');
+}
+/* wcmp:end */
 
 /* 시작 */
 async function startWriting(p, from, opt={}){
@@ -2109,12 +2149,12 @@ function wRender(review){
   const it = W.items[W.i], q = it.q, N = W.items.length, r = W.res[q.id];
   W.review = !!review;
   const bank = q.bank.map((t,id)=>({id, t}));
-  W.cur = {q, bank, order:shuffleArr(bank.map(b=>b.id)), fill:(q.frame.slice(1)).map(()=>[]), sel:0, tries:0, hint:false, wait:false, done:false, bad:new Set()};
+  W.cur = {q, bank, order:shuffleArr(bank.map(b=>b.id)), fill:(q.frame.slice(1)).map(()=>[]), sel:0, tries:0, hint:false, wait:false, done:false, bad:new Set(), want:{}, size:null, cmp:null};
   if (review && r && r.fill){ // 내가 낸 답을 칩으로 되살리기
     const used = new Set();
     W.cur.fill = r.fill.map(arr=>arr.map(t=>{ const b = bank.find(x=>!used.has(x.id) && wn(x.t)===wn(t)); if (b){ used.add(b.id); return b.id; } return null; }).filter(x=>x!=null));
     W.cur.done = true; W.cur.hint = !!r.hint; W.cur.ok = !!r.ok; W.cur.tries = r.tries||0;
-    if (!r.ok) W.cur.bad = wBadSet(W.cur);
+    const cmp = wCompare(r.fill, q.answers, q.bank); W.cur.cmp = cmp; if (!r.ok) wApply(W.cur, cmp);
   }
   $('wrSec').textContent = 'WRITING';
   $('wrKind').textContent = WTYPE[q.type] + (W.mode==='wrong' ? ` · ${DATA[it.p].m} ${DATA[it.p].n}번` : '');
@@ -2136,14 +2176,38 @@ function wRender(review){
   $('wFold').onclick = ()=>{ const c = $('wPas').classList.toggle('fold'); $('wFold').textContent = c ? '지문 펼치기 ▾' : '지문 접기 ▴'; };
   $('wGrade').onclick = wGrade;
   $('wHint').onclick = wHint;
-  $('wClear').onclick = ()=>{ if (W.cur.done || W.cur.wait) return; const b = wRects(); W.cur.fill = W.cur.fill.map(()=>[]); W.cur.sel = 0; W.cur.bad.clear(); $('wMsg').textContent=''; wDraw(b); };
+  $('wClear').onclick = ()=>{ if (W.cur.done || W.cur.wait) return; const b = wRects(); W.cur.fill = W.cur.fill.map(()=>[]); W.cur.sel = 0; W.cur.bad.clear(); W.cur.want = {}; $('wMsg').textContent=''; wDraw(b); };
   $('wNext').onclick = ()=>{ if (W.review){ wShowResult(); return; } wNext(); };
   if (review){ $('wNext').textContent = '결과로 돌아가기 →'; }
-  wDraw();
+  wDraw(); wMeasure();
+  if (document.fonts && document.fonts.ready){ const cq = W.cur; document.fonts.ready.then(()=>{ if (W && W.cur===cq) wMeasure(); }); }
   if (review && r){ $('wBtns').hidden = true; if (r.hint) wShowHint(); wMark(r.ok); wShowRes(r.ok, r); }
   if (!review) window.scrollTo(0,0);
 }
-function wChip(id, cls, cap){ const t = W.cur.bank[id].t; return `<span class="w ${cls||''}" data-id="${id}">${esc(cap ? wCap(t) : t)}</span>`; }
+function wChip(id, cls, cap, inZone){ const t = W.cur.bank[id].t, wt = inZone && W.cur.want && W.cur.want[id];
+  return `<span class="w ${cls||''}" data-id="${id}">${esc(cap ? wCap(t) : t)}${wt?`<small class="wwant">→ ${esc(wt)}</small>`:''}</span>`; }
+// 빈칸 크기: 모범 답안 칩을 화면 밖 측정 영역에 같은 모양으로 그려서 잰다
+function wZoneStyle(k){ const z = W.cur.size && W.cur.size[k]; if (!z) return '';
+  return z.rows>1 ? ` style="width:calc(100% - 6px);min-height:${z.h}px;--rh:${z.rh}px"` : ` style="min-width:${z.w}px;min-height:${z.h}px"`; }
+function wMeasure(){
+  if (!W || !W.cur || !$('wFr')) return;
+  const c = W.cur, q = c.q, fr = $('wFr');
+  const seg = wSegment(q.answers[0], q.bank) || q.answers[0].map(a=>[wn(a)]);
+  const disp = {}; q.bank.forEach(t=>{ disp[wn(t)] = t; });
+  const m = document.createElement('div'); m.className = 'wfr wmeas'; m.setAttribute('aria-hidden','true');
+  m.style.width = fr.getBoundingClientRect().width+'px';
+  m.innerHTML = seg.map((arr,k)=>{ const pun = (q.frame[k+1].match(/^[,.;:!?]+/)||[''])[0];
+    return `<div class="wml"><span class="wz">${arr.map((t,j)=>{ const d = disp[t]||t; return `<span class="w">${esc(k===0 && !q.frame[0] && j===0 ? wCap(d) : d)}</span>`; }).join('')}${pun?`<b class="wpun">${esc(pun)}</b>`:''}</span></div>`; }).join('');
+  document.body.appendChild(m);
+  c.size = [...m.querySelectorAll('.wz')].map(z=>{
+    const r = z.getBoundingClientRect(), tops = [...new Set([...z.querySelectorAll('.w')].map(x=>Math.round(x.getBoundingClientRect().top)))].sort((a,b)=>a-b);
+    return {w:Math.ceil(r.width)+16, h:Math.ceil(r.height), rows:tops.length, rh: tops.length>1 ? tops[1]-tops[0] : 0}; });
+  m.remove();
+  wDraw();
+}
+let wRT = 0;
+const wOnResize = ()=>{ clearTimeout(wRT); wRT = setTimeout(()=>{ if (view==='wr' && W && W.cur && $('wFr')) wMeasure(); }, 120); };
+addEventListener('resize', wOnResize); addEventListener('orientationchange', wOnResize);
 function wDraw(before){
   const c = W.cur, q = c.q, used = new Set(c.fill.flat());
   let line = '';
@@ -2152,10 +2216,12 @@ function wDraw(before){
     if (rest) line += `<b class="wg">${esc(rest)}</b>`;
     if (k < q.frame.length-1){
       const ids = c.fill[k], capFirst = k===0 && !q.frame[0], pun = (q.frame[k+1].match(/^[,.;:!?]+/)||[''])[0];
-      line += `<span class="wz ${ids.length?'':'empty'} ${c.sel===k && !c.done?'sel':''}" data-b="${k}" data-n="빈칸 ${k+1}" role="button" aria-label="빈칸 ${k+1}">${ids.map((id,j)=>wChip(id, c.bad.has(id)?'bad':(c.done&&c.ok?'good':''), capFirst && j===0)).join('')}${pun?`<b class="wpun">${esc(pun)}</b>`:''}</span>`;
+      const sz = c.size && c.size[k];
+      line += `<span class="wz ${ids.length?'':'empty'} ${c.sel===k && !c.done?'sel':''} ${sz && sz.rows>1?'multi':''}" data-b="${k}" data-n="빈칸 ${k+1}" role="button" aria-label="빈칸 ${k+1}"${wZoneStyle(k)}>${ids.map((id,j)=>wChip(id, c.bad.has(id)?'bad':(c.done&&c.ok?'good':''), capFirst && j===0, true)).join('')}${pun?`<b class="wpun">${esc(pun)}</b>`:''}</span>`;
     }
   });
   $('wLine').innerHTML = line;
+  $('wFr').classList.toggle('marked', Object.keys(c.want||{}).length>0);
   $('wBk').innerHTML = c.order.map(id=>`<span class="slot">${wChip(id, used.has(id)?'gone':'')}</span>`).join('');
   const left = c.bank.length - used.size;
   $('wLeft').textContent = left ? `남은 어구 ${left}개` : '모두 사용 ✓'; $('wLeft').classList.toggle('done', !left);
@@ -2175,9 +2241,9 @@ const wLocked = () => !W || !W.cur || W.cur.done || W.cur.wait || view!=='wr';
 function wPlace(id, b, at){
   const c = W.cur; c.fill = c.fill.map(arr=>arr.filter(x=>x!==id));
   const arr = c.fill[b]; if (at==null || at>arr.length) arr.push(id); else arr.splice(at, 0, id);
-  c.bad.delete(id);
+  c.bad.delete(id); c.want = {};
 }
-function wRemove(id){ const c = W.cur; c.fill = c.fill.map(arr=>arr.filter(x=>x!==id)); c.bad.delete(id); }
+function wRemove(id){ const c = W.cur; c.fill = c.fill.map(arr=>arr.filter(x=>x!==id)); c.bad.delete(id); c.want = {}; }
 
 // 누르기·끌기
 let WD = null;
@@ -2234,28 +2300,21 @@ function wHint(){
   if (!W.cur.hint){ W.cur.hint = true; S.stats.hints = (S.stats.hints||0)+1; save(); say('writing_hint',{},true); }
   wShowHint();
 }
-// 틀린 칩: 가장 가까운 정답과 비교해 순서가 어긋난 칩
-function wBadSet(c){
-  let best = null;
-  c.q.answers.forEach(ans=>{ const seg = wSegment(ans, c.q.bank); if (!seg) return; const bad = new Set();
-    c.fill.forEach((arr,k)=>{ const keep = wLcsKeep(arr.map(id=>wn(c.bank[id].t)), seg[k]||[]); arr.forEach((id,j)=>{ if (!keep.has(j)) bad.add(id); }); });
-    if (!best || bad.size < best.size) best = bad; });
-  return best && best.size ? best : new Set(c.fill.flat());
-}
+// 비교 결과를 칩에 표시: 빨간 테두리 + 아래에 와야 할 칩
+function wApply(c, cmp){ const ids = c.fill.flat(); c.cmp = cmp; c.bad = new Set(cmp.bad.map(i=>ids[i]).filter(x=>x!=null)); c.want = {}; cmp.bad.forEach(i=>{ if (ids[i]!=null) c.want[ids[i]] = cmp.want[i]; }); }
 function wTexts(){ return W.cur.fill.map(arr=>arr.map(id=>W.cur.bank[id].t)); }
 function wGrade(){
   if (wLocked()) return;
   const c = W.cur, q = c.q, used = c.fill.flat().length, left = c.bank.length - used;
   if (left){ $('wMsg').textContent = `<보기> 어구를 모두 써야 해요. 남은 어구 ${left}개.`; return; }
   if (c.fill.some(a=>!a.length)){ $('wMsg').textContent = '비어 있는 빈칸이 있어요.'; return; }
-  const mine = wTexts().map(a=>wn(a.join(' ')));
-  const hit = q.answers.findIndex(ans=>ans.every((x,k)=>wn(x)===mine[k]));
-  if (hit>=0){ c.ok = true; c.okAns = q.answers[hit]; wFinal(true); return; }
-  c.bad = wBadSet(c);
+  const cmp = wCompare(wTexts(), q.answers, q.bank);
+  if (cmp.ok){ c.ok = true; c.cmp = cmp; c.bad.clear(); c.want = {}; wFinal(true); return; }
+  wApply(c, cmp);
   wDraw(); $('wFr').classList.add('wrong');
   if (c.tries===0){
     c.tries = 1; c.wait = true; $('wBtns').hidden = true;
-    $('wRetry').innerHTML = `<div class="wretry"><p>빨간 어구가 자리를 잘못 찾았어요. 한 번 더 해 볼 수 있어요.</p>
+    $('wRetry').innerHTML = `<div class="wretry"><p>${esc(cmp.note)}</p><small>빨간 칩을 고쳐서 한 번 더 해 볼 수 있어요.</small>
       <div class="lafter"><button type="button" class="main" id="wAgain">다시 해 볼래</button><button type="button" id="wGive">정답 보기</button></div></div>`;
     $('wAgain').onclick = ()=>{ c.wait = false; $('wRetry').innerHTML = ''; $('wBtns').hidden = false; $('wFr').classList.remove('wrong'); wDraw(); };
     $('wGive').onclick = ()=>{ $('wRetry').innerHTML = ''; c.wait = false; wFinal(false); };
@@ -2285,14 +2344,19 @@ function wFinal(ok){
 }
 function wMark(ok){ $('wFr').classList.remove('right','wrong'); $('wFr').classList.add(ok?'right':'wrong'); }
 function wShowRes(ok, r){
-  const q = W.cur.q, it = W.items[W.i], ans = (ok && W.cur.okAns) || q.answers[0];
-  let sent = ''; q.frame.forEach((f,k)=>{ sent += esc(f); if (k<ans.length) sent += `<b>${esc(ans[k])}</b>`; });
-  sent = sent.replace(/^(<b>)?([a-z])/, (m,b,ch)=>(b||'')+ch.toUpperCase());
+  const q = W.cur.q, it = W.items[W.i], cmp = W.cur.cmp || wCompare(r && r.fill || [], q.answers, q.bank);
+  // 모범 답안: 내가 틀린 위치에 해당하는 칩만 굵게+밑줄
+  const miss = new Set(ok ? [] : cmp.miss);
+  let sent = '';
+  if (cmp.exp.length){
+    q.frame.forEach((f,k)=>{ sent += esc(f); if (k < q.frame.length-1) sent += cmp.exp.map((e,i)=>({e,i})).filter(x=>x.e.b===k).map(({e,i})=>{ const d = (k===0 && !q.frame[0] && i===0) ? wCap(e.d) : e.d; return miss.has(i) ? `<b class="wdif">${esc(d)}</b>` : esc(d); }).join(' '); });
+  } else { const ans = q.answers[0]; q.frame.forEach((f,k)=>{ sent += esc(f); if (k<ans.length) sent += esc(ans[k]); }); sent = sent.replace(/^([a-z])/, ch=>ch.toUpperCase()); }
   const sents = DATA[it.p].s.map(s=>s[0]), hl = (q.basis||[]).map(i=>sents[i]).filter(Boolean);
   $('wPx').innerHTML = wPassage(q.passage, hl);
   $('wPas').classList.remove('fold'); $('wFold').textContent = '지문 접기 ▴';
   $('wRes').innerHTML = `<div class="eres ${ok?'ok':'no'}"><div class="erh"><b>${ok?'정답!':'오답'}</b>${r && r.xp?`<small class="eself">+${r.xp} XP${r.hint?' · 힌트':''}${r.tries?' · 두 번째 시도':''}</small>`:''}</div>
     <div class="wsent">${sent}</div>
+    ${!ok && cmp.note ? `<div class="wfix"><b>고칠 점</b>${esc(cmp.note)}</div>` : ''}
     <p>${esc(q.why)}</p>
     <div class="wbasis"><i></i>지문에서 형광으로 칠한 문장이 근거예요</div></div>`;
   $('wNext').hidden = false;
