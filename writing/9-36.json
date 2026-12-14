@@ -1,0 +1,162 @@
+{
+ "key": "9-36",
+ "questions": [
+  {
+   "id": "9-36-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success—measured as survival to reproductive age and the production of offspring. Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs. For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees. Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings. Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.",
+   "frame": [
+    "",
+    ", and they can even ",
+    "."
+   ],
+   "bank": [
+    "of life",
+    "will",
+    "predict",
+    "animals",
+    "for",
+    "their",
+    "are",
+    "good at",
+    "the best places",
+    "settings",
+    "meet",
+    "finding",
+    "the necessities",
+    "future needs",
+    "which"
+   ],
+   "answers": [
+    [
+     "animals are good at finding the best places for the necessities of life",
+     "predict which settings will meet their future needs"
+    ]
+   ],
+   "why": "2번 문장이 핵심이야. 동물은 살아가는 데 필요한 최적의 장소를 찾아내는 능력이 뛰어날 뿐 아니라, 어떤 환경이 미래의 필요를 채워 줄지도 예측한다는 거야.",
+   "hint": "앞 빈칸은 animals are good at -ing야. 뒤 빈칸은 predict which …",
+   "basis": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9-36-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success—measured as survival to reproductive age and the production of offspring. Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs. For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees. Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings. Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.",
+   "frame": [
+    "",
+    ", because ",
+    "."
+   ],
+   "bank": [
+    "settles",
+    "offer",
+    "its babies",
+    "later",
+    "at first",
+    "the warbler",
+    "red spruce trees",
+    "will",
+    "more easily",
+    "they",
+    "that",
+    "less food",
+    "among",
+    "feed"
+   ],
+   "answers": [
+    [
+     "the warbler settles among red spruce trees that offer less food at first",
+     "they will feed its babies more easily later"
+    ],
+    [
+     "the warbler settles among red spruce trees that offer less food at first",
+     "they will feed its babies later more easily"
+    ],
+    [
+     "the warbler settles among red spruce trees that at first offer less food",
+     "they will feed its babies more easily later"
+    ],
+    [
+     "the warbler settles among red spruce trees that at first offer less food",
+     "they will feed its babies later more easily"
+    ]
+   ],
+   "why": "솔새는 이른 여름엔 먹이가 더 적은 붉은 가문비나무에 자리를 잡아(3번 문장). 그런데 나중에 새끼가 배고플 때 먹이를 더 쉽게 주는 곳이 바로 거기야(4번 문장). 미래를 내다본 선택이지.",
+   "hint": "앞 빈칸은 the warbler settles among …. because 뒤 주어 they는 붉은 가문비나무야.",
+   "basis": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "9-36-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success—measured as survival to reproductive age and the production of offspring. Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs. For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees. Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings. Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "animals'",
+    "to choose",
+    "future",
+    "ability",
+    "places",
+    "their",
+    "needs",
+    "for"
+   ],
+   "answers": [
+    [
+     "animals' ability to choose places for their future needs"
+    ]
+   ],
+   "why": "첫 문장은 환경 선택 능력이 생물학적 성공을 좌우한다는 거고, 솔새 예시는 미래의 필요까지 보고 장소를 고른다는 걸 보여 줘. 그러니까 '미래의 필요를 위해 장소를 고르는 동물의 능력'.",
+   "hint": "animals' ability to choose …로 시작해.",
+   "basis": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "9-36-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success—measured as survival to reproductive age and the production of offspring. Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs. For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees. Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers {u|the easier pickings}. Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.",
+   "frame": [
+    "It means that ",
+    "."
+   ],
+   "bank": [
+    "the warbler",
+    "for",
+    "red spruce trees",
+    "food",
+    "its babies",
+    "can",
+    "more easily",
+    "find",
+    "among"
+   ],
+   "answers": [
+    [
+     "the warbler can find food for its babies more easily among red spruce trees"
+    ],
+    [
+     "the warbler can more easily find food for its babies among red spruce trees"
+    ]
+   ],
+   "why": "pickings는 '쉽게 얻는 먹이'야. 둥지를 짓고 새끼가 배고파질 때, 붉은 가문비나무 숲에서 새끼 먹이를 더 쉽게 구할 수 있다는 뜻이지.",
+   "hint": "the warbler can find food …로 시작해.",
+   "basis": [
+    3
+   ]
+  }
+ ]
+}

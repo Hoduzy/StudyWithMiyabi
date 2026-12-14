@@ -1,0 +1,150 @@
+{
+ "key": "10-34",
+ "questions": [
+  {
+   "id": "10-34-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world. As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is a breeding ground for complex failure. As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes far more difficult to predict what's going to happen next.\" Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures.",
+   "frame": [
+    "",
+    ", so ",
+    "."
+   ],
+   "bank": [
+    "that",
+    "connected",
+    "used to be",
+    "all of us",
+    "far away",
+    "are",
+    "a small error",
+    "institutions",
+    "quickly",
+    "separate",
+    "affect",
+    "tightly",
+    "now",
+    "can"
+   ],
+   "answers": [
+    [
+     "institutions that used to be separate are now tightly connected",
+     "a small error far away can quickly affect all of us"
+    ],
+    [
+     "institutions that used to be separate are now tightly connected",
+     "a small error far away can affect all of us quickly"
+    ]
+   ],
+   "why": "3·4번 문장, 예전엔 기관들이 따로 떨어져서 바깥 실수의 영향을 덜 받았는데, 이젠 아니야. 2번 문장처럼 지구 반대편의 실수에도 우리가 영향을 받게 됐지.",
+   "hint": "앞 빈칸은 institutions that used to be …. 뒤 빈칸 주어는 a small error.",
+   "basis": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "10-34-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world. As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is a breeding ground for complex failure. As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes far more difficult to predict what's going to happen next.\" Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures.",
+   "frame": [
+    "As ",
+    ", interdependence ",
+    "."
+   ],
+   "bank": [
+    "creates",
+    "information technology",
+    "are",
+    "complex failures",
+    "systems",
+    "hard",
+    "more and more",
+    "links",
+    "to predict",
+    "together",
+    "that"
+   ],
+   "answers": [
+    [
+     "information technology links more and more systems together",
+     "creates complex failures that are hard to predict"
+    ]
+   ],
+   "why": "정보 기술이 점점 더 많은 시스템을 이어 주면서, 7번 문장처럼 그 상호 의존이 복잡한 실패의 온상이 돼. 8번 문장처럼 무슨 일이 일어날지 예측하기도 훨씬 어렵고.",
+   "hint": "link A together야. 뒤 빈칸은 creates complex failures that …",
+   "basis": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "10-34-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world. As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is a breeding ground for complex failure. As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes far more difficult to predict what's going to happen next.\" Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "connected",
+    "growing",
+    "in",
+    "the",
+    "a",
+    "risk",
+    "world",
+    "of",
+    "failure"
+   ],
+   "answers": [
+    [
+     "the growing risk of failure in a connected world"
+    ]
+   ],
+   "why": "SNS, 금융, 스마트 시스템 예시가 다 한 방향이야. 모든 게 연결될수록 작은 실패가 퍼지고 복잡한 실패가 생기기 쉽다는 것.",
+   "hint": "the growing risk of …로 시작해.",
+   "basis": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "10-34-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world. As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is {u|a breeding ground for complex failure}. As Rita puts it, when \"things that used to be kept separate bump up against each other, it becomes far more difficult to predict what's going to happen next.\" Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures.",
+   "frame": [
+    "It means that ",
+    "."
+   ],
+   "bank": [
+    "complex breakdowns",
+    "likely",
+    "more",
+    "between",
+    "close",
+    "systems",
+    "connections",
+    "make"
+   ],
+   "answers": [
+    [
+     "close connections between systems make complex breakdowns more likely"
+    ]
+   ],
+   "why": "breeding ground는 '뭔가가 쉽게 생겨나는 곳'이야. 시스템들이 서로 기대고 이어져 있을수록 복잡한 고장이 생기기 쉽다는 뜻이지.",
+   "hint": "주어는 close connections between systems. make + 목적어 + 형용사.",
+   "basis": [
+    5,
+    6
+   ]
+  }
+ ]
+}

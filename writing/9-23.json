@@ -1,0 +1,146 @@
+{
+ "key": "9-23",
+ "questions": [
+  {
+   "id": "9-23-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Music can bring us into a very comfortable rhythm, and it can be satisfying in and of itself. Most of the time, however, we want something more to happen. There needs to be a process that creates tension and drives the movement towards something in particular. The excitement that arises in this process creates satisfaction and pleasure. This is seen in the measureless prelude as well. But there the tension might be caused by the ambiguity of the rhythm. Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm. This, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+   "frame": [
+    "",
+    ", as ",
+    "."
+   ],
+   "bank": [
+    "needs",
+    "from",
+    "satisfaction and pleasure",
+    "tension",
+    "creates",
+    "the excitement",
+    "more than",
+    "building",
+    "a comfortable rhythm",
+    "music"
+   ],
+   "answers": [
+    [
+     "music needs more than a comfortable rhythm",
+     "the excitement from building tension creates satisfaction and pleasure"
+    ]
+   ],
+   "why": "앞 빈칸은 첫 두 문장이야. 편안한 리듬만으론 부족하고, 그 이상을 원한다는 거지. 뒤 빈칸은 긴장을 쌓는 과정에서 생긴 흥분이 만족과 즐거움을 준다는 3·4번째 문장을 합친 거고.",
+   "hint": "앞 빈칸은 music needs로 시작해. more than 뒤에 뭐가 올지 생각해 봐.",
+   "basis": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "9-23-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Music can bring us into a very comfortable rhythm, and it can be satisfying in and of itself. Most of the time, however, we want something more to happen. There needs to be a process that creates tension and drives the movement towards something in particular. The excitement that arises in this process creates satisfaction and pleasure. This is seen in the measureless prelude as well. But there the tension might be caused by the ambiguity of the rhythm. Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm. This, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+   "frame": [
+    "In the measureless prelude, ",
+    ", which ",
+    "."
+   ],
+   "bank": [
+    "released",
+    "in",
+    "is",
+    "tension",
+    "a set rhythm",
+    "later",
+    "the rhythm",
+    "comes from",
+    "a following movement",
+    "the ambiguity",
+    "with",
+    "of"
+   ],
+   "answers": [
+    [
+     "tension comes from the ambiguity of the rhythm",
+     "is later released in a following movement with a set rhythm"
+    ],
+    [
+     "tension comes from the ambiguity of the rhythm",
+     "is released later in a following movement with a set rhythm"
+    ]
+   ],
+   "why": "전주곡 이야기는 뒤쪽 세 문장이야. 리듬이 모호해서 긴장이 생기고, 그 긴장은 정해진 리듬이 있는 다음 악장에서 풀려. which는 앞의 tension을 받는 거야.",
+   "hint": "which의 선행사는 tension이야. 그러니까 뒤 빈칸은 수동태(is … released)로 시작해.",
+   "basis": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "9-23-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Music can bring us into a very comfortable rhythm, and it can be satisfying in and of itself. Most of the time, however, we want something more to happen. There needs to be a process that creates tension and drives the movement towards something in particular. The excitement that arises in this process creates satisfaction and pleasure. This is seen in the measureless prelude as well. But there the tension might be caused by the ambiguity of the rhythm. Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm. This, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "pleasure",
+    "music",
+    "in",
+    "tension",
+    "role",
+    "in",
+    "of",
+    "creating",
+    "the"
+   ],
+   "answers": [
+    [
+     "the role of tension in creating pleasure in music"
+    ]
+   ],
+   "why": "이 글은 처음부터 끝까지 긴장이 만들어지고 풀리면서 즐거움이 생긴다는 얘기야. 그러니까 주제는 '음악에서 즐거움을 만드는 긴장의 역할'.",
+   "hint": "the role of로 시작해. in이 두 번 쓰이는 거 잊지 마.",
+   "basis": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "9-23-w4",
+   "type": "refer",
+   "q": "밑줄 친 This가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Music can bring us into a very comfortable rhythm, and it can be satisfying in and of itself. Most of the time, however, we want something more to happen. There needs to be a process that creates tension and drives the movement towards something in particular. The excitement that arises in this process creates satisfaction and pleasure. This is seen in the measureless prelude as well. But there the tension might be caused by the ambiguity of the rhythm. Therefore, the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm. {u|This}, in turn, creates new and other types of tensions, where the rhythm is unambiguous and predictable, but where unexpected chords and modulations create drama and an experience of development in the piece.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "the tension",
+    "of",
+    "the",
+    "the prelude",
+    "in",
+    "from",
+    "the next movement",
+    "release"
+   ],
+   "answers": [
+    [
+     "the release of the tension from the prelude in the next movement"
+    ]
+   ],
+   "why": "바로 앞 문장을 봐. 전주곡에서 생긴 긴장이 정해진 리듬의 다음 악장에서 풀린다고 했지. This는 그 '풀림'이고, 그게 다시 새로운 긴장을 만드는 거야.",
+   "hint": "the release of로 시작해. 무엇이(the tension) 어디서 생겨서(from) 어디서(in) 풀리는지 순서대로.",
+   "basis": [
+    6
+   ]
+  }
+ ]
+}

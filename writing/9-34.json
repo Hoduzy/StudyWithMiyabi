@@ -1,0 +1,148 @@
+{
+ "key": "9-34",
+ "questions": [
+  {
+   "id": "9-34-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "When we focus on the obvious aspects of media, we miss the changes that accumulate over time but are not apparent day to day. Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects. Take, for example, the microwave oven. It was introduced in the early 1980s and revolutionized food preparation. Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family. Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women. But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal. As time went on, fewer and fewer families sat down together to eat dinner. Meals that took a long time to prepare became a luxury of the past, except perhaps for special occasions. The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.",
+   "frame": [
+    "While we notice ",
+    ", we ",
+    "."
+   ],
+   "bank": [
+    "its",
+    "new technology",
+    "over time",
+    "build up",
+    "often",
+    "subtle",
+    "effects",
+    "that",
+    "the obvious aspects",
+    "of",
+    "miss"
+   ],
+   "answers": [
+    [
+     "the obvious aspects of new technology",
+     "often miss its subtle effects that build up over time"
+    ]
+   ],
+   "why": "처음 두 문장이 핵심이야. 새 기술의 눈에 띄는 면은 알아차리지만, 하루하루는 안 보이고 시간이 지나며 쌓이는 미묘한 변화는 놓친다는 거지.",
+   "hint": "뒤 빈칸은 often miss its …로 시작해. that절 동사는 build up.",
+   "basis": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9-34-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "When we focus on the obvious aspects of media, we miss the changes that accumulate over time but are not apparent day to day. Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects. Take, for example, the microwave oven. It was introduced in the early 1980s and revolutionized food preparation. Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family. Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women. But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal. As time went on, fewer and fewer families sat down together to eat dinner. Meals that took a long time to prepare became a luxury of the past, except perhaps for special occasions. The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.",
+   "frame": [
+    "",
+    ", but it also ",
+    "."
+   ],
+   "bank": [
+    "an unexpected decline",
+    "in",
+    "the microwave oven",
+    "meal preparation",
+    "long hours",
+    "caused",
+    "freed",
+    "of",
+    "family dinners",
+    "cooks",
+    "from"
+   ],
+   "answers": [
+    [
+     "the microwave oven freed cooks from long hours of meal preparation",
+     "caused an unexpected decline in family dinners"
+    ]
+   ],
+   "why": "전자레인지 덕분에 요리하는 사람이 오후 내내 저녁 준비할 필요가 없어졌지(4~6번 문장). 그런데 그 결과 같이 저녁 먹는 가족이 점점 줄었어(8번 문장). 그건 아무도 예상 못 했고(마지막 문장).",
+   "hint": "free A from B 구조야. 뒤 빈칸은 caused로 시작해.",
+   "basis": [
+    4,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "9-34-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "When we focus on the obvious aspects of media, we miss the changes that accumulate over time but are not apparent day to day. Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects. Take, for example, the microwave oven. It was introduced in the early 1980s and revolutionized food preparation. Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family. Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women. But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal. As time went on, fewer and fewer families sat down together to eat dinner. Meals that took a long time to prepare became a luxury of the past, except perhaps for special occasions. The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "life",
+    "hidden",
+    "long-term",
+    "effects",
+    "on",
+    "technology",
+    "the",
+    "of",
+    "family"
+   ],
+   "answers": [
+    [
+     "the hidden long-term effects of technology on family life"
+    ]
+   ],
+   "why": "글 전체가 전자레인지라는 예로 기술의 숨은 장기적 영향을 보여 줘. 결론 문장도 가정생활에 미친 영향이 예상되지 못했다는 거고.",
+   "hint": "the hidden long-term effects of …로 시작해.",
+   "basis": [
+    0,
+    9
+   ]
+  },
+  {
+   "id": "9-34-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "When we focus on the obvious aspects of media, we miss the changes that accumulate over time but are not apparent day to day. Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects. Take, for example, the microwave oven. It was introduced in the early 1980s and revolutionized food preparation. Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family. Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women. But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal. As time went on, fewer and fewer families sat down together to eat dinner. Meals that took a long time to prepare became {u|a luxury of the past}, except perhaps for special occasions. The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.",
+   "frame": [
+    "It means that ",
+    "."
+   ],
+   "bank": [
+    "their family",
+    "for",
+    "spend",
+    "now",
+    "meals",
+    "a long time",
+    "preparing",
+    "rarely",
+    "people"
+   ],
+   "answers": [
+    [
+     "people now rarely spend a long time preparing meals for their family"
+    ],
+    [
+     "now people rarely spend a long time preparing meals for their family"
+    ],
+    [
+     "people rarely spend a long time preparing meals for their family now"
+    ]
+   ],
+   "why": "'과거의 사치품'이 됐다는 건 이제 거의 안 한다는 거야. 특별한 날이 아니면 오래 걸리는 식사는 준비하지 않게 됐다는 뜻이지.",
+   "hint": "people now rarely spend …로 시작해. spend 시간 -ing.",
+   "basis": [
+    8
+   ]
+  }
+ ]
+}

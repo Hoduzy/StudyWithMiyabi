@@ -1,0 +1,152 @@
+{
+ "key": "9-29",
+ "questions": [
+  {
+   "id": "9-29-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap—or potentially cheap—natures. Reproducing life within the cash nexus is expensive, and it grows more expensive over time. Workers' wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we've recently seen bring about populist protests in the United States and the United Kingdom. Workers demand dignity, and their labor becomes expensive. Production processes burn through an island, and energy is no longer cheap. The climate changes, and crops can no longer grow as abundantly as they once did. Frontiers are so important in these processes because they offer places where the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+   "frame": [
+    "Capitalism relies on ",
+    ", but ",
+    "."
+   ],
+   "bank": [
+    "grows",
+    "over time",
+    "more expensive",
+    "cheap natures",
+    "within",
+    "life",
+    "keeping",
+    "cash exchange",
+    "outside",
+    "the cash nexus"
+   ],
+   "answers": [
+    [
+     "cheap natures outside cash exchange",
+     "keeping life within the cash nexus grows more expensive over time"
+    ]
+   ],
+   "why": "첫 문장에서 자본주의는 현금 교환의 섬이 값싼 자연의 바다 안에 있는 체계라고 했지. 즉 현금 밖의 값싼 것에 기대는 거야. 그런데 2번 문장, 현금 관계 안에서 삶을 유지하는 건 비싸고 점점 더 비싸져.",
+   "hint": "but 뒤의 주어는 동명사 keeping이야. 동사는 grows.",
+   "basis": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9-29-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap—or potentially cheap—natures. Reproducing life within the cash nexus is expensive, and it grows more expensive over time. Workers' wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we've recently seen bring about populist protests in the United States and the United Kingdom. Workers demand dignity, and their labor becomes expensive. Production processes burn through an island, and energy is no longer cheap. The climate changes, and crops can no longer grow as abundantly as they once did. Frontiers are so important in these processes because they offer places where the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+   "frame": [
+    "",
+    ", which forces capitalism ",
+    "."
+   ],
+   "bank": [
+    "its frontiers",
+    "and",
+    "at",
+    "rising labor costs",
+    "make",
+    "new cheap resources",
+    "a changing climate",
+    "to seize",
+    "cheap things",
+    "expensive"
+   ],
+   "answers": [
+    [
+     "rising labor costs and a changing climate make cheap things expensive",
+     "to seize new cheap resources at its frontiers"
+    ],
+    [
+     "a changing climate and rising labor costs make cheap things expensive",
+     "to seize new cheap resources at its frontiers"
+    ]
+   ],
+   "why": "3~6번 문장은 값싼 게 비싸지는 과정이야. 노동자가 존엄을 요구해 노동이 비싸지고, 기후가 변해 작물이 덜 자라지. 그래서 마지막 문장처럼 새 값싼 것을 빼앗을 미개척지가 중요해져.",
+   "hint": "앞 빈칸은 make + 목적어 + 형용사(expensive) 구조야. forces 뒤에는 to부정사.",
+   "basis": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "9-29-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap—or potentially cheap—natures. Reproducing life within the cash nexus is expensive, and it grows more expensive over time. Workers' wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we've recently seen bring about populist protests in the United States and the United Kingdom. Workers demand dignity, and their labor becomes expensive. Production processes burn through an island, and energy is no longer cheap. The climate changes, and crops can no longer grow as abundantly as they once did. Frontiers are so important in these processes because they offer places where the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "capitalism",
+    "natures",
+    "a",
+    "for",
+    "source",
+    "as",
+    "cheap",
+    "frontiers",
+    "of"
+   ],
+   "answers": [
+    [
+     "frontiers as a source of cheap natures for capitalism"
+    ],
+    [
+     "frontiers for capitalism as a source of cheap natures"
+    ]
+   ],
+   "why": "결론은 마지막 문장이야. 값싼 것들이 점점 비싸지니까, 자본주의한테는 새로운 값싼 것을 확보할 미개척지가 중요하다는 거지.",
+   "hint": "frontiers as a source of …로 시작해 봐.",
+   "basis": [
+    6
+   ]
+  },
+  {
+   "id": "9-29-w4",
+   "type": "refer",
+   "q": "밑줄 친 these processes가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap—or potentially cheap—natures. Reproducing life within the cash nexus is expensive, and it grows more expensive over time. Workers' wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we've recently seen bring about populist protests in the United States and the United Kingdom. Workers demand dignity, and their labor becomes expensive. Production processes burn through an island, and energy is no longer cheap. The climate changes, and crops can no longer grow as abundantly as they once did. Frontiers are so important in {u|these processes} because they offer places where the new cheap things can be seized— and the cheap work of humans and other natures can be forcefully taken.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "and",
+    "cheap things",
+    "become",
+    "like",
+    "energy",
+    "expensive",
+    "in which",
+    "the ways",
+    "labor"
+   ],
+   "answers": [
+    [
+     "the ways in which cheap things like labor and energy become expensive"
+    ],
+    [
+     "the ways in which cheap things like energy and labor become expensive"
+    ]
+   ],
+   "why": "바로 앞 문장들을 모은 거야. 노동자가 존엄을 요구해서 노동이 비싸지고, 섬을 다 써 버려서 에너지가 더 이상 싸지 않고, 기후가 변해 작물이 덜 자라지. 전부 값싼 게 비싸지는 과정이야.",
+   "hint": "the ways in which로 시작해. 동사는 become.",
+   "basis": [
+    3,
+    4,
+    5
+   ]
+  }
+ ]
+}

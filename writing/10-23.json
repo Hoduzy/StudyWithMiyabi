@@ -1,0 +1,150 @@
+{
+ "key": "10-23",
+ "questions": [
+  {
+   "id": "10-23-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.",
+   "frame": [
+    "Since ",
+    ", an octopus's arms ",
+    "."
+   ],
+   "bank": [
+    "control",
+    "complex movements",
+    "are",
+    "located",
+    "the brain",
+    "from",
+    "in",
+    "of",
+    "its arms",
+    "more than half",
+    "its neurons",
+    "can",
+    "detailed instructions",
+    "without"
+   ],
+   "answers": [
+    [
+     "more than half of its neurons are located in its arms",
+     "can control complex movements without detailed instructions from the brain"
+    ]
+   ],
+   "why": "2·3번 문장, 문어 뉴런의 절반 넘게가 뇌가 아니라 다리에 퍼져 있어. 그래서 4·5번 문장처럼 다리가 복잡한 움직임을 직접 조절하고, 뇌의 자세한 지시가 필요 없는 거야.",
+   "hint": "Since 뒤 주어는 more than half of its neurons야.",
+   "basis": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "10-23-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.",
+   "frame": [
+    "",
+    ", allowing the octopus ",
+    "."
+   ],
+   "bank": [
+    "to taste",
+    "what",
+    "its arms",
+    "touches",
+    "grip",
+    "but also",
+    "it",
+    "the suckers",
+    "not only",
+    "on",
+    "surfaces",
+    "chemical signals",
+    "detect"
+   ],
+   "answers": [
+    [
+     "the suckers on its arms not only grip surfaces but also detect chemical signals",
+     "to taste what it touches"
+    ]
+   ],
+   "why": "7·8번 문장이야. 빨판은 단단히 붙잡을 뿐 아니라 닿는 표면의 화학 신호도 감지해. 그래서 마지막 문장, 문어는 만지는 걸 맛볼 수 있다는 거지.",
+   "hint": "not only A but also B야. allowing 뒤에는 to부정사.",
+   "basis": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "10-23-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "arms",
+    "the",
+    "octopus",
+    "the",
+    "intelligence",
+    "of",
+    "an",
+    "in",
+    "surprising"
+   ],
+   "answers": [
+    [
+     "the surprising intelligence in the arms of an octopus"
+    ]
+   ],
+   "why": "글 전체가 문어 다리 이야기야. 뉴런이 다리에 퍼져 있어서 스스로 움직임을 조절하고, 빨판으로 맛까지 봐. 다리가 놀랄 만큼 똑똑하다는 거지.",
+   "hint": "the surprising intelligence in …로 시작해.",
+   "basis": [
+    2,
+    5,
+    9
+   ]
+  },
+  {
+   "id": "10-23-w4",
+   "type": "refer",
+   "q": "밑줄 친 this가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that {u|this} allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "to detect",
+    "touch",
+    "the suckers",
+    "the surfaces",
+    "chemical signals",
+    "they",
+    "of",
+    "on",
+    "the ability"
+   ],
+   "answers": [
+    [
+     "the ability of the suckers to detect chemical signals on the surfaces they touch"
+    ]
+   ],
+   "why": "바로 앞 문장의 뒷부분이야. 빨판은 붙잡기만 하는 게 아니라 닿는 표면의 화학 신호도 감지하지. 그 능력 덕분에 만지면서 화학 정보를 모으는 거야.",
+   "hint": "the ability of the suckers to …로 시작해.",
+   "basis": [
+    7
+   ]
+  }
+ ]
+}

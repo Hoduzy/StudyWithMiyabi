@@ -1,0 +1,152 @@
+{
+ "key": "9-33",
+ "questions": [
+  {
+   "id": "9-33-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective. Grief is a dynamic emotional process essential to consciousness. At a psychological level, it supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss. Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life. Psychotherapist Fran Weller describes grief work as \"an act of devotion, rooted in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\" When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains. In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them. Grief can make us both very sad and very motivated to act.",
+   "frame": [
+    "",
+    ", as it helps us ",
+    "."
+   ],
+   "bank": [
+    "is",
+    "agree",
+    "face",
+    "significant loss",
+    "and",
+    "psychologists",
+    "grieving",
+    "our vulnerability",
+    "life energy",
+    "after",
+    "repair",
+    "essential",
+    "that",
+    "our losses"
+   ],
+   "answers": [
+    [
+     "psychologists agree that grieving our losses is essential",
+     "face our vulnerability and repair life energy after significant loss"
+    ],
+    [
+     "psychologists agree that grieving our losses is essential",
+     "repair life energy after significant loss and face our vulnerability"
+    ]
+   ],
+   "why": "첫 문장에서 심리학 이론들이 상실을 애도하는 게 중요하다는 데 동의하지. 이유는 3번 문장, 애도가 우리의 연약함을 마주하게 하고 큰 상실 뒤에 삶의 에너지를 회복하게 해 주니까.",
+   "hint": "앞 빈칸은 psychologists agree that …이야. that절의 주어는 동명사 grieving.",
+   "basis": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "9-33-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective. Grief is a dynamic emotional process essential to consciousness. At a psychological level, it supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss. Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life. Psychotherapist Fran Weller describes grief work as \"an act of devotion, rooted in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\" When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains. In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them. Grief can make us both very sad and very motivated to act.",
+   "frame": [
+    "",
+    ", motivating us ",
+    "."
+   ],
+   "bank": [
+    "for",
+    "sad",
+    "grief",
+    "caused by",
+    "us",
+    "but also",
+    "not only",
+    "to repair",
+    "what remains",
+    "our love",
+    "makes",
+    "the damage",
+    "the loss",
+    "strengthens"
+   ],
+   "answers": [
+    [
+     "grief not only makes us sad but also strengthens our love for what remains",
+     "to repair the damage caused by the loss"
+    ]
+   ],
+   "why": "6번 문장, 잃은 것을 애도하면 남은 것에 대한 사랑이 강해져. 7번 문장, 그게 피해를 고치려는 마음으로 이어지고. 마지막 문장이 딱 정리해 줘. 슬프게도 하지만 행동하게도 만든다고.",
+   "hint": "not only A but also B 구조야. motivating us 뒤엔 to부정사.",
+   "basis": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "9-33-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective. Grief is a dynamic emotional process essential to consciousness. At a psychological level, it supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss. Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life. Psychotherapist Fran Weller describes grief work as \"an act of devotion, rooted in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\" When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains. In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them. Grief can make us both very sad and very motivated to act.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "power",
+    "lost",
+    "the",
+    "what",
+    "grieving",
+    "is",
+    "positive",
+    "of",
+    "for"
+   ],
+   "answers": [
+    [
+     "the positive power of grieving for what is lost"
+    ]
+   ],
+   "why": "애도는 그냥 슬픈 게 아니야. 상실을 존중하면서 자기 변화와 삶의 지속을 준비하고, 남은 걸 더 사랑하게 하고, 행동하게 해. 애도의 긍정적인 힘이 주제야.",
+   "hint": "the positive power of grieving으로 시작해.",
+   "basis": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "9-33-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective. Grief is a dynamic emotional process essential to consciousness. At a psychological level, it supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss. Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life. Psychotherapist Fran Weller describes grief work as \"an act of devotion, rooted in love and compassion\" that requires \"an ongoing practice of deepening, attending and listening.\" When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains. In time this may build a desire to {u|make good from the loss} by repairing as many damages as we can and/or compensating for them. Grief can make us both very sad and very motivated to act.",
+   "frame": [
+    "It means ",
+    "."
+   ],
+   "bank": [
+    "by",
+    "repairing",
+    "the damage",
+    "positive",
+    "turning",
+    "into",
+    "the loss",
+    "something"
+   ],
+   "answers": [
+    [
+     "turning the loss into something positive by repairing the damage"
+    ]
+   ],
+   "why": "바로 뒤에 방법이 나와. 할 수 있는 만큼 피해를 고치거나 보상하는 거. 상실을 뭔가 좋은 걸로 바꾼다는 뜻이야.",
+   "hint": "turn A into B 구조를 -ing로 써 봐.",
+   "basis": [
+    6
+   ]
+  }
+ ]
+}

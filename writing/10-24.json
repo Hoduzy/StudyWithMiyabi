@@ -1,0 +1,146 @@
+{
+ "key": "10-24",
+ "questions": [
+  {
+   "id": "10-24-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Consistent though he may be, some of Aristotle's ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow that assertion seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.",
+   "frame": [
+    "",
+    ", since he ",
+    "."
+   ],
+   "bank": [
+    "some",
+    "of",
+    "and",
+    "strange",
+    "Aristotle's ideas",
+    "of",
+    "today",
+    "philosophers",
+    "slavery",
+    "seem",
+    "the privileges",
+    "justified"
+   ],
+   "answers": [
+    [
+     "some of Aristotle's ideas seem strange today",
+     "justified slavery and the privileges of philosophers"
+    ],
+    [
+     "today some of Aristotle's ideas seem strange",
+     "justified slavery and the privileges of philosophers"
+    ]
+   ],
+   "why": "첫 문장, 아리스토텔레스의 생각 중 일부는 지금 보면 이상해. 이유는 2·3번 문장이야. 노예제를 정당화했고, 철학자가 인생의 좋은 것을 다 가질 자격이 있다고 봤거든.",
+   "hint": "앞 빈칸은 some of Aristotle's ideas로 시작해.",
+   "basis": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "10-24-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Consistent though he may be, some of Aristotle's ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow that assertion seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.",
+   "frame": [
+    "As every great thinker ",
+    ", Aristotle's ideas ",
+    "."
+   ],
+   "bank": [
+    "understood",
+    "is",
+    "the privileged elite",
+    "reflect",
+    "of",
+    "right and good",
+    "a product",
+    "own time",
+    "their",
+    "ancient Greece",
+    "how",
+    "of"
+   ],
+   "answers": [
+    [
+     "is a product of their own time",
+     "reflect how the privileged elite of ancient Greece understood right and good"
+    ]
+   ],
+   "why": "5번 문장, 위대한 사상가도 모두 자기 시대의 사람이야. 그래서 7번 문장처럼 그가 이해한 옳음과 선은 고대 그리스 특권층의 이해 방식을 보여 주는 거지.",
+   "hint": "앞 빈칸은 is a product of …. 뒤 빈칸은 reflect how …",
+   "basis": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "10-24-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Consistent though he may be, some of Aristotle's ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow that assertion seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "time",
+    "his",
+    "Aristotle's",
+    "limits",
+    "of",
+    "ideas",
+    "shaped",
+    "the",
+    "by"
+   ],
+   "answers": [
+    [
+     "the limits of Aristotle's ideas shaped by his time"
+    ]
+   ],
+   "why": "아리스토텔레스는 일관됐지만 그의 생각은 시대에 갇혀 있었어. 노예제 정당화, 특권층 중심의 '좋은 삶'. 그래서 결론은 '깊은 결함이 있다'는 거야.",
+   "hint": "the limits of …로 시작해. shaped by는 ideas를 꾸며.",
+   "basis": [
+    4,
+    7
+   ]
+  },
+  {
+   "id": "10-24-w4",
+   "type": "refer",
+   "q": "밑줄 친 that assertion가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Consistent though he may be, some of Aristotle's ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow {u|that assertion} seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "deserved",
+    "philosophers",
+    "the claim",
+    "that",
+    "all",
+    "life",
+    "the best things",
+    "in"
+   ],
+   "answers": [
+    [
+     "the claim that philosophers deserved all the best things in life"
+    ]
+   ],
+   "why": "바로 앞 문장이야. 철학자는 최고의 선을 사색하니까 인생의 좋은 걸 다 가질 자격이 있다는 주장. 철학자가 한 말이니 이상하게 자기한테 유리하지.",
+   "hint": "the claim that으로 시작해.",
+   "basis": [
+    2
+   ]
+  }
+ ]
+}

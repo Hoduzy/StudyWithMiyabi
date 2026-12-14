@@ -1,0 +1,149 @@
+{
+ "key": "10-37",
+ "questions": [
+  {
+   "id": "10-37-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Reappraisal—changing the way one thinks about emotional situations—might present a particularly effective avenue to regulating emotions because it transforms emotions at their root. Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways. One might view it as an overpowering loss that will mark one's family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships. As a result of these different construals, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people's psychological health. Thereby, reappraisal might be a key to resilience.",
+   "frame": [
+    "",
+    ", since changing ",
+    "."
+   ],
+   "bank": [
+    "transforms",
+    "at",
+    "their root",
+    "a powerful way",
+    "a situation",
+    "view",
+    "emotions",
+    "reappraisal",
+    "to regulate",
+    "we",
+    "may be",
+    "how",
+    "our emotions"
+   ],
+   "answers": [
+    [
+     "reappraisal may be a powerful way to regulate emotions",
+     "how we view a situation transforms our emotions at their root"
+    ]
+   ],
+   "why": "첫 문장이 핵심이야. 재평가는 감정적 상황을 바라보는 방식을 바꾸는 거라서, 감정을 뿌리부터 바꿔. 그래서 감정을 다스리는 데 특히 효과적이라는 거지.",
+   "hint": "앞 빈칸은 reappraisal may be …. 뒤 빈칸은 changing의 목적어 how we view …",
+   "basis": [
+    0
+   ]
+  },
+  {
+   "id": "10-37-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Reappraisal—changing the way one thinks about emotional situations—might present a particularly effective avenue to regulating emotions because it transforms emotions at their root. Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways. One might view it as an overpowering loss that will mark one's family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships. As a result of these different construals, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people's psychological health. Thereby, reappraisal might be a key to resilience.",
+   "frame": [
+    "",
+    ", which can bring ",
+    "."
+   ],
+   "bank": [
+    "see",
+    "possible",
+    "with",
+    "and",
+    "a painful event",
+    "a divorce",
+    "hope",
+    "can",
+    "less",
+    "some",
+    "sadness",
+    "one",
+    "as",
+    "even",
+    "positive outcomes"
+   ],
+   "answers": [
+    [
+     "one can see a divorce as a painful event with possible positive outcomes",
+     "less sadness and even some hope"
+    ]
+   ],
+   "why": "이혼 예시야. 5번 문장처럼 아프지만 장기적으로 좋은 결과가 있을 수도 있는 일로 보면, 8·9번 문장처럼 슬픔은 덜하고 희망 같은 긍정적인 감정까지 생길 수 있지.",
+   "hint": "see A as B 구조야. which는 앞 내용 전체를 받아.",
+   "basis": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "10-37-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Reappraisal—changing the way one thinks about emotional situations—might present a particularly effective avenue to regulating emotions because it transforms emotions at their root. Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways. One might view it as an overpowering loss that will mark one's family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships. As a result of these different construals, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people's psychological health. Thereby, reappraisal might be a key to resilience.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "key",
+    "reappraisal",
+    "and",
+    "resilience",
+    "health",
+    "emotional",
+    "a",
+    "as",
+    "to"
+   ],
+   "answers": [
+    [
+     "reappraisal as a key to emotional health and resilience"
+    ],
+    [
+     "reappraisal as a key to resilience and emotional health"
+    ]
+   ],
+   "why": "재평가는 당장의 감정을 바꾸고, 그게 반복되면 심리적 건강을 만들어. 마지막 문장 결론이 '회복탄력성의 열쇠'잖아.",
+   "hint": "reappraisal as a key to …로 시작해.",
+   "basis": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "10-37-w4",
+   "type": "refer",
+   "q": "밑줄 친 these different construals가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Reappraisal—changing the way one thinks about emotional situations—might present a particularly effective avenue to regulating emotions because it transforms emotions at their root. Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways. One might view it as an overpowering loss that will mark one's family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships. As a result of {u|these different construals}, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people's psychological health. Thereby, reappraisal might be a key to resilience.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "two",
+    "the",
+    "divorce",
+    "of",
+    "different",
+    "the same",
+    "ways",
+    "viewing"
+   ],
+   "answers": [
+    [
+     "the two different ways of viewing the same divorce"
+    ]
+   ],
+   "why": "앞의 두 문장이야. 하나는 가족에게 평생 남을 엄청난 상실로 보는 것, 다른 하나는 아프지만 길게 보면 좋은 결과로 이어질 수도 있는 일로 보는 것.",
+   "hint": "the two different ways of …로 시작해.",
+   "basis": [
+    3,
+    4
+   ]
+  }
+ ]
+}

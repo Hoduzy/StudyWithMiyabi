@@ -1,0 +1,150 @@
+{
+ "key": "10-39",
+ "questions": [
+  {
+   "id": "10-39-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Like all historians, social historians draw from a variety of primary sources. Social history often emphasizes ordinary people rather than elites. Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation. Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers. Because of such biases in the historical record, social historians have to be very creative in their work. Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites. Yet rather than simply take such sources at face value, they read them \"against the grain\". So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples' attitudes and actions.",
+   "frame": [
+    "Because ",
+    ", social historians ",
+    "."
+   ],
+   "bank": [
+    "in",
+    "the archives",
+    "written records",
+    "read",
+    "their lives",
+    "left",
+    "elite sources",
+    "to find",
+    "hints",
+    "ordinary people",
+    "about",
+    "must",
+    "rarely",
+    "against the grain"
+   ],
+   "answers": [
+    [
+     "ordinary people rarely left written records in the archives",
+     "must read elite sources against the grain to find hints about their lives"
+    ]
+   ],
+   "why": "3·4번 문장, 보통 사람들은 교육을 못 받아서 기록을 거의 안 남겼고, 남겨도 기록 보관소에 잘 안 들어갔어. 그래서 5·7번 문장처럼 엘리트가 쓴 자료를 '결을 거슬러' 창의적으로 읽어야 하는 거야.",
+   "hint": "Because 뒤 주어는 ordinary people. 뒤 빈칸은 must read …",
+   "basis": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "10-39-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Like all historians, social historians draw from a variety of primary sources. Social history often emphasizes ordinary people rather than elites. Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation. Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers. Because of such biases in the historical record, social historians have to be very creative in their work. Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites. Yet rather than simply take such sources at face value, they read them \"against the grain\". So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples' attitudes and actions.",
+   "frame": [
+    "",
+    ", looking for ",
+    "."
+   ],
+   "bank": [
+    "their",
+    "and",
+    "at face value",
+    "rumors",
+    "social historians",
+    "do not",
+    "in",
+    "silences",
+    "simply",
+    "elite sources",
+    "accept",
+    "hints"
+   ],
+   "answers": [
+    [
+     "social historians do not simply accept elite sources at face value",
+     "hints in their silences and rumors"
+    ]
+   ],
+   "why": "7번 문장, 엘리트 자료를 액면 그대로 받아들이지 않아. 마지막 문장처럼 법률 문서에서도 노예 주인이 말한 '사실'만이 아니라 침묵, 끊김, 소문 같은 데서 단서를 찾지.",
+   "hint": "앞 빈칸은 social historians do not simply accept …",
+   "basis": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "10-39-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Like all historians, social historians draw from a variety of primary sources. Social history often emphasizes ordinary people rather than elites. Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation. Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers. Because of such biases in the historical record, social historians have to be very creative in their work. Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites. Yet rather than simply take such sources at face value, they read them \"against the grain\". So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples' attitudes and actions.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "limited",
+    "creative",
+    "historians",
+    "with",
+    "the",
+    "records",
+    "methods",
+    "of",
+    "social"
+   ],
+   "answers": [
+    [
+     "the creative methods of social historians with limited records"
+    ]
+   ],
+   "why": "보통 사람들의 기록은 부족하고 치우쳐 있어. 그래서 사회사학자는 창의적이어야 하고, 엘리트 자료를 거꾸로 읽는 방법을 쓰지. 그 방법이 주제야.",
+   "hint": "the creative methods of …로 시작해.",
+   "basis": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "10-39-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Like all historians, social historians draw from a variety of primary sources. Social history often emphasizes ordinary people rather than elites. Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation. Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers. Because of such biases in the historical record, social historians have to be very creative in their work. Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites. Yet rather than simply take such sources at face value, they read them \"{u|against the grain}\". So, for example, a social historian will read legal documents not only for the \"facts\" provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples' attitudes and actions.",
+   "frame": [
+    "It means ",
+    "."
+   ],
+   "bank": [
+    "to show",
+    "did not",
+    "intend",
+    "their writers",
+    "elite sources",
+    "critically",
+    "reading",
+    "to find",
+    "what"
+   ],
+   "answers": [
+    [
+     "reading elite sources critically to find what their writers did not intend to show"
+    ],
+    [
+     "critically reading elite sources to find what their writers did not intend to show"
+    ]
+   ],
+   "why": "결을 거슬러 읽는다는 건 쓴 사람이 보여 주려던 대로 읽지 않는다는 거야. 마지막 문장처럼 침묵이나 소문처럼 의도하지 않은 부분에서 노예들의 태도와 행동을 읽어 내는 거지.",
+   "hint": "reading elite sources critically …로 시작해.",
+   "basis": [
+    6,
+    7
+   ]
+  }
+ ]
+}

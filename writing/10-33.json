@@ -1,0 +1,156 @@
+{
+ "key": "10-33",
+ "questions": [
+  {
+   "id": "10-33-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Human development is now increasingly understood as an ongoing, flexible, and evolving process rather than a fixed sequence of stages. At the core of this perspective lies the concept of plasticity. Plasticity refers to the human capacity to change, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes. It highlights that individuals are not merely passive recipients of development but active agents capable of growth throughout their lives. In earlier views, development was believed to occur mainly during childhood, with adulthood seen as a period of stability and old age as a phase of decline. The concept of plasticity challenges this rigid outlook by emphasizing that development continues across the entire lifespan. Although the extent of change may vary at different stages, every phase of life allows room for adaptation and transformation.",
+   "frame": [
+    "Unlike earlier views ",
+    ", plasticity shows that ",
+    "."
+   ],
+   "bank": [
+    "and",
+    "changing",
+    "can",
+    "to",
+    "adapting",
+    "mainly",
+    "keep",
+    "childhood",
+    "that",
+    "people",
+    "their lives",
+    "development",
+    "limited",
+    "throughout"
+   ],
+   "answers": [
+    [
+     "that limited development mainly to childhood",
+     "people can keep changing and adapting throughout their lives"
+    ],
+    [
+     "that limited development mainly to childhood",
+     "people can keep adapting and changing throughout their lives"
+    ]
+   ],
+   "why": "5번 문장의 옛날 관점은 발달이 주로 어린 시절에만 일어난다는 거였어. 6번 문장, 가소성 개념은 그걸 뒤집어서 발달이 평생 계속된다고 강조하지.",
+   "hint": "limit A to B 구조야. 뒤 빈칸은 people can keep -ing.",
+   "basis": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "10-33-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Human development is now increasingly understood as an ongoing, flexible, and evolving process rather than a fixed sequence of stages. At the core of this perspective lies the concept of plasticity. Plasticity refers to the human capacity to change, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes. It highlights that individuals are not merely passive recipients of development but active agents capable of growth throughout their lives. In earlier views, development was believed to occur mainly during childhood, with adulthood seen as a period of stability and old age as a phase of decline. The concept of plasticity challenges this rigid outlook by emphasizing that development continues across the entire lifespan. Although the extent of change may vary at different stages, every phase of life allows room for adaptation and transformation.",
+   "frame": [
+    "",
+    ", in which individuals ",
+    "."
+   ],
+   "bank": [
+    "now",
+    "in response to",
+    "adapt",
+    "is",
+    "as",
+    "actively",
+    "human development",
+    "and",
+    "process",
+    "viewed",
+    "an ongoing",
+    "grow",
+    "flexible",
+    "their experiences",
+    "and"
+   ],
+   "answers": [
+    [
+     "human development is now viewed as an ongoing and flexible process",
+     "actively grow and adapt in response to their experiences"
+    ],
+    [
+     "human development is now viewed as an ongoing and flexible process",
+     "actively adapt and grow in response to their experiences"
+    ]
+   ],
+   "why": "첫 문장, 발달은 정해진 단계가 아니라 계속되고 유연한 과정으로 이해돼. 3·4번 문장, 사람은 경험에 반응해 변하고 적응하는 능동적인 주체야. in which는 그 과정을 받는 거고.",
+   "hint": "앞 빈칸은 is now viewed as …. an ongoing 뒤에 and가 와.",
+   "basis": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "10-33-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Human development is now increasingly understood as an ongoing, flexible, and evolving process rather than a fixed sequence of stages. At the core of this perspective lies the concept of plasticity. Plasticity refers to the human capacity to change, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes. It highlights that individuals are not merely passive recipients of development but active agents capable of growth throughout their lives. In earlier views, development was believed to occur mainly during childhood, with adulthood seen as a period of stability and old age as a phase of decline. The concept of plasticity challenges this rigid outlook by emphasizing that development continues across the entire lifespan. Although the extent of change may vary at different stages, every phase of life allows room for adaptation and transformation.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "development",
+    "lifelong",
+    "as",
+    "key",
+    "the",
+    "human",
+    "to",
+    "plasticity"
+   ],
+   "answers": [
+    [
+     "plasticity as the key to lifelong human development"
+    ]
+   ],
+   "why": "2번 문장, 이 관점의 핵심에 가소성이 있어. 그리고 그게 발달이 평생 계속된다는 걸 보여 주지. 그러니까 '평생 발달의 열쇠로서의 가소성'.",
+   "hint": "plasticity as …로 시작해.",
+   "basis": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "10-33-w4",
+   "type": "refer",
+   "q": "밑줄 친 this rigid outlook가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Human development is now increasingly understood as an ongoing, flexible, and evolving process rather than a fixed sequence of stages. At the core of this perspective lies the concept of plasticity. Plasticity refers to the human capacity to change, adapt, and reorganize cognitive, emotional, and behavioural patterns in response to life experiences, environmental demands, and biological changes. It highlights that individuals are not merely passive recipients of development but active agents capable of growth throughout their lives. In earlier views, development was believed to occur mainly during childhood, with adulthood seen as a period of stability and old age as a phase of decline. The concept of plasticity challenges {u|this rigid outlook} by emphasizing that development continues across the entire lifespan. Although the extent of change may vary at different stages, every phase of life allows room for adaptation and transformation.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "and",
+    "in childhood",
+    "in",
+    "that",
+    "the belief",
+    "stops",
+    "adulthood",
+    "mainly",
+    "development",
+    "happens"
+   ],
+   "answers": [
+    [
+     "the belief that development happens mainly in childhood and stops in adulthood"
+    ]
+   ],
+   "why": "바로 앞 문장이야. 예전엔 발달이 주로 어린 시절에 일어나고, 어른이 되면 안정되고, 노년엔 쇠퇴한다고 봤지. 그 딱딱한 관점이야.",
+   "hint": "the belief that으로 시작해.",
+   "basis": [
+    4
+   ]
+  }
+ ]
+}

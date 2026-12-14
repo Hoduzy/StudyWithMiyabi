@@ -1,0 +1,144 @@
+{
+ "key": "10-30",
+ "questions": [
+  {
+   "id": "10-30-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ). Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones. When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone.",
+   "frame": [
+    "When ",
+    ", people ",
+    "."
+   ],
+   "bank": [
+    "their",
+    "more than",
+    "someone",
+    "the spoken words",
+    "tend to",
+    "what",
+    "does not",
+    "the nonverbal message",
+    "says",
+    "trust",
+    "body language",
+    "match"
+   ],
+   "answers": [
+    [
+     "what someone says does not match their body language",
+     "tend to trust the nonverbal message more than the spoken words"
+    ]
+   ],
+   "why": "2·4번 문장이야. 말과 비언어 메시지가 서로 다를 때 비언어 신호의 힘이 특히 커지는데, 사람들이 말보다 비언어 메시지를 더 믿기 때문이지. 눈 피하면서 같이 있어 좋다고 하면 안 믿기잖아.",
+   "hint": "When 뒤 주어는 what someone says야.",
+   "basis": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "10-30-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ). Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones. When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone.",
+   "frame": [
+    "",
+    ", since ",
+    "."
+   ],
+   "bank": [
+    "feel",
+    "nonverbal signals",
+    "to manipulate",
+    "likely",
+    "are",
+    "what",
+    "others",
+    "people",
+    "verbally",
+    "often",
+    "to fail",
+    "reveal",
+    "really",
+    "attempts"
+   ],
+   "answers": [
+    [
+     "attempts to manipulate others verbally are likely to fail",
+     "nonverbal signals often reveal what people really feel"
+    ]
+   ],
+   "why": "3번 문장, 말로 남을 조종하려 해도 비언어 신호가 안 맞으면 실패하기 쉬워. 아픈 뒤 출근했을 때 동료가 짜증 난 얼굴로 기뻤다고 하면, 진짜 속마음은 얼굴에서 보이지.",
+   "hint": "주어는 attempts to manipulate others verbally야. be likely to 구조.",
+   "basis": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "10-30-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ). Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones. When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "power",
+    "the",
+    "spoken",
+    "nonverbal",
+    "words",
+    "signals",
+    "over",
+    "of"
+   ],
+   "answers": [
+    [
+     "the power of nonverbal signals over spoken words"
+    ]
+   ],
+   "why": "첫 문장에서 비언어 신호가 우세하다는 연구를 소개하고, 나머지는 그걸 보여 주는 예시야. 말보다 비언어 신호가 더 힘이 세다는 게 주제지.",
+   "hint": "the power of A over B 구조야.",
+   "basis": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": "10-30-w4",
+   "type": "refer",
+   "q": "밑줄 친 The phenomenon가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. {u|The phenomenon}, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ). Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones. When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. The same is probably true when you are back at the office after a sickness and your colleague tells you with a grumpy expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "than",
+    "verbal",
+    "have",
+    "more influence",
+    "the fact",
+    "nonverbal signals",
+    "messages",
+    "that"
+   ],
+   "answers": [
+    [
+     "the fact that nonverbal signals have more influence than verbal messages"
+    ]
+   ],
+   "why": "바로 앞 문장이야. McMahan 교수의 연구가 비언어 신호가 우세하다는 걸 확인했지. 그 현상이 메시지끼리 충돌할 때 특히 두드러진다는 거야.",
+   "hint": "the fact that으로 시작해. 비교급 more … than.",
+   "basis": [
+    0
+   ]
+  }
+ ]
+}

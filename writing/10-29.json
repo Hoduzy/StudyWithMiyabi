@@ -1,0 +1,153 @@
+{
+ "key": "10-29",
+ "questions": [
+  {
+   "id": "10-29-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "You might think of survival as a race in which a hurdle has to be jumped every year. The early hurdles were once very high, and many people fell before clearing the first few. Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life. From only a very small number of figs will even one of many seeds become a fig tree. Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier.",
+   "frame": [
+    "",
+    ", as human infant mortality ",
+    "."
+   ],
+   "bank": [
+    "other primates",
+    "was",
+    "before",
+    "could",
+    "similar to",
+    "until",
+    "the nineteenth century",
+    "reproduce",
+    "they",
+    "many people",
+    "died",
+    "that",
+    "of"
+   ],
+   "answers": [
+    [
+     "until the nineteenth century many people died before they could reproduce",
+     "was similar to that of other primates"
+    ]
+   ],
+   "why": "5·6번 문장, 옛날 사람 아기의 사망률은 영장류와 비슷했어. 7번 문장, 수렵채집인도 4분의 1은 첫 돌 전에, 또 4분의 1은 자식을 낳기 전에 죽었지. 19세기까지 거의 어디서나.",
+   "hint": "앞 빈칸은 until the nineteenth century로 시작해. 뒤 빈칸의 that은 mortality를 받아.",
+   "basis": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "10-29-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "You might think of survival as a race in which a hurdle has to be jumped every year. The early hurdles were once very high, and many people fell before clearing the first few. Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life. From only a very small number of figs will even one of many seeds become a fig tree. Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier.",
+   "frame": [
+    "",
+    ", and in the past ",
+    "."
+   ],
+   "bank": [
+    "a race",
+    "every year",
+    "a hurdle",
+    "that",
+    "high",
+    "fell",
+    "so",
+    "with",
+    "many people",
+    "like",
+    "is",
+    "the early hurdles",
+    "survival",
+    "were"
+   ],
+   "answers": [
+    [
+     "survival is like a race with a hurdle every year",
+     "the early hurdles were so high that many people fell"
+    ]
+   ],
+   "why": "첫 두 문장의 비유야. 생존은 해마다 허들을 넘는 경주 같은데, 옛날엔 초반 허들이 아주 높아서 많은 사람이 넘기 전에 쓰러졌다는 거지.",
+   "hint": "뒤 빈칸은 so … that 구문이야.",
+   "basis": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "10-29-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "You might think of survival as a race in which a hurdle has to be jumped every year. The early hurdles were once very high, and many people fell before clearing the first few. Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life. From only a very small number of figs will even one of many seeds become a fig tree. Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "in",
+    "death",
+    "humans",
+    "rates",
+    "high",
+    "the",
+    "the",
+    "of",
+    "past"
+   ],
+   "answers": [
+    [
+     "the high death rates of humans in the past"
+    ]
+   ],
+   "why": "허들 비유, 개코원숭이, 수렵채집인 이야기가 다 같은 말을 해. 옛날엔 사람이 어릴 때 너무 많이 죽었다는 것. 그게 아니었으면 인구 증가가 훨씬 일찍 일어났을 거래.",
+   "hint": "the high death rates of …로 시작해.",
+   "basis": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "10-29-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "You might think of survival as a race in which a hurdle has to be jumped every year. The early hurdles were once very high, and many people fell before clearing the first few. Demographically, humankind was living close to a state of nature, and nature is {u|extremely wasteful of life}. From only a very small number of figs will even one of many seeds become a fig tree. Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn't live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier.",
+   "frame": [
+    "It means that ",
+    "."
+   ],
+   "bank": [
+    "grow up",
+    "in nature",
+    "most",
+    "before",
+    "they",
+    "die",
+    "living things",
+    "can"
+   ],
+   "answers": [
+    [
+     "in nature most living things die before they can grow up"
+    ],
+    [
+     "most living things in nature die before they can grow up"
+    ],
+    [
+     "most living things die in nature before they can grow up"
+    ]
+   ],
+   "why": "바로 다음 문장들이 예시야. 무화과 씨앗은 대부분 나무가 못 되고, 야생 개코원숭이도 4분의 1이 첫 돌 전에 죽지. 자연에선 대부분의 생명이 다 자라기 전에 사라진다는 뜻이야.",
+   "hint": "in nature most living things die …로 시작해 봐.",
+   "basis": [
+    3,
+    4
+   ]
+  }
+ ]
+}

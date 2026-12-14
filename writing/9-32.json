@@ -1,0 +1,150 @@
+{
+ "key": "9-32",
+ "questions": [
+  {
+   "id": "9-32-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.",
+   "frame": [
+    "",
+    ", but they suffer from ",
+    "."
+   ],
+   "bank": [
+    "of",
+    "larger rooms",
+    "students",
+    "without",
+    "neighbors",
+    "a stable group",
+    "private bathrooms",
+    "uncertainty",
+    "in",
+    "enjoy",
+    "campus hotels",
+    "and"
+   ],
+   "answers": [
+    [
+     "students in campus hotels enjoy larger rooms and private bathrooms",
+     "uncertainty without a stable group of neighbors"
+    ],
+    [
+     "students in campus hotels enjoy private bathrooms and larger rooms",
+     "uncertainty without a stable group of neighbors"
+    ]
+   ],
+   "why": "호텔 방은 욕실도 따로 있고 방도 넓지(6번 문장). 그런데 7·8번 문장, 1년 동안 이웃이 될 안정된 집단이 없어서 불확실한 상태로 기다려야 해. 그게 문제라는 거야.",
+   "hint": "앞 빈칸 주어는 students in campus hotels. 동사는 enjoy야.",
+   "basis": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "9-32-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.",
+   "frame": [
+    "",
+    ", preferring ",
+    "."
+   ],
+   "bank": [
+    "what will happen",
+    "with",
+    "are shared",
+    "to understand",
+    "people",
+    "to predict",
+    "that",
+    "their environment",
+    "want",
+    "other people",
+    "meanings"
+   ],
+   "answers": [
+    [
+     "people want to understand their environment to predict what will happen",
+     "meanings that are shared with other people"
+    ]
+   ],
+   "why": "첫 두 문장이 이 글의 원리야. 사람은 불확실할 때 무슨 일이 일어날지 예측하려고 환경을 이해하고 싶어 하고, 특히 다른 사람과 공유되는 의미를 좋아하지. 호텔 이야기는 그 예시야.",
+   "hint": "want 뒤에 to understand, 그다음 목적을 나타내는 to predict가 와.",
+   "basis": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "9-32-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "a",
+    "group",
+    "the",
+    "uncertainty",
+    "without",
+    "of",
+    "stable",
+    "social",
+    "problem"
+   ],
+   "answers": [
+    [
+     "the problem of uncertainty without a stable social group"
+    ]
+   ],
+   "why": "좋은 방보다 중요한 건 안정적인 집단이야. 그게 없으면 불확실성 자체가 문제가 되고, 공유된 사회적 이해도 생기지 않아.",
+   "hint": "the problem of …로 시작해.",
+   "basis": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "9-32-w4",
+   "type": "meaning",
+   "q": "밑줄 친 부분이 의미하는 바를 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. {u|The uncertainty itself is the problem}. People lack a shared social understanding, normally developed from membership in a stable group.",
+   "frame": [
+    "It means that ",
+    "."
+   ],
+   "bank": [
+    "suffer",
+    "belong",
+    "where",
+    "their rooms",
+    "from",
+    "from",
+    "rather than",
+    "students",
+    "they",
+    "not knowing"
+   ],
+   "answers": [
+    [
+     "students suffer from not knowing where they belong rather than from their rooms"
+    ]
+   ],
+   "why": "호텔 방 자체엔 문제가 없지. 넓고 욕실도 있으니까. 학생들이 힘든 건 어느 집단에 속할지 모르는 상태 때문이야.",
+   "hint": "students suffer from not knowing …로 시작해. 뒤에 rather than from이 와.",
+   "basis": [
+    5,
+    6,
+    7
+   ]
+  }
+ ]
+}

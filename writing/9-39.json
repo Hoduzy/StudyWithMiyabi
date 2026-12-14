@@ -1,0 +1,151 @@
+{
+ "key": "9-39",
+ "questions": [
+  {
+   "id": "9-39-w1",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "frame": [
+    "",
+    ", which ",
+    "."
+   ],
+   "bank": [
+    "lowers",
+    "to",
+    "and",
+    "their contribution",
+    "employees",
+    "who",
+    "more exclusion",
+    "fail",
+    "a group",
+    "their performance",
+    "face",
+    "tend to",
+    "hurts",
+    "to adapt"
+   ],
+   "answers": [
+    [
+     "employees who fail to adapt to a group tend to face more exclusion",
+     "lowers their contribution and hurts their performance"
+    ],
+    [
+     "employees who fail to adapt to a group tend to face more exclusion",
+     "hurts their performance and lowers their contribution"
+    ]
+   ],
+   "why": "6번 문장, 집단에 적응 못 하면 배제가 더 늘어. 그러면 7번 문장처럼 조직에 대한 기여가 줄고, 8번 문장처럼 성과에도 나쁜 영향을 줘. which는 앞 내용 전체를 받는 거야.",
+   "hint": "주어는 employees who fail to adapt to a group이야.",
+   "basis": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "9-39-w2",
+   "type": "summary",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 아래의 요약문을 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "frame": [
+    "Since ",
+    ", organizations ",
+    "."
+   ],
+   "bank": [
+    "it",
+    "precautions",
+    "organization psychologists",
+    "overlook",
+    "must",
+    "take",
+    "against it",
+    "exclusion",
+    "because",
+    "tend to",
+    "employee performance",
+    "seriously affects"
+   ],
+   "answers": [
+    [
+     "organization psychologists tend to overlook exclusion",
+     "must take precautions against it because it seriously affects employee performance"
+    ]
+   ],
+   "why": "첫 두 문장, 조직 심리학자들이 배제를 간과해서 예방 조치가 안 취해질 수 있어. 그런데 배제는 성과에 강하게 나쁜 영향을 주니까, 마지막 문장처럼 예방 조치가 꼭 필요하다는 거야.",
+   "hint": "Since 뒤 주어는 organization psychologists. organizations 뒤에는 must take …",
+   "basis": [
+    0,
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "9-39-w3",
+   "type": "topic",
+   "q": "윗글의 주제를 영어로 쓰고자 한다. <보기>에 주어진 단어를 각각 한 번씩만 모두 사용하여 주제를 완성하시오. (단어의 어형은 변형 불가능)",
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "frame": [
+    "",
+    ""
+   ],
+   "bank": [
+    "for",
+    "workplace",
+    "exclusion",
+    "in",
+    "the",
+    "the",
+    "need",
+    "against",
+    "precautions"
+   ],
+   "answers": [
+    [
+     "the need for precautions against exclusion in the workplace"
+    ]
+   ],
+   "why": "처음엔 배제가 간과된다고 문제를 던지고, 마지막엔 예방 조치가 필요하다고 정리해. 그 사이는 배제가 왜 해로운지 설명하는 부분이고.",
+   "hint": "the need for …로 시작해.",
+   "basis": [
+    1,
+    8
+   ]
+  },
+  {
+   "id": "9-39-w4",
+   "type": "refer",
+   "q": "밑줄 친 this situation가 가리키는 내용을 <보기>에 주어진 어구를 각각 한 번씩만 모두 사용하여 영어로 쓰시오. (단어의 어형은 변형 불가능)",
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When {u|this situation} is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "frame": [
+    "It refers to ",
+    "."
+   ],
+   "bank": [
+    "communication",
+    "contribute",
+    "the way",
+    "excluded employees",
+    "to",
+    "their organization",
+    "grow away from",
+    "and",
+    "less"
+   ],
+   "answers": [
+    [
+     "the way excluded employees grow away from communication and contribute less to their organization"
+    ]
+   ],
+   "why": "바로 앞 문장이야. 배제된 사람들이 소통과 사회 활동에서 멀어지고, 조직에 대한 기여도 줄어드는 상황이지.",
+   "hint": "the way 뒤에 excluded employees가 주어로 와.",
+   "basis": [
+    6
+   ]
+  }
+ ]
+}
